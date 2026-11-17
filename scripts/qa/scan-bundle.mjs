@@ -17,8 +17,10 @@ for (const file of ['.env.local', '.env']) {
 }
 
 const PATTERNS = [
-  ['tên biến secret phía server', /\b(OPENAI_API_KEY|DATABASE_URL|DIRECT_URL|VISITOR_TOKEN_PEPPER|WOOCOMMERCE_CONSUMER_(KEY|SECRET)|SUPABASE_SERVICE_ROLE|ADMIN_LOCAL_PREVIEW)\b/],
+  ['tên biến secret phía server', /\b(OPENAI_API_KEY|GROQ_API_KEY|GEMINI_API_KEY|DATABASE_URL|DIRECT_URL|VISITOR_TOKEN_PEPPER|WOOCOMMERCE_CONSUMER_(KEY|SECRET)|SUPABASE_SERVICE_ROLE|ADMIN_LOCAL_PREVIEW)\b/],
   ['khóa OpenAI', /\bsk-(proj-)?[A-Za-z0-9_-]{20,}/],
+  ['khóa Google / Gemini', /AIza[0-9A-Za-z_-]{30,}|AQ\.[A-Za-z0-9_-]{30,}/],
+  ['khóa Groq', /\bgsk_[A-Za-z0-9]{20,}/],
   ['khóa Supabase secret / service_role', /\bsb_secret_[A-Za-z0-9_-]{10,}|service_role/],
   ['khóa WooCommerce', /\b(ck|cs)_[a-f0-9]{30,}\b/],
   ['chuỗi kết nối PostgreSQL', /postgres(ql)?:\/\/[^\s"'`]+/],
@@ -26,7 +28,7 @@ const PATTERNS = [
   ['số điện thoại Việt Nam', /(?<![\d.])(?:\+84|0)(?:3|5|7|8|9)\d{8}(?!\d)/],
 ];
 // Giá trị secret thật đang có trong môi trường (nếu có): không được xuất hiện nguyên văn.
-const secretValues = ['OPENAI_API_KEY', 'VISITOR_TOKEN_PEPPER', 'WOOCOMMERCE_CONSUMER_SECRET', 'WOOCOMMERCE_CONSUMER_KEY', 'DATABASE_URL', 'DIRECT_URL']
+const secretValues = ['OPENAI_API_KEY', 'GROQ_API_KEY', 'GEMINI_API_KEY', 'VISITOR_TOKEN_PEPPER', 'WOOCOMMERCE_CONSUMER_SECRET', 'WOOCOMMERCE_CONSUMER_KEY', 'DATABASE_URL', 'DIRECT_URL']
   .map((k) => [k, process.env[k]])
   .filter(([, v]) => v && v.length >= 12);
 
@@ -45,13 +47,18 @@ try {
   process.exit(2);
 }
 
+const PUBLIC_PHONES = ['0968689785'];
+
 let files = 0;
 const findings = [];
 for await (const file of walk(STATIC)) {
   files++;
   const text = await readFile(file, 'utf8');
+  // Hotline CÔNG KHAI của HWIN (src/lib/site.ts, lấy từ trang Hỗ trợ chính thức) được phép có trong bundle;
+  // mọi số điện thoại khác (ví dụ số của khách) vẫn bị chặn.
+  const scanned = PUBLIC_PHONES.reduce((t, n) => t.replaceAll(n, ''), text);
   for (const [label, re] of PATTERNS) {
-    const m = re.exec(text);
+    const m = re.exec(label === 'số điện thoại Việt Nam' ? scanned : text);
     if (m) findings.push(`${path.relative(ROOT, file)}: ${label} ("${m[0].slice(0, 40)}")`);
   }
   for (const [name, value] of secretValues) if (text.includes(value)) findings.push(`${path.relative(ROOT, file)}: giá trị thật của ${name}`);

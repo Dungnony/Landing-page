@@ -36,7 +36,7 @@ hoặc thay đổi kiến trúc đã chốt nếu không có lý do cụ thể.
 - Nhập dữ liệu chỉ vào DRAFT qua `src/server/ingestion` (`npm run ingest`); không bao giờ sửa phiên bản đã duyệt/xuất bản.
 - Không để promise chạy nền sau khi trả response (ESLint `no-floating-promises`).
 - System prompt có phiên bản: `src/server/chat/prompts/system.ts` (+ `examples.ts`, dữ liệu thử). Đổi prompt hoặc ví dụ thì tăng `PROMPT_VERSION` và ghi lịch sử trong `docs/CONVERSATION_GUIDE.md`. Prompt chỉ hỗ trợ; quy tắc kiểm được bằng máy phải nằm ở backend (`grounding.ts`).
-- Chat: phiên ẩn danh bằng cookie HttpOnly `hwin_chat`; `src/server/chat/service.ts` điều phối. Output model phải qua `groundOutput()` (giá/tồn kho/khuyến mãi/URL/nguồn) trước khi trả; không thêm đường lui sang model khác hay tự retry. Chi tiết: `docs/CHAT.md`.
+- Chat: phiên ẩn danh bằng cookie HttpOnly `hwin_chat`; `src/server/chat/service.ts` điều phối. Output model phải qua `groundOutput()` (giá/tồn kho/khuyến mãi/URL/nguồn) trước khi trả; không thêm đường lui sang model khác hay tự retry (ngoại lệ hẹp duy nhất: chế độ Groq, xem `docs/CHAT.md` mục 5b). Chi tiết: `docs/CHAT.md`.
 - Dữ liệu chat luôn lọc theo phiên đã xác thực (`requireChatSession`); tin nhắn đi qua `redactPii` trước khi lưu.
 - Test database: `tests/db/*` chạy PGlite với toàn bộ migration, Prisma chạy bằng `SET ROLE hwin_app`. Tài liệu: `docs/DATABASE.md`.
 - Mock chỉ chạy khi `APP_ENV` là `local` hoặc `test`. Không thêm đường lui sang mock khi dịch vụ lỗi.

@@ -1,17 +1,19 @@
 @import 'tailwindcss';
 
-/* Bảng màu: nền trắng ngà, chữ đen than, điểm nhấn vàng đồng (đủ tương phản AA cho chữ). */
+/* Bảng màu: nền trắng, chữ đen than, điểm nhấn xanh navy lấy từ logo HWIN (#323276, tương phản 11:1 trên nền trắng).
+   Tên token giữ như cũ để các trang khác đổi theo mà không phải sửa class. */
 @theme {
-  --color-ivory: #faf7f0;
-  --color-paper: #fffdf8;
-  --color-line: #e6ddcc;
-  --color-charcoal: #22201d;
-  --color-ink: #3a3631;
-  --color-muted: #6a6359;
-  --color-copper: #a8773e;
-  --color-copper-dark: #7a5424;
-  --color-copper-soft: #f3e7d3;
-  --font-sans: var(--font-be-vietnam), system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --color-ivory: #ffffff;
+  --color-paper: #ffffff;
+  --color-line: #c8c8c8;
+  --color-charcoal: #151413;
+  --color-ink: #2b2926;
+  --color-muted: #66625c;
+  --color-copper: #323276;
+  --color-copper-dark: #323276;
+  --color-copper-soft: #eef0f8;
+  --font-sans: Helvetica, Arial, system-ui, sans-serif;
+  --ease-rw: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 html {
@@ -22,6 +24,7 @@ html {
 
 body {
   font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
   font-size: 1rem;
   line-height: 1.65;
   overflow-x: clip;
@@ -29,12 +32,13 @@ body {
 
 /* Viền focus rõ ràng cho bàn phím. */
 :focus-visible {
-  outline: 2px solid var(--color-copper-dark);
-  outline-offset: 2px;
+  outline: 2px solid var(--color-charcoal);
+  outline-offset: 3px;
 }
 
 dialog::backdrop {
-  background: rgb(34 32 29 / 0.55);
+  background: rgb(0 0 0 / 0.33);
+  backdrop-filter: blur(4px);
 }
 
 /* Tôn trọng tùy chọn giảm chuyển động. */
@@ -56,4 +60,540 @@ dialog::backdrop {
   to {
     opacity: 1;
   }
+}
+
+/* ---------- Header kiểu "runway" ---------- */
+.site-header {
+  position: relative;
+  z-index: 50;
+  height: 88px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  border-bottom: 1px solid #e4e4e4;
+  background: #fff;
+}
+.site-brand {
+  margin-right: auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.site-logo {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.site-nav a,
+.site-nav-btn {
+  padding: 12px 0;
+  color: inherit;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.site-nav a:hover,
+.site-nav-btn:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.site-bag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  min-height: 44px;
+  background: none;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+}
+.site-bag span {
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 749px) {
+  .site-header {
+    height: 64px;
+    padding: 0 16px;
+    gap: 14px;
+  }
+  .site-brand img {
+    width: 92px;
+  }
+  .site-nav {
+    gap: 14px;
+    font-size: 12px;
+  }
+  .site-nav-home,
+  .site-nav-long {
+    display: none;
+  }
+}
+
+/* ---------- Danh sách quan tâm ---------- */
+.bag-dialog {
+  border: 1px solid #d9d9d9;
+  background: #fff;
+  color: var(--color-charcoal);
+  padding: 24px;
+  width: min(560px, 100vw - 32px);
+  max-height: 85dvh;
+  overflow: auto;
+}
+.bag-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.bag-heading h2 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 400;
+}
+.bag-heading button {
+  width: 44px;
+  height: 44px;
+  font-size: 28px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.bag-note {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.5;
+}
+.bag-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bag-row {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 18px;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #ddd;
+}
+.bag-row img,
+.bag-noimg {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  background: #f2f2f1;
+  display: block;
+}
+.bag-row h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 400;
+}
+.bag-row p {
+  margin: 0 0 6px;
+  font-size: 12px;
+  color: #666;
+}
+.bag-row a {
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.bag-row button {
+  font-size: 20px;
+  padding: 12px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.bag-muted {
+  color: #666;
+}
+.bag-actions {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+.bag-secondary {
+  width: 100%;
+  min-height: 44px;
+  background: none;
+  border: 1px solid var(--color-line);
+  font-size: 13px;
+  cursor: pointer;
+}
+.bag-secondary:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.bag-cta {
+  width: 100%;
+  padding: 16px 20px;
+  background: var(--color-charcoal);
+  color: #fff;
+  border: 0;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.bag-cta:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* ---------- Thông báo nhỏ ---------- */
+.site-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 2147483002;
+  background: var(--color-charcoal);
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 12px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+.site-toast.is-on {
+  opacity: 1;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  margin-top: 64px;
+  border-top: 1px solid var(--color-line);
+  background: #fff;
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  /* Chừa chỗ cho nút mở trợ lý nổi để không che dòng cuối. */
+  padding-bottom: calc(80px + env(safe-area-inset-bottom));
+}
+.site-footer-grid {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 40px 24px 24px;
+  display: grid;
+  gap: 32px;
+  grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+}
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.site-footer a,
+.site-footer-link {
+  color: var(--color-charcoal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--color-line);
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.site-footer a:hover,
+.site-footer-link:hover {
+  text-decoration-color: currentColor;
+}
+.site-footer-brand p {
+  margin: 14px 0 0;
+  max-width: 34ch;
+}
+.site-footer-brand > a {
+  display: inline-block;
+}
+.site-footer-title {
+  margin: 0 0 10px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+  font-weight: 600;
+}
+@media (max-width: 1023px) {
+  .site-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 559px) {
+  .site-footer-grid {
+    grid-template-columns: 1fr;
+    padding: 32px 16px 20px;
+  }
+  }
+
+/* ---------- Nút mở trợ lý nổi ---------- */
+.chat-launcher {
+  bottom: calc(16px + env(safe-area-inset-bottom));
+}
+.chat-launcher--above-bar {
+  /* Trang sản phẩm có thanh CTA dính đáy trên điện thoại (khoảng 72px). */
+  bottom: calc(88px + env(safe-area-inset-bottom));
+}
+@media (min-width: 768px) {
+  .chat-launcher,
+  .chat-launcher--above-bar {
+    bottom: 24px;
+  }
+}
+
+/* ---------- Khối liên hệ trang chủ ---------- */
+.contact-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 32px;
+  padding: 32px 0;
+  border-top: 1px solid var(--color-charcoal);
+  border-bottom: 1px solid var(--color-line);
+}
+.contact-actions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(160px, 1fr));
+  gap: 10px;
+}
+.contact-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  padding: 10px 18px;
+  border: 1px solid var(--color-line);
+  color: var(--color-charcoal);
+  text-decoration: none;
+  transition: border-color 0.3s, background 0.3s;
+}
+.contact-btn:hover {
+  border-color: var(--color-charcoal);
+}
+.contact-btn--primary {
+  background: var(--color-copper-dark);
+  border-color: var(--color-copper-dark);
+  color: #fff;
+}
+.contact-btn--primary:hover {
+  background: var(--color-charcoal);
+}
+.contact-btn-label {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.contact-btn-value {
+  font-size: 15px;
+  font-weight: 500;
+}
+@media (max-width: 899px) {
+  .contact-band {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+}
+@media (max-width: 559px) {
+  .contact-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- Nút liên hệ nổi bên trái (theo mẫu hwingroup.com) ---------- */
+.float-contacts {
+  position: fixed;
+  left: 15px;
+  bottom: 90px;
+  z-index: 35;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  transition: opacity 0.25s, transform 0.25s;
+}
+.float-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.float-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgb(0 0 0 / 0.15);
+}
+.float-btn:focus-visible {
+  outline: 2px solid var(--color-copper-dark);
+  outline-offset: 3px;
+}
+.float-btn-circle {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+}
+.float-btn-circle img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+.float-btn-call {
+  gap: 10px;
+  padding: 8px 18px 8px 12px;
+  border-radius: 30px;
+  color: #fff;
+  background: linear-gradient(90deg, #ff8c00 0%, #f65e23 100%);
+}
+.float-call-icon {
+  display: flex;
+  animation: float-ring 1.5s infinite ease-in-out;
+}
+.float-call-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+.float-call-text span {
+  font-size: 11px;
+  font-weight: 500;
+  opacity: 0.95;
+}
+.float-call-text strong {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+@keyframes float-ring {
+  0%, 50%, 100% { transform: rotate(0) scale(1); }
+  10%, 30% { transform: rotate(-20deg) scale(1.1); }
+  20%, 40% { transform: rotate(20deg) scale(1.1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .float-call-icon {
+    animation: none;
+  }
+}
+@media (max-width: 767px) {
+  .float-contacts {
+    left: 12px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    gap: 10px;
+  }
+  .float-contacts--above-bar {
+    bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+  /* Không che nút mua / lưu / xem chi tiết đang hiển thị. */
+  .float-contacts.is-avoiding {
+    opacity: 0;
+    transform: translateX(-120%);
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .float-btn-circle {
+    width: 48px;
+    height: 48px;
+  }
+  .float-btn-circle img {
+    width: 28px;
+    height: 28px;
+  }
+  .float-btn-call {
+    padding: 7px 15px 7px 10px;
+    gap: 8px;
+  }
+  .float-call-text span {
+    font-size: 10px;
+  }
+  .float-call-text strong {
+    font-size: 15px;
+  }
+}
+@media (max-width: 767px) {
+  /* Chừa đủ chỗ cho cụm nút liên hệ nổi (Zalo, Messenger, gọi) ở cuối trang. */
+  .site-footer {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ---------- Mua hàng tại HWIN ---------- */
+.why-grid {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.why-grid li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-charcoal);
+}
+.why-num {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--color-copper-dark);
+  font-variant-numeric: tabular-nums;
+}
+.why-grid h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 500;
+}
+.why-grid p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--color-ink);
+  flex: 1;
+}
+.why-grid a {
+  font-size: 13px;
+  color: var(--color-charcoal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--color-line);
+}
+@media (max-width: 899px) {
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 559px) {
+  .why-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.float-contacts.is-at-footer {
+  opacity: 0;
+  transform: translateX(-120%);
+  pointer-events: none;
+  visibility: hidden;
 }

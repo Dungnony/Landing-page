@@ -1,4 +1,5 @@
 import { ApiErrorSchema, LeadResponseSchema } from '../contracts';
+import { BRAND_NAME } from '@/lib/site';
 
 /**
  * Gửi yêu cầu tư vấn tới POST /api/leads. Chỉ báo thành công khi API trả 201 và đúng schema (đã lưu).
@@ -24,7 +25,7 @@ const FIELD_MESSAGES: Partial<Record<keyof LeadFormValues, string>> = {
   phone: 'Số điện thoại chưa đúng (ví dụ 09xx xxx xxx).',
   email: 'Email chưa đúng định dạng.',
   message: 'Nội dung quá dài (tối đa 1000 ký tự).',
-  consent: 'Vui lòng đồng ý để HWIN liên hệ tư vấn.',
+  consent: `Vui lòng đồng ý để ${BRAND_NAME} liên hệ tư vấn.`,
 };
 
 /** Kiểm tra nhanh phía trình duyệt; server vẫn kiểm tra lại. */

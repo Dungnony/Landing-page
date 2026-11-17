@@ -1,61 +1,116 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { STOREFRONTS } from '@/lib/product-display';
-import { AskAssistantButton } from './ActionButtons';
+import { BRAND, SITE_TAGLINE } from '@/lib/site';
+import { AskAssistantButton, LeadFormButton } from './ActionButtons';
+import { ShortlistButton } from './Shortlist';
+
+function Logo({ height }: { height: number }) {
+  const { logo } = BRAND;
+  return <Image src={logo.src} alt={logo.alt} width={Math.round((logo.width * height) / logo.height)} height={height} className="site-logo" preload />;
+}
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-line bg-paper/90">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-        <Link href="/" className="flex shrink-0 items-baseline gap-2 text-charcoal no-underline">
-          <span className="text-xl font-bold tracking-wide">HWIN</span>
-          <span className="hidden text-sm text-muted sm:inline">Gia dụng &amp; Food</span>
+    <header className="site-header">
+      <Link href="/" className="site-brand" aria-label="HWIN – trang chủ">
+        <Logo height={30} />
+      </Link>
+      <nav aria-label="Điều hướng chính" className="site-nav">
+        <Link href="/" className="site-nav-home">
+          Trang chủ
         </Link>
-        <nav aria-label="Gian hàng" className="flex items-center gap-1 sm:gap-2">
-          {STOREFRONTS.map((s) => (
-            <Link key={s.path} href={s.path} className="rounded-full px-3 py-1.5 text-sm font-medium text-ink hover:bg-copper-soft">
-              {s.categoryKey === 'food' ? 'Food' : 'Gia dụng'}
-            </Link>
-          ))}
-          <AskAssistantButton className="rounded-full border border-copper px-3 py-1.5 text-sm font-medium text-copper-dark hover:bg-copper-soft">
-            Tư vấn
-          </AskAssistantButton>
-        </nav>
-      </div>
+        {STOREFRONTS.map((s) => (
+          <Link key={s.path} href={s.path}>
+            {s.categoryKey === 'food' ? 'Food' : (
+              <>
+                Gia dụng<span className="site-nav-long"> &amp; Đời sống</span>
+              </>
+            )}
+          </Link>
+        ))}
+        <AskAssistantButton className="site-nav-btn">Tư vấn</AskAssistantButton>
+      </nav>
+      <ShortlistButton />
     </header>
   );
 }
 
+/** Liên kết chính sách: chỉ các trang đã thu thập và trả HTTP 200 (data/sources.json). */
+const POLICY_LINKS = [
+  { href: 'https://hwingroup.com/ho-tro/', label: 'Hỗ trợ khách hàng' },
+  { href: 'https://hwingroup.com/chinh-sach-giao-hang/', label: 'Chính sách giao hàng' },
+  { href: 'https://hwingroup.com/chinh-sach-thanh-toan/', label: 'Chính sách thanh toán' },
+  { href: 'https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/', label: 'Chính sách kiểm tra hàng hóa' },
+  { href: 'https://hwingroup.com/chinh-sach-bao-mat-thong-tin/', label: 'Chính sách bảo mật' },
+] as const;
+
+const CONTACT = BRAND.contact;
+
 export function SiteFooter() {
   return (
-    <footer className="mt-16 border-t border-line bg-paper">
-      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 text-sm text-muted sm:px-6 md:grid-cols-3">
-        <div>
-          <p className="font-semibold text-charcoal">HWIN: Gia dụng &amp; Food</p>
-          <p>Trang giới thiệu sản phẩm. Đặt hàng và thanh toán thực hiện trên trang chính thức của HWIN.</p>
+    <footer className="site-footer" data-float-avoid>
+      <div className="site-footer-grid">
+        <div className="site-footer-brand">
+          <Link href="/" aria-label="HWIN – trang chủ">
+            <Logo height={28} />
+          </Link>
+          <p>
+            Trang giới thiệu sản phẩm {SITE_TAGLINE} của {BRAND.legalName}. Mua hàng và thanh toán thực hiện trên{' '}
+            <a href={BRAND.officialUrl} target="_blank" rel="noopener noreferrer">
+              website chính thức hwingroup.com
+            </a>
+            .
+          </p>
         </div>
-        <div>
-          <p className="font-semibold text-charcoal">Mua hàng</p>
-          <ul className="space-y-1">
+        <nav aria-label="Gian hàng">
+          <p className="site-footer-title">Gian hàng</p>
+          <ul>
+            {STOREFRONTS.map((s) => (
+              <li key={s.path}>
+                <Link href={s.path}>{s.categoryKey === 'food' ? 'Food' : 'Gia dụng & Đời sống'}</Link>
+              </li>
+            ))}
             <li>
-              <a className="underline hover:text-copper-dark" href="https://hwingroup.com/ho-tro/" target="_blank" rel="noopener noreferrer">
-                Hỗ trợ khách hàng tại HWIN
-              </a>
+              <AskAssistantButton className="site-footer-link">Hỏi trợ lý tư vấn</AskAssistantButton>
             </li>
             <li>
-              <a className="underline hover:text-copper-dark" href="https://hwingroup.com/chinh-sach-giao-hang/" target="_blank" rel="noopener noreferrer">
-                Chính sách giao hàng
-              </a>
-            </li>
-            <li>
-              <a className="underline hover:text-copper-dark" href="https://hwingroup.com/chinh-sach-bao-mat-thong-tin/" target="_blank" rel="noopener noreferrer">
-                Chính sách bảo mật
-              </a>
+              <LeadFormButton className="site-footer-link">Để lại yêu cầu tư vấn</LeadFormButton>
             </li>
           </ul>
-        </div>
+        </nav>
+        <nav aria-label="Chính sách">
+          <p className="site-footer-title">Chính sách</p>
+          <ul>
+            {POLICY_LINKS.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} target="_blank" rel="noopener noreferrer">
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
         <div>
-          <p className="font-semibold text-charcoal">Trợ lý tư vấn</p>
-          <p>Trợ lý AI trả lời dựa trên thông tin đã được duyệt, kèm nguồn. Thông tin có thể chưa đầy đủ; hãy kiểm tra trên trang HWIN trước khi mua.</p>
+          <p className="site-footer-title">Liên hệ</p>
+          <ul>
+            <li>
+              Hotline: <a href={`tel:${CONTACT.hotline.tel}`}>{CONTACT.hotline.display}</a>
+            </li>
+            <li>
+              <a href={CONTACT.zalo} target="_blank" rel="noopener noreferrer">
+                Chat Zalo
+              </a>
+              {' · '}
+              <a href={CONTACT.messenger} target="_blank" rel="noopener noreferrer">
+                Messenger
+              </a>
+            </li>
+            <li>
+              Email: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+            </li>
+            <li>{CONTACT.address}</li>
+          </ul>
         </div>
       </div>
     </footer>
@@ -91,11 +146,7 @@ export function UnavailableNotice({ title }: { title: string }) {
     <section className="mx-auto max-w-2xl px-4 py-16 text-center sm:px-6">
       <h1 className="text-2xl font-semibold">{title}</h1>
       <p className="mt-3 text-muted">
-        Danh mục đang được cập nhật. Bạn có thể xem sản phẩm trực tiếp tại{' '}
-        <a className="text-copper-dark underline" href="https://hwingroup.com/" target="_blank" rel="noopener noreferrer">
-          hwingroup.com
-        </a>
-        .
+        Danh mục đang được cập nhật. Vui lòng quay lại sau ít phút.
       </p>
     </section>
   );

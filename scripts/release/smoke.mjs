@@ -21,7 +21,7 @@ if (!base) {
 const bypass = process.env.SMOKE_BYPASS_SECRET;
 const H = bypass ? { 'x-vercel-protection-bypass': bypass } : {};
 const results = [];
-const SECRET_RE = /OPENAI_API_KEY|DATABASE_URL|VISITOR_TOKEN_PEPPER|WOOCOMMERCE_CONSUMER|sb_secret_|service_role|sk-(proj-)?[A-Za-z0-9_-]{20,}|postgres(ql)?:\/\/|Bạn là trợ lý AI tư vấn sản phẩm của HWIN/;
+const SECRET_RE = /OPENAI_API_KEY|GROQ_API_KEY|GEMINI_API_KEY|AIza[0-9A-Za-z_-]{30,}|gsk_[A-Za-z0-9]{20,}|DATABASE_URL|VISITOR_TOKEN_PEPPER|WOOCOMMERCE_CONSUMER|sb_secret_|service_role|sk-(proj-)?[A-Za-z0-9_-]{20,}|postgres(ql)?:\/\/|Bạn là trợ lý AI tư vấn sản phẩm của HWIN/;
 
 async function req(path, init = {}) {
   const started = Date.now();

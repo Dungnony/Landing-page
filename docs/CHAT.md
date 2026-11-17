@@ -84,6 +84,23 @@ Hạn mức cố định: 30 tin nhắn/phiên/giờ, 60 tin nhắn/IP/giờ, 20
 - **Không đổi model:** model lấy từ `OPENAI_CHAT_MODEL`, không có model dự phòng.
 - `maxDuration` của route là 60 giây, là giới hạn cứng của nền tảng.
 
+## 5b. Nhà cung cấp model (`AI_PROVIDER`)
+
+| `AI_PROVIDER` | Biến cần | Ghi chú |
+|---|---|---|
+| `openai` (mặc định) | `OPENAI_API_KEY`, `OPENAI_CHAT_MODEL` | Responses API, `store: false`, structured output `json_schema` strict. |
+| `groq` | `GROQ_API_KEY`, `GROQ_CHAT_MODEL` | Gói miễn phí: 8.000 token/phút mỗi model. Dùng `openai/gpt-oss-120b` (20b hay bỏ bước lấy bằng chứng khi thử thật). Đặt `CHAT_TIMEOUT_MS=55000`. |
+| `gemini` | `GEMINI_API_KEY`, `GEMINI_CHAT_MODEL` | `src/server/ai/gemini.ts`: lớp tương thích OpenAI của Gemini CHỈ có Chat Completions, adapter chuyển Responses ↔ Chat Completions, giữ `extra_content` (thought_signature Gemini 3) khi gửi lại lệnh gọi công cụ, hai bước tra cứu / định dạng như Groq, `response_format` json_schema strict ở bước định dạng. Dùng chỉ dẫn đầy đủ (kèm hội thoại mẫu). 429/503 (quá tải): chờ 2 giây, gọi lại một lần. Gói miễn phí: Google có thể dùng nội dung để cải thiện dịch vụ — không dùng cho khách thật. Đo 2026-11-17: phần lớn model báo 503 quá tải; `gemini-3.1-flash-lite` 13–31 giây/lượt, có lượt quá 55 giây. |
+
+**Chế độ Groq (provider.ts):**
+- Chỉ dẫn cốt lõi, không kèm hội thoại mẫu (`buildCorePrompt`, phiên bản `…+core`), `reasoning.effort: low`, không gửi `store`.
+- Hai bước trong một lượt gọi provider: (1) tra cứu có công cụ, chỉ dẫn bỏ mục "ĐỊNH DẠNG OUTPUT" (gpt-oss thấy yêu cầu JSON sẽ "gọi công cụ json" → HTTP 400) và trả lời nháp bằng văn bản; (2) định dạng KHÔNG có công cụ, `json_schema` strict. Output vẫn qua `ModelOutputSchema` + grounding.
+- Tham số công cụ có thể null không bắt buộc khi gửi (Groq kiểm `required` và trả 400); thiếu thì provider điền `null`. Server vẫn kiểm Zod.
+- **Ngoại lệ có chủ đích với quy tắc "không tự retry":** chỉ Groq; HTTP 429 → chờ đúng thời gian Groq báo (≤ 25 giây) rồi gọi lại một lần; HTTP 400 "Failed to parse tool call arguments" → gọi lại một lần. Vẫn trong thời hạn lượt chat. OpenAI không thử lại. Lý do: một lượt đủ (tìm → bằng chứng → định dạng) cần ~9–11 nghìn token, vượt 8.000 token/phút của gói miễn phí.
+- Đo thật (2026-11-17, gpt-oss-120b, một người dùng, mỗi câu cách ~1 phút): 13–22 giây/lượt, 5,5–11 nghìn token/lượt. Nhiều người hỏi cùng lúc sẽ gặp 429 / lỗi "tạm thời không phản hồi". Demo đông người hoặc chạy thật: nâng gói Groq (Dev Tier) hoặc dùng OpenAI.
+
+Không tự chuyển nhà cung cấp khi lỗi. Đổi nhà cung cấp/model = đổi biến môi trường; rollback bằng cách đặt lại giá trị cũ.
+
 ## 6. Output và kiểm tra
 
 Model trả JSON theo schema strict (`src/server/chat/output.ts`):

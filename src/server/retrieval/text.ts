@@ -80,6 +80,8 @@ const COMPOUNDS = [
   'han su dung', 'kiem tra hang', 'chinh sach', 'chinh hang', 'bao hanh', 'bao quan', 'giao hang', 'doi tra', 'hoan tien',
   'thanh toan', 'huong dan', 'thanh phan', 'khoi luong', 'trong luong', 'quy cach', 'xuat xu', 'san xuat', 'chat lieu',
   'kich thuoc', 'huong vi', 'canh bao', 'su dung', 'tu lanh', 'ngan dong', 'ngan mat', 'bao mat', 'van chuyen',
+  // "dung tích" trong tên sản phẩm (nồi 11,35L) không được biến "dùng" (từ hỏi) thành từ nhận diện sản phẩm.
+  'dung tich',
 ].map((phrase) => [phrase, phrase.replace(/ /g, '_')] as const);
 
 /** Văn bản đã chuẩn hóa -> các token, với từ ghép đã nối. */

@@ -3,6 +3,7 @@ import { looksLikeInstruction } from '../retrieval/untrusted';
 import { normalizeSearchText } from '@/lib/search';
 import { findMoney } from './money';
 import type { ModelOutput } from './output';
+import { BRAND_NAME } from '@/lib/site';
 
 /**
  * Đối chiếu output của model với dữ liệu thật của lượt này. Đây là lớp giảm rủi ro, KHÔNG phải bảo đảm:
@@ -53,9 +54,9 @@ export type Grounded = {
 
 export const FALLBACK_ANSWERS = {
   insufficient_data:
-    'Hiện mình chưa có đủ thông tin đã kiểm chứng để trả lời câu này. Bạn có thể để lại yêu cầu tư vấn để nhân viên HWIN hỗ trợ trực tiếp.',
-  out_of_scope: 'Mình chỉ hỗ trợ thông tin về sản phẩm Gia dụng, Food của HWIN và chính sách mua hàng. Bạn cần tư vấn sản phẩm nào ạ?',
-  handoff: 'Câu hỏi này nên để nhân viên HWIN tư vấn trực tiếp. Bạn có thể để lại yêu cầu tư vấn, nhân viên sẽ liên hệ lại.',
+    `Hiện mình chưa có đủ thông tin đã kiểm chứng để trả lời câu này. Bạn có thể để lại yêu cầu tư vấn để nhân viên ${BRAND_NAME} hỗ trợ trực tiếp.`,
+  out_of_scope: `Mình chỉ hỗ trợ thông tin về sản phẩm Gia dụng, Food của ${BRAND_NAME} và chính sách mua hàng. Bạn cần tư vấn sản phẩm nào ạ?`,
+  handoff: `Câu hỏi này nên để nhân viên ${BRAND_NAME} tư vấn trực tiếp. Bạn có thể để lại yêu cầu tư vấn, nhân viên sẽ liên hệ lại.`,
   revoked: 'Thông tin liên quan vừa được cập nhật nên mình chưa thể trả lời chính xác lúc này. Bạn vui lòng hỏi lại hoặc để lại yêu cầu tư vấn.',
 } as const;
 

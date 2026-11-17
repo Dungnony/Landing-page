@@ -29,7 +29,7 @@ describe('kế hoạch nhập từ dữ liệu thật', () => {
       ['gia-dung', 'HOUSEWARE'],
       ['food', 'FOOD'],
     ]);
-    expect(plan.products).toHaveLength(6);
+    expect(plan.products).toHaveLength(8);
 
     const pan = plan.products.find((p) => p.productKey === 'chao-inox-ciwete-royal-knight-24cm')!;
     expect(pan.content.brand).toBe('Ciwete');
@@ -62,11 +62,11 @@ describe('xem trước và ghi', () => {
 
   it('ghi: mọi bản ghi là DRAFT do hệ thống tạo, có nguồn và trích dẫn; website công khai không thấy gì', async () => {
     const report = await runIngestion(loadRealBundle(), { apply: true });
-    expect(report.summary['products.created']).toBe(6);
-    expect(await t.prisma.sourceSnapshot.count()).toBe(12); // 13 nguồn trừ robots.txt
+    expect(report.summary['products.created']).toBe(8);
+    expect(await t.prisma.sourceSnapshot.count()).toBe(15); // 16 nguồn trừ robots.txt (2026-11-17: thêm danh mục Gia dụng & Đời sống và 2 sản phẩm của nó)
 
     const revisions = await t.prisma.productRevision.findMany();
-    expect(revisions).toHaveLength(6);
+    expect(revisions).toHaveLength(8);
     expect(revisions.every((r) => r.status === 'DRAFT' && r.createdById === null && r.sourceSnapshotId)).toBe(true);
     const attrs = revisions.flatMap((r) => r.attributes as Record<string, unknown>[]);
     expect(attrs.length).toBeGreaterThan(10);
@@ -79,7 +79,7 @@ describe('xem trước và ghi', () => {
     // Không có gì được xuất bản tự động.
     await t.as('owner', (db) => db.exec(`UPDATE app."Category" SET status = 'PUBLISHED', "publishedAt" = now()`));
     expect((await listProducts({ limit: 50 })).items).toEqual([]);
-    expect(await t.prisma.auditLog.count({ where: { actorType: 'SYSTEM' } })).toBe(6 + 59);
+    expect(await t.prisma.auditLog.count({ where: { actorType: 'SYSTEM' } })).toBe(8 + 59); // 8 sản phẩm + 59 mục tri thức
   });
 
   it('chạy lại với nguồn không đổi: không tạo phiên bản mới', async () => {
@@ -88,7 +88,7 @@ describe('xem trước và ghi', () => {
     expect(again.products.every((p) => p.action === 'unchanged')).toBe(true);
     expect(again.knowledge.every((k) => k.action === 'unchanged')).toBe(true);
     expect(again.sources.every((s) => s.status === 'unchanged')).toBe(true);
-    expect(await t.prisma.productRevision.count()).toBe(6);
+    expect(await t.prisma.productRevision.count()).toBe(8);
   });
 });
 
@@ -175,13 +175,14 @@ describe('cờ dữ liệu từ pipeline nhập', () => {
     const report = await runIngestion(loadRealBundle(), { apply: true });
     const chao = await t.prisma.product.findUniqueOrThrow({ where: { productKey: 'chao-inox-ciwete-royal-knight-24cm' }, select: { id: true } });
     const issues = await t.prisma.contentIssue.findMany({ where: { productId: chao.id }, select: { id: true, code: true, kind: true, blocking: true, status: true, createdById: true } });
-    // AUTO-001 (kích thước trong tên khác nội dung) và AUTO-002 (nhiều quy cách một giá): mâu thuẫn, chặn xuất bản.
+    // Mã AUTO-xxx đánh số theo thứ tự trong data/checks.auto.json; từ lần thu thập 2026-11-17 (có thêm 2 sản phẩm Gia dụng xếp trước)
+    // các cờ của chảo 24cm là AUTO-006..009. AUTO-006 (kích thước trong tên khác nội dung) và AUTO-007 (nhiều quy cách một giá): mâu thuẫn, chặn xuất bản.
     expect(issues).toEqual(
       expect.arrayContaining([
-        expect.objectContaining({ code: 'auto:AUTO-001', kind: 'CONFLICT', blocking: true, status: 'OPEN', createdById: null }),
-        expect.objectContaining({ code: 'auto:AUTO-002', kind: 'CONFLICT', blocking: true }),
-        expect.objectContaining({ code: 'auto:AUTO-003', kind: 'MISSING', blocking: false }),
-        expect.objectContaining({ code: 'auto:AUTO-004', kind: 'NEEDS_VERIFICATION', blocking: true }),
+        expect.objectContaining({ code: 'auto:AUTO-006', kind: 'CONFLICT', blocking: true, status: 'OPEN', createdById: null }),
+        expect.objectContaining({ code: 'auto:AUTO-007', kind: 'CONFLICT', blocking: true }),
+        expect.objectContaining({ code: 'auto:AUTO-008', kind: 'MISSING', blocking: false }),
+        expect.objectContaining({ code: 'auto:AUTO-009', kind: 'NEEDS_VERIFICATION', blocking: true }),
       ]),
     );
     expect(report.summary.issuesCreated).toBeGreaterThanOrEqual(issues.length);
@@ -191,13 +192,13 @@ describe('cờ dữ liệu từ pipeline nhập', () => {
     await expect(approveProductRevision(admin, draft.id)).rejects.toMatchObject({ code: 'CONFLICT' });
 
     const { resolveIssue } = await import('@/server/admin/issues');
-    const first = issues.find((i) => i.code === 'auto:AUTO-001')!;
+    const first = issues.find((i) => i.code === 'auto:AUTO-006')!;
     await resolveIssue(admin, first.id, 'Tên sản phẩm là cỡ 24cm; mô tả nói cả dòng sản phẩm.');
 
     const again = await runIngestion(loadRealBundle(), { apply: true });
     expect(again.summary.issuesCreated).toBe(0);
     const after = await t.prisma.contentIssue.findMany({ where: { productId: chao.id }, select: { code: true, status: true } });
     expect(after).toHaveLength(issues.length);
-    expect(after.find((i) => i.code === 'auto:AUTO-001')?.status).toBe('RESOLVED');
+    expect(after.find((i) => i.code === 'auto:AUTO-006')?.status).toBe('RESOLVED');
   });
 });

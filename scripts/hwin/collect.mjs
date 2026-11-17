@@ -26,7 +26,10 @@ const CONFIG = {
   retries: 2,
   delayMs: 1200,
   totalBudgetMs: 4 * 60 * 1000,
+  maxHousewareProducts: 12,
+  // Dùng khi không đọc được trang danh mục Gia dụng & Đời sống.
   housewares: [{ url: 'https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/', categoryId: 'gia-dung' }],
+  housewareCategory: 'https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/',
   foodCategory: 'https://hwingroup.com/danh-muc-san-pham/food/',
   policies: [
     { url: 'https://hwingroup.com/ho-tro/', kind: 'support' },
@@ -414,7 +417,20 @@ async function main() {
   const products = [];
   const knowledge = [];
   const assets = [];
-  const productTargets = CONFIG.housewares.map((h) => ({ ...h, listing: null }));
+  const productTargets = [];
+
+  // Danh mục Gia dụng & Đời sống
+  const hwRes = await get(CONFIG.housewareCategory);
+  const hwCat = hwRes.body ? parseCategoryPage(hwRes.body) : null;
+  const hwSrc = await snapshot('category', hwRes, hwCat ? [`# ${hwCat.title}`, ...hwCat.cards.map((c) => `- ${c.name} | ${c.price?.displayText ?? ''} | ${c.url}`)].join('\n') : null);
+  if (hwCat?.hasPagination) addIssue({ type: 'needs_verification', field: 'category', detail: 'Trang danh mục Gia dụng có phân trang; script chỉ đọc trang 1.' });
+  if (hwCat?.cards.length) {
+    for (const c of hwCat.cards.slice(0, CONFIG.maxHousewareProducts)) productTargets.push({ url: c.url, categoryId: 'gia-dung', listing: c, listingSrc: hwSrc });
+    if (hwCat.cards.length > CONFIG.maxHousewareProducts) addIssue({ type: 'limit', detail: `Danh mục Gia dụng có ${hwCat.cards.length} sản phẩm, chỉ thu ${CONFIG.maxHousewareProducts}` });
+  } else {
+    addIssue({ type: 'unreadable_source', detail: 'Không đọc được danh mục Gia dụng; chỉ thu sản phẩm chỉ định.' });
+    productTargets.push(...CONFIG.housewares.map((h) => ({ ...h, listing: null })));
+  }
 
   // Danh mục Food
   const catRes = await get(CONFIG.foodCategory);
@@ -422,7 +438,7 @@ async function main() {
   const catSrc = await snapshot('category', catRes, cat ? [`# ${cat.title}`, ...cat.cards.map((c) => `- ${c.name} | ${c.price?.displayText ?? ''} | ${c.url}`)].join('\n') : null);
   if (cat?.hasPagination) addIssue({ type: 'needs_verification', field: 'category', detail: 'Trang danh mục Food có phân trang; script chỉ đọc trang 1.' });
   if (cat) {
-    for (const c of cat.cards.slice(0, CONFIG.maxFoodProducts)) productTargets.push({ url: c.url, categoryId: 'food', listing: c });
+    for (const c of cat.cards.slice(0, CONFIG.maxFoodProducts)) productTargets.push({ url: c.url, categoryId: 'food', listing: c, listingSrc: catSrc });
     if (cat.cards.length > CONFIG.maxFoodProducts) addIssue({ type: 'limit', detail: `Danh mục có ${cat.cards.length} sản phẩm, chỉ thu ${CONFIG.maxFoodProducts}` });
   }
 
@@ -433,7 +449,7 @@ async function main() {
     const id = slugOf(t.url);
     if (!parsed || !parsed.title) {
       addIssue({ type: 'unreadable_source', productId: id, detail: `Không đọc được trang sản phẩm (${src.error ?? 'không thấy tiêu đề'})` });
-      products.push({ id, slug: id, status: 'draft', categoryId: t.categoryId, sourceUrl: t.url, readable: false, name: t.listing?.name ? { value: t.listing.name, source: { sourceId: catSrc.id, url: catSrc.url, section: 'category_listing' } } : null, attributes: {}, priceObservations: [], imageAssetIds: [], knowledgeIds: [], review: { status: 'draft', approvedBy: null, approvedAt: null } });
+      products.push({ id, slug: id, status: 'draft', categoryId: t.categoryId, sourceUrl: t.url, readable: false, name: t.listing?.name ? { value: t.listing.name, source: { sourceId: t.listingSrc.id, url: t.listingSrc.url, section: 'category_listing' } } : null, attributes: {}, priceObservations: [], imageAssetIds: [], knowledgeIds: [], review: { status: 'draft', approvedBy: null, approvedAt: null } });
       continue;
     }
     const breadcrumbCat = parsed.breadcrumb?.itemListElement?.find((x) => String(x.position) === '2')?.item;
@@ -471,7 +487,7 @@ async function main() {
         regularAmount: t.listing.price.regularAmount, saleAmount: t.listing.price.saleAmount,
         currency: 'VND', displayText: t.listing.price.displayText, availability: null, stockText: null,
         appliesTo: { variant: null, packaging: null, confirmed: false },
-        observedAt: catSrc.fetchedAt, source: { sourceId: catSrc.id, url: catSrc.url, section: 'category_listing' },
+        observedAt: t.listingSrc.fetchedAt, source: { sourceId: t.listingSrc.id, url: t.listingSrc.url, section: 'category_listing' },
       });
     }
     parsed.images.forEach((img, n) => {
@@ -555,11 +571,10 @@ async function main() {
   // Danh mục
   const pan = products.find((p) => p.categoryId === 'gia-dung');
   categories.push({
-    id: 'gia-dung', slug: 'gia-dung', status: 'draft', name: pan?.sourceCategory?.name ?? 'Gia dụng',
-    sourceCategoryUrl: pan?.sourceCategory?.url ?? null,
-    note: 'Chỉ thu sản phẩm được chỉ định (chảo CIWETE Royal Knight 24cm); không quét toàn bộ danh mục nguồn.',
+    id: 'gia-dung', slug: 'gia-dung', status: 'draft', name: hwCat?.title ?? pan?.sourceCategory?.name ?? 'Gia dụng & Đời sống',
+    sourceCategoryUrl: CONFIG.housewareCategory,
     productIds: products.filter((p) => p.categoryId === 'gia-dung').map((p) => p.id),
-    source: pan?.sourceCategory?.source ?? null,
+    source: hwCat ? { sourceId: hwSrc.id, url: hwSrc.url, section: 'products_grid' } : pan?.sourceCategory?.source ?? null,
   });
   categories.push({
     id: 'food', slug: 'food', status: 'draft', name: cat?.title ?? 'Food', sourceCategoryUrl: CONFIG.foodCategory,

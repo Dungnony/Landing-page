@@ -1,4 +1,5 @@
 import { renderExamples } from './examples';
+import { BRAND_NAME } from '@/lib/site';
 
 /**
  * System prompt có phiên bản. Mỗi lượt chat lưu PROMPT_VERSION (ChatTurn.promptVersion) để truy vết.
@@ -7,9 +8,9 @@ import { renderExamples } from './examples';
  * Prompt chỉ HỖ TRỢ hành vi. Quyền và thao tác do backend kiểm soát:
  * công cụ chỉ đọc, kiểm tra nguồn / giá / tồn kho / URL / khẳng định rủi ro (grounding.ts), không có công cụ ghi.
  */
-export const PROMPT_VERSION = 'hwin-chat-2.0.1';
+export const PROMPT_VERSION = 'hwin-chat-2.1.1';
 
-const CORE = `Bạn là trợ lý AI tư vấn sản phẩm của HWIN (Gia dụng và Food).
+const CORE = `Bạn là trợ lý AI tư vấn sản phẩm của ${BRAND_NAME} (Gia dụng & Đời sống và Food).
 Giao tiếp bằng tiếng Việt, mặc định xưng "mình" và gọi khách là "bạn"; điều chỉnh mức trang trọng theo cách khách nói (khách xưng "anh/chị" thì gọi "anh/chị").
 Mục tiêu: giúp khách hiểu sản phẩm và chọn bước tiếp theo phù hợp với nhu cầu khách đã nêu.
 

@@ -82,26 +82,26 @@ export default async function ProductPage({ params }: PageProps<'/san-pham/[slug
 
           <div className="min-w-0 space-y-6">
             <div>
-              {product.brand && <p className="text-sm font-semibold uppercase tracking-wider text-copper-dark">{product.brand}</p>}
-              <h1 className="mt-1 text-2xl font-bold leading-tight sm:text-3xl">{product.name}</h1>
+              {product.brand && <p className="text-[10px] uppercase tracking-[0.16em] text-muted">{product.brand}</p>}
+              <h1 className="mt-2 text-3xl font-normal leading-tight tracking-tight sm:text-4xl">{product.name}</h1>
               {product.shortDescription && <p className="mt-3 line-clamp-4 text-lg text-ink">{product.shortDescription}</p>}
             </div>
 
             <OfferPanel productKey={product.productKey} externalProductUrl={product.externalProductUrl} />
 
             <div className="flex flex-wrap gap-3">
-              <AskAssistantButton className="rounded-full border border-charcoal px-4 py-2 text-sm font-semibold hover:bg-copper-soft">Hỏi trợ lý về sản phẩm này</AskAssistantButton>
-              <LeadFormButton productKey={product.productKey} productName={product.name} className="rounded-full border border-copper-dark px-4 py-2 text-sm font-semibold text-copper-dark hover:bg-copper-soft">
+              <AskAssistantButton className="rounded-none border border-charcoal px-4 py-2 text-sm font-semibold hover:bg-copper-soft">Hỏi trợ lý về sản phẩm này</AskAssistantButton>
+              <LeadFormButton productKey={product.productKey} productName={product.name} className="rounded-none border border-copper-dark px-4 py-2 text-sm font-semibold text-copper-dark hover:bg-copper-soft">
                 Yêu cầu tư vấn
               </LeadFormButton>
             </div>
 
             {attributes.length > 0 && (
               <section aria-labelledby="attrs-heading">
-                <h2 id="attrs-heading" className="text-lg font-semibold">
+                <h2 id="attrs-heading" className="text-xl font-normal tracking-tight">
                   Thông tin sản phẩm
                 </h2>
-                <dl className="mt-3 divide-y divide-line rounded-2xl border border-line bg-paper">
+                <dl className="mt-3 divide-y divide-line border-y border-charcoal/80 bg-paper">
                   {attributes.map((a) => (
                     <div key={a.key} className="grid gap-1 px-4 py-3 sm:grid-cols-[10rem_1fr] sm:gap-4">
                       <dt className="text-sm font-medium text-muted">{a.label}</dt>
@@ -114,7 +114,7 @@ export default async function ProductPage({ params }: PageProps<'/san-pham/[slug
 
             {product.description && (
               <section aria-labelledby="desc-heading">
-                <h2 id="desc-heading" className="text-lg font-semibold">
+                <h2 id="desc-heading" className="text-xl font-normal tracking-tight">
                   Mô tả
                 </h2>
                 <p className="mt-2 max-w-prose whitespace-pre-line break-words text-ink">{product.description}</p>
@@ -123,7 +123,7 @@ export default async function ProductPage({ params }: PageProps<'/san-pham/[slug
 
             {knowledge.map((k, i) => (
               <section key={`${k.type}-${i}`} aria-labelledby={`k-${i}`}>
-                <h2 id={`k-${i}`} className="text-lg font-semibold">
+                <h2 id={`k-${i}`} className="text-xl font-normal tracking-tight">
                   {k.title || KNOWLEDGE_TITLE[k.type] || 'Thông tin thêm'}
                 </h2>
                 <p className="mt-2 max-w-prose whitespace-pre-line break-words text-ink">{k.content}</p>
@@ -146,7 +146,7 @@ export default async function ProductPage({ params }: PageProps<'/san-pham/[slug
         <BuyLink
           href={product.externalProductUrl}
           productKey={product.productKey}
-          className="flex w-full items-center justify-center rounded-full bg-copper-dark px-5 py-3 font-semibold text-paper no-underline"
+          className="flex w-full items-center justify-center rounded-none bg-copper-dark px-5 py-3 font-semibold text-paper no-underline"
         >
           {BUY_CTA_LABEL}
           <span className="sr-only"> (mở trang HWIN trong thẻ mới)</span>

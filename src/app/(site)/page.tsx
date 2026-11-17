@@ -1,72 +1,94 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { AskAssistantButton, ChatPageContext, LeadFormButton } from '@/components/site/ActionButtons';
+import { Runway } from '@/components/runway/Runway';
 import { UnavailableNotice } from '@/components/site/SiteChrome';
-import { getHomeData } from '@/server/storefront/pages';
+import { BRAND_NAME } from '@/lib/site';
+import { getRunwayData } from '@/server/storefront/pages';
 
 export const metadata: Metadata = { alternates: { canonical: '/' } };
 
+/**
+ * Tóm tắt NGUYÊN Ý từ các trang chính sách chính thức của HWIN (data/snapshots/policy__*.main.txt, thu thập 2026-11-17).
+ * Không thêm cam kết. Thời gian giao là dự kiến theo chính sách.
+ */
+const WHY = [
+  {
+    title: 'Giao hàng toàn quốc',
+    text: 'Qua GHTK, J&T Express, Vietnam Post. Dự kiến 1–2 ngày làm việc nội thành Hà Nội, 3–7 ngày các tỉnh khác.',
+    href: 'https://hwingroup.com/chinh-sach-giao-hang/',
+    link: 'Chính sách giao hàng',
+  },
+  {
+    title: 'Kiểm tra trước khi nhận',
+    text: 'Được kiểm tra số lượng, mẫu mã và bao bì bên ngoài trước khi thanh toán (không mở niêm phong).',
+    href: 'https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/',
+    link: 'Chính sách kiểm tra hàng hóa',
+  },
+  {
+    title: 'Thanh toán linh hoạt',
+    text: 'Thanh toán khi nhận hàng (COD) hoặc chuyển khoản ngân hàng.',
+    href: 'https://hwingroup.com/chinh-sach-thanh-toan/',
+    link: 'Chính sách thanh toán',
+  },
+  {
+    title: 'Hoàn tiền khi có lỗi',
+    text: 'Khi sản phẩm lỗi do nhà sản xuất, giao sai hoặc hư hỏng khi vận chuyển; 1–3 ngày làm việc sau khi xác nhận.',
+    href: 'https://hwingroup.com/chinh-sach-thanh-toan/',
+    link: 'Điều kiện hoàn tiền',
+  },
+] as const;
+
 export default async function HomePage() {
-  const home = await getHomeData();
-  if (home.status === 'unavailable') return <UnavailableNotice title="HWIN: Gia dụng và Food" />;
-  const { storefronts } = home.data;
+  const runway = await getRunwayData();
+  if (runway.status === 'unavailable') return <UnavailableNotice title={BRAND_NAME} />;
+  const { categories } = runway.data;
 
   return (
     <>
-      <ChatPageContext categoryKey={null} productKey={null} />
-      <section className="mx-auto max-w-6xl px-4 pb-10 pt-10 sm:px-6 sm:pt-16">
-        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-copper-dark">HWIN</p>
-        <h1 className="mt-2 max-w-3xl text-3xl font-bold leading-tight sm:text-5xl">Đồ gia dụng và thực phẩm cho căn bếp mỗi ngày</h1>
-        <p className="mt-4 max-w-2xl text-lg text-ink">
-          Xem thông tin sản phẩm đã được tổng hợp từ HWIN. Giá hiện hành và đặt hàng ở trang chính thức của HWIN.
-        </p>
-        <div className="mt-6 flex flex-wrap gap-3">
-          <AskAssistantButton className="rounded-full bg-charcoal px-5 py-2.5 font-semibold text-paper hover:bg-copper-dark">Hỏi trợ lý tư vấn</AskAssistantButton>
-          <LeadFormButton className="rounded-full border border-charcoal px-5 py-2.5 font-semibold hover:bg-copper-soft">Để lại yêu cầu tư vấn</LeadFormButton>
-        </div>
-      </section>
+      <Runway data={runway.data} />
 
-      <section aria-labelledby="storefronts-heading" className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 id="storefronts-heading" className="sr-only">
-          Hai gian hàng
-        </h2>
-        {storefronts.length === 0 ? (
-          <p className="text-muted">Chưa có danh mục được xuất bản.</p>
-        ) : (
-          <ul className="grid gap-5 md:grid-cols-2">
-            {storefronts.map((s, i) => (
-              <li key={s.categoryKey}>
-                <Link href={s.path as never} className="group block overflow-hidden rounded-3xl border border-line bg-paper no-underline hover:shadow-lg">
-                  <div className="relative aspect-[16/10] bg-copper-soft">
-                    {s.cover && <Image src={s.cover.url} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-contain p-6 transition-transform duration-300 motion-safe:group-hover:scale-[1.03]" preload={i === 0} />}
-                  </div>
-                  <div className="flex items-end justify-between gap-4 p-5">
-                    <div>
-                      <h3 className="text-2xl font-bold text-charcoal">{s.name}</h3>
-                      <p className="mt-1 text-ink">{s.tagline}</p>
-                      <p className="mt-1 text-sm text-muted">{s.productCount} sản phẩm</p>
-                    </div>
-                    <span aria-hidden="true" className="shrink-0 rounded-full bg-charcoal px-4 py-2 text-sm font-semibold text-paper group-hover:bg-copper-dark">
-                      Xem →
+      <section aria-labelledby="storefronts-heading" className="border-t border-line">
+        <div className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
+          <h2 id="storefronts-heading" className="text-3xl font-normal tracking-tight">
+            Các gian hàng
+          </h2>
+          <ul className="mt-6 grid border-t border-line md:grid-cols-2">
+            {categories.map((c, i) => (
+              <li key={c.categoryKey} className={`border-b border-line ${i % 2 === 0 ? 'md:border-r' : ''}`}>
+                <Link href={c.path as never} className="group flex items-end justify-between gap-6 px-1 py-8 no-underline md:px-8">
+                  <span>
+                    <span className="block text-[10px] uppercase tracking-[0.16em] text-muted">
+                      {String(i + 1).padStart(2, '0')} · {c.productCount} sản phẩm
                     </span>
-                  </div>
+                    <span className="mt-2 block text-2xl text-charcoal">{c.name}</span>
+                  </span>
+                  <span aria-hidden="true" className="text-sm transition-transform duration-500 group-hover:translate-x-1">
+                    Xem gian hàng →
+                  </span>
                 </Link>
               </li>
             ))}
           </ul>
-        )}
+        </div>
       </section>
 
-      <section aria-labelledby="how-heading" className="mx-auto mt-14 max-w-6xl px-4 sm:px-6">
-        <h2 id="how-heading" className="text-xl font-semibold">
-          Thông tin ở đây đến từ đâu?
+      <section aria-labelledby="why-heading" className="mx-auto mt-14 max-w-6xl px-4 sm:px-6">
+        <p className="text-[10px] uppercase tracking-[0.16em] text-muted">Mua hàng tại HWIN</p>
+        <h2 id="why-heading" className="mt-2 text-3xl font-normal tracking-tight">
+          Đặt hàng, kiểm hàng, thanh toán
         </h2>
-        <ul className="mt-4 grid gap-4 text-ink sm:grid-cols-3">
-          <li className="rounded-2xl border border-line bg-paper p-4">Mô tả, thành phần, cách dùng lấy từ trang sản phẩm của HWIN và được duyệt trước khi hiển thị.</li>
-          <li className="rounded-2xl border border-line bg-paper p-4">Giá và tình trạng hàng lấy trực tiếp từ hệ thống bán hàng; khi chưa lấy được, trang dẫn bạn sang HWIN.</li>
-          <li className="rounded-2xl border border-line bg-paper p-4">Trợ lý tư vấn chỉ trả lời theo thông tin đã duyệt và ghi nguồn cho từng câu trả lời.</li>
-        </ul>
+        <ol className="why-grid">
+          {WHY.map((w, i) => (
+            <li key={w.title}>
+              <span className="why-num">{String(i + 1).padStart(2, '0')}</span>
+              <h3>{w.title}</h3>
+              <p>{w.text}</p>
+              <a href={w.href} target="_blank" rel="noopener noreferrer">
+                {w.link} <span className="sr-only">(mở trang HWIN trong thẻ mới)</span>
+              </a>
+            </li>
+          ))}
+        </ol>
       </section>
     </>
   );

@@ -70,12 +70,17 @@ export function getFeatures(env: Env = getEnv()): Record<FeatureName, FeatureSta
   const chatConfig =
     blocked ??
     pepperProblem(env) ??
-    requireVars({
-      DATABASE_URL: env.databaseUrl,
-      VISITOR_TOKEN_PEPPER: env.visitorTokenPepper,
-      OPENAI_API_KEY: env.openaiApiKey,
-      OPENAI_CHAT_MODEL: env.openaiChatModel,
-    });
+    (env.aiProvider === undefined
+      ? requireVars({ AI_PROVIDER: undefined })
+      : requireVars({
+          DATABASE_URL: env.databaseUrl,
+          VISITOR_TOKEN_PEPPER: env.visitorTokenPepper,
+          ...(env.aiProvider === 'groq'
+            ? { GROQ_API_KEY: env.openaiApiKey, GROQ_CHAT_MODEL: env.openaiChatModel }
+            : env.aiProvider === 'gemini'
+              ? { GEMINI_API_KEY: env.openaiApiKey, GEMINI_CHAT_MODEL: env.openaiChatModel }
+              : { OPENAI_API_KEY: env.openaiApiKey, OPENAI_CHAT_MODEL: env.openaiChatModel }),
+        }));
 
   return {
     database,
