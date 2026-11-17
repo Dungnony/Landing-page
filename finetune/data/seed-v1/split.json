@@ -1,0 +1,46 @@
+{
+  "assignment": [
+    {
+      "id": "ngan-khong-dau-go-sai",
+      "group": "ngan-khong-dau-go-sai",
+      "split": "test"
+    },
+    {
+      "id": "hoi-noi-tiep",
+      "group": "hoi-noi-tiep",
+      "split": "test"
+    },
+    {
+      "id": "chuyen-food-sang-gia-dung",
+      "group": "chuyen-food-sang-gia-dung",
+      "split": "train"
+    },
+    {
+      "id": "ngan-sach-khong-co-gia",
+      "group": "ngan-sach-khong-co-gia",
+      "split": "train"
+    },
+    {
+      "id": "thanh-phan-di-ung",
+      "group": "thanh-phan-di-ung",
+      "split": "train"
+    },
+    {
+      "id": "muon-mua-ngay",
+      "group": "muon-mua-ngay",
+      "split": "train"
+    },
+    {
+      "id": "khong-muon-de-so",
+      "group": "khong-muon-de-so",
+      "split": "train"
+    },
+    {
+      "id": "cong-cu-loi-khong-co-bang-chung",
+      "group": "cong-cu-loi-khong-co-bang-chung",
+      "split": "train"
+    }
+  ],
+  "movedNearDuplicates": [],
+  "leaks": []
+}

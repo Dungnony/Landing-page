@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+/* Bảng màu: nền trắng ngà, chữ đen than, điểm nhấn vàng đồng (đủ tương phản AA cho chữ). */
+@theme {
+  --color-ivory: #faf7f0;
+  --color-paper: #fffdf8;
+  --color-line: #e6ddcc;
+  --color-charcoal: #22201d;
+  --color-ink: #3a3631;
+  --color-muted: #6a6359;
+  --color-copper: #a8773e;
+  --color-copper-dark: #7a5424;
+  --color-copper-soft: #f3e7d3;
+  --font-sans: var(--font-be-vietnam), system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+html {
+  background: var(--color-ivory);
+  color: var(--color-charcoal);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-x: clip;
+}
+
+/* Viền focus rõ ràng cho bàn phím. */
+:focus-visible {
+  outline: 2px solid var(--color-copper-dark);
+  outline-offset: 2px;
+}
+
+dialog::backdrop {
+  background: rgb(34 32 29 / 0.55);
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}

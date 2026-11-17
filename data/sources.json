@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generator": "scripts/hwin/collect.mjs",
+    "status": "draft",
+    "pagesFetched": 13,
+    "limits": {
+      "maxPages": 20,
+      "timeoutMs": 20000,
+      "retries": 2,
+      "delayMs": 1200
+    }
+  },
+  "robotsDisallow": [
+    "/wp-content/uploads/wc-logs/",
+    "/wp-content/uploads/woocommerce_transient_files/",
+    "/wp-content/uploads/woocommerce_uploads/",
+    "/*?add-to-cart=",
+    "/*?*add-to-cart=",
+    "/wp-admin/"
+  ],
+  "sources": [
+    {
+      "id": "robots:robots.txt",
+      "kind": "robots",
+      "url": "https://hwingroup.com/robots.txt",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:38.146Z",
+      "readable": true,
+      "rawSha256": "913cdea97f1559ad68d5500814c18f788657b20022c1b6c5f28ce0ed929144d8",
+      "contentSha256": "913cdea97f1559ad68d5500814c18f788657b20022c1b6c5f28ce0ed929144d8",
+      "snapshotHtml": "data/snapshots/robots__robots.txt.html",
+      "snapshotText": "data/snapshots/robots__robots.txt.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "category:food",
+      "kind": "category",
+      "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:39.778Z",
+      "readable": true,
+      "rawSha256": "012b08118d7f96390fadca36b886906710cc6c269fd2f8d289bb573ce1d83923",
+      "contentSha256": "19b5978ae31dbf96cb14f587f4ce02fb73c656f9701c81d75225a13421b2532f",
+      "snapshotHtml": "data/snapshots/category__food.html",
+      "snapshotText": "data/snapshots/category__food.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "product:chao-inox-ciwete-royal-knight-24cm",
+      "kind": "product",
+      "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:41.432Z",
+      "readable": true,
+      "rawSha256": "9fdf913eabf5013db8cdb83c061e7de6fa4037ede34aff43a8379c2c27fd0c63",
+      "contentSha256": "3b62d557dd980dd05d2fdf6ab25cf4662ae7ce288472982c427162927d518012",
+      "snapshotHtml": "data/snapshots/product__chao-inox-ciwete-royal-knight-24cm.html",
+      "snapshotText": "data/snapshots/product__chao-inox-ciwete-royal-knight-24cm.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "product:bo-xuyen-tieu",
+      "kind": "product",
+      "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:43.353Z",
+      "readable": true,
+      "rawSha256": "fc2354821deea11c7db35c7f534c732eeff5760b84ad1c30fde49dca29e8d8a1",
+      "contentSha256": "665797abeb90290c4ef3fd109ce506659bb3c51b2f9fe7b6c5e46ea8c388f429",
+      "snapshotHtml": "data/snapshots/product__bo-xuyen-tieu.html",
+      "snapshotText": "data/snapshots/product__bo-xuyen-tieu.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "kind": "product",
+      "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:46.511Z",
+      "readable": true,
+      "rawSha256": "9c14bcbee1c29def873d4f50a13592b477050fc7ae5a2cbde8abaec3dc87eafc",
+      "contentSha256": "be5f6f3c2890a4f81dc951ab97a6ceceda0519ca98dd3e583d2cfe3627df9e15",
+      "snapshotHtml": "data/snapshots/product__com-nuong-chay-canh-vi-phomai-vua-dinh-vi.html",
+      "snapshotText": "data/snapshots/product__com-nuong-chay-canh-vi-phomai-vua-dinh-vi.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+      "kind": "product",
+      "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:48.215Z",
+      "readable": true,
+      "rawSha256": "7759284b4a90f97debd35b5382e98692fa6cd891b2c1106d4aef3a63778db2e8",
+      "contentSha256": "a9717f9614d9503274b2b029e329762dc023aceab67a8ee1a694063a92678704",
+      "snapshotHtml": "data/snapshots/product__com-vang-noi-oi-300gr-vua-dinh-vi.html",
+      "snapshotText": "data/snapshots/product__com-vang-noi-oi-300gr-vua-dinh-vi.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "product:lon-den-khoi-mo-vua-dinh-vi",
+      "kind": "product",
+      "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:50.330Z",
+      "readable": true,
+      "rawSha256": "13bd970de885106937d2ca972b87afb5d0ccc3b033ccbe199b0568ff94f2da3f",
+      "contentSha256": "c2fe62da2cdff3e0dba86bdf77df689f2f9402c11f134b1a0cd533d1548d7ac4",
+      "snapshotHtml": "data/snapshots/product__lon-den-khoi-mo-vua-dinh-vi.html",
+      "snapshotText": "data/snapshots/product__lon-den-khoi-mo-vua-dinh-vi.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "product:muoi-xuyen-tieu",
+      "kind": "product",
+      "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:52.296Z",
+      "readable": true,
+      "rawSha256": "905f09849370540565456f62fcda70bf6d3fd09335ad2c77cb8b8a41ea95397a",
+      "contentSha256": "3dbd04478923065e3da47ad7a18ef62b82b8dbc7e9267e93b76267275b00b1a8",
+      "snapshotHtml": "data/snapshots/product__muoi-xuyen-tieu.html",
+      "snapshotText": "data/snapshots/product__muoi-xuyen-tieu.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "policy:ho-tro",
+      "kind": "policy",
+      "url": "https://hwingroup.com/ho-tro/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:54.069Z",
+      "readable": true,
+      "rawSha256": "820e48418f13414972a10ed3ad19beeef2b7a5b9f053cd4ebc797704b4781450",
+      "contentSha256": "149b6e003cc56927f7670b3efb4690e55020012406e668762caa5b741c3ea578",
+      "snapshotHtml": "data/snapshots/policy__ho-tro.html",
+      "snapshotText": "data/snapshots/policy__ho-tro.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "policyKind": "support",
+      "discoveredFrom": null,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "policy:chinh-sach-giao-hang",
+      "kind": "policy",
+      "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:32:55.802Z",
+      "readable": true,
+      "rawSha256": "f34e04e574060793a263d30ab99e65f4ed419cc6a5e0e8a46cd097985cea9933",
+      "contentSha256": "9f9b9642fe870d4160868849f6722d276be166c65fe3f1007be76a270fccc71e",
+      "snapshotHtml": "data/snapshots/policy__chinh-sach-giao-hang.html",
+      "snapshotText": "data/snapshots/policy__chinh-sach-giao-hang.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "policyKind": "shipping",
+      "discoveredFrom": null,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "policy:chinh-sach-thanh-toan",
+      "kind": "policy",
+      "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:33:00.462Z",
+      "readable": true,
+      "rawSha256": "7d1fa289879fd24934fd25221c49de7a28975ad8133217d62469e94c9fac719e",
+      "contentSha256": "d7fff3e1d627824f5187a20b701e8b140229833b1fffe3c8cdfe5dd4443a475a",
+      "snapshotHtml": "data/snapshots/policy__chinh-sach-thanh-toan.html",
+      "snapshotText": "data/snapshots/policy__chinh-sach-thanh-toan.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "policyKind": "payment",
+      "discoveredFrom": null,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "policy:chinh-sach-bao-mat-thong-tin",
+      "kind": "policy",
+      "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:33:02.120Z",
+      "readable": true,
+      "rawSha256": "71b08e278307999cc60cb3ad70c7864da4d370f26fa0f5a4425ce53f95b6f241",
+      "contentSha256": "df6c47852c1f26b1616d06796717ff935f64d5c7e6dc43abb38c5b49c2928f4e",
+      "snapshotHtml": "data/snapshots/policy__chinh-sach-bao-mat-thong-tin.html",
+      "snapshotText": "data/snapshots/policy__chinh-sach-bao-mat-thong-tin.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "policyKind": "privacy",
+      "discoveredFrom": null,
+      "changedSincePrevious": false
+    },
+    {
+      "id": "policy:chinh-sach-kiem-tra-hang-hoa",
+      "kind": "policy",
+      "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+      "httpStatus": 200,
+      "fetchedAt": "2026-11-16T13:33:04.891Z",
+      "readable": true,
+      "rawSha256": "e9e321649e667202a432de502fa8e9a36e71010455aba148d74e46844a204102",
+      "contentSha256": "9d0215a2c3d646779239d1a8026b4f07bc7ab4608f6b93b05c18f88fdedcc620",
+      "snapshotHtml": "data/snapshots/policy__chinh-sach-kiem-tra-hang-hoa.html",
+      "snapshotText": "data/snapshots/policy__chinh-sach-kiem-tra-hang-hoa.main.txt",
+      "error": null,
+      "containsReplacementChar": false,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "discoveredFrom": "https://hwingroup.com/ho-tro/",
+      "changedSincePrevious": false
+    }
+  ],
+  "fetchLog": [
+    {
+      "url": "https://hwingroup.com/robots.txt",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/ho-tro/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+      "status": 200,
+      "attempt": 0
+    },
+    {
+      "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+      "status": 200,
+      "attempt": 0
+    }
+  ]
+}

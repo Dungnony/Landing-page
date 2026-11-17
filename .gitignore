@@ -1,0 +1,26 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+
+# Prisma client được sinh lại bằng `prisma generate`
+src/generated/
+
+# Secret: không bao giờ commit
+.env
+.env.*
+!.env.example
+
+.vercel/
+.DS_Store
+npm-debug.log*
+evals/out/
+backups/
+
+# Job fine-tuning (chứa job id)
+finetune/runs/
+# Cấu hình Claude Code trên máy cá nhân
+.claude/settings.local.json

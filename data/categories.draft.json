@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generator": "scripts/hwin/collect.mjs",
+    "status": "draft",
+    "pagesFetched": 13,
+    "limits": {
+      "maxPages": 20,
+      "timeoutMs": 20000,
+      "retries": 2,
+      "delayMs": 1200
+    }
+  },
+  "categories": [
+    {
+      "id": "gia-dung",
+      "slug": "gia-dung",
+      "status": "draft",
+      "name": "Gia dụng & Đời sống",
+      "sourceCategoryUrl": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
+      "note": "Chỉ thu sản phẩm được chỉ định (chảo CIWETE Royal Knight 24cm); không quét toàn bộ danh mục nguồn.",
+      "productIds": [
+        "chao-inox-ciwete-royal-knight-24cm"
+      ],
+      "source": {
+        "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+        "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+        "section": "jsonld:BreadcrumbList"
+      }
+    },
+    {
+      "id": "food",
+      "slug": "food",
+      "status": "draft",
+      "name": "Food",
+      "sourceCategoryUrl": "https://hwingroup.com/danh-muc-san-pham/food/",
+      "productIds": [
+        "bo-xuyen-tieu",
+        "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+        "com-vang-noi-oi-300gr-vua-dinh-vi",
+        "lon-den-khoi-mo-vua-dinh-vi",
+        "muoi-xuyen-tieu"
+      ],
+      "source": {
+        "sourceId": "category:food",
+        "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+        "section": "products_grid"
+      }
+    }
+  ]
+}

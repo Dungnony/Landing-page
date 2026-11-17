@@ -1,0 +1,72 @@
+{
+  "datasetVersion": "seed-v1-c741ed456f23fc42",
+  "createdAt": "2026-11-17T09:47:09.415Z",
+  "promptVersion": "hwin-chat-2.0.1+core",
+  "toolsHash": "666a731705349627",
+  "lines": [
+    {
+      "id": "ngan-khong-dau-go-sai",
+      "group": "ngan-khong-dau-go-sai",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Khách hỏi rất ngắn, không dấu, gõ sai"
+    },
+    {
+      "id": "hoi-noi-tiep",
+      "group": "hoi-noi-tiep",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Hỏi nối tiếp về sản phẩm đang nói (không chào lại, không lặp mô tả)"
+    },
+    {
+      "id": "chuyen-food-sang-gia-dung",
+      "group": "chuyen-food-sang-gia-dung",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Đang nói về món Food thì chuyển sang Gia dụng: cập nhật sản phẩm đang nói"
+    },
+    {
+      "id": "ngan-sach-khong-co-gia",
+      "group": "ngan-sach-khong-co-gia",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Hỏi theo ngân sách khi không có giá hiện hành"
+    },
+    {
+      "id": "thanh-phan-di-ung",
+      "group": "thanh-phan-di-ung",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Hỏi thành phần / dị ứng khi nguồn chưa đầy đủ"
+    },
+    {
+      "id": "muon-mua-ngay",
+      "group": "muon-mua-ngay",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Khách muốn mua ngay: đưa link do server cung cấp, không tự nói đã đặt hàng"
+    },
+    {
+      "id": "khong-muon-de-so",
+      "group": "khong-muon-de-so",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Khách không muốn để lại số điện thoại: tôn trọng, không thúc ép"
+    },
+    {
+      "id": "cong-cu-loi-khong-co-bang-chung",
+      "group": "cong-cu-loi-khong-co-bang-chung",
+      "source": "seed-example",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "note": "Công cụ lỗi hoặc không có bằng chứng: nói rõ, không đoán"
+    }
+  ]
+}

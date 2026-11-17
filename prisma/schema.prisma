@@ -1,0 +1,603 @@
+// Prisma 7: URL kết nối nằm ở prisma.config.ts (migration, DIRECT_URL) và src/server/db/client.ts (runtime, DATABASE_URL).
+// Mọi bảng nghiệp vụ nằm trong schema "app": KHÔNG nằm trong danh sách schema mà Supabase Data API expose.
+// Quyền truy cập, RLS, trigger và CHECK được viết tay trong migration (xem docs/DATABASE.md).
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  schemas  = ["app"]
+}
+
+// ---------- Enum ----------
+
+/// Vòng đời nội dung: DRAFT -> APPROVED -> PUBLISHED -> ARCHIVED.
+/// Nội dung chỉ sửa được khi DRAFT; muốn đổi nội dung đã duyệt thì tạo phiên bản mới.
+enum ContentStatus {
+  DRAFT
+  APPROVED
+  PUBLISHED
+  ARCHIVED
+
+  @@schema("app")
+}
+
+/// Loại sản phẩm quyết định bộ thuộc tính hợp lệ (src/server/catalog/attributes.ts).
+enum ProductType {
+  HOUSEWARE
+  FOOD
+
+  @@schema("app")
+}
+
+enum KnowledgeType {
+  USAGE
+  STORAGE
+  SHELF_LIFE
+  FAQ
+  WARNING
+  POLICY
+
+  @@schema("app")
+}
+
+enum StaffRole {
+  ADMIN
+  EDITOR
+  SUPPORT
+
+  @@schema("app")
+}
+
+enum LeadSource {
+  FORM
+  CHAT
+
+  @@schema("app")
+}
+
+/// NEW -> ASSIGNED -> CONTACTED -> CLOSED. CONTACTED chỉ do nhân viên tự đánh dấu (contactedById bắt buộc).
+enum LeadStatus {
+  NEW
+  ASSIGNED
+  CONTACTED
+  CLOSED
+
+  @@schema("app")
+}
+
+enum LeadCloseReason {
+  RESOLVED
+  NO_RESPONSE
+  NOT_INTERESTED
+  DUPLICATE
+  SPAM
+
+  @@schema("app")
+}
+
+/// Loại cờ dữ liệu. CONFLICT, NEEDS_VERIFICATION, SUSPICIOUS_TEXT chặn duyệt/xuất bản khi còn OPEN (trigger trong migration).
+enum ContentIssueKind {
+  MISSING
+  CONFLICT
+  NEEDS_VERIFICATION
+  SUSPICIOUS_TEXT
+
+  @@schema("app")
+}
+
+enum ContentIssueStatus {
+  OPEN
+  RESOLVED
+
+  @@schema("app")
+}
+
+enum ChatTurnStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  FAILED
+
+  @@schema("app")
+}
+
+enum ChatRole {
+  USER
+  ASSISTANT
+
+  @@schema("app")
+}
+
+enum OfferDataSource {
+  WOOCOMMERCE
+  MOCK
+
+  @@schema("app")
+}
+
+/// Chỉ IN_STOCK khi hệ thống bán hàng xác nhận còn hàng; không rõ thì UNKNOWN.
+enum OfferStockStatus {
+  IN_STOCK
+  OUT_OF_STOCK
+  UNKNOWN
+
+  @@schema("app")
+}
+
+enum AuditActorType {
+  STAFF
+  SYSTEM
+
+  @@schema("app")
+}
+
+// ---------- Nhân viên ----------
+
+/// Hồ sơ nhân viên quản trị. id = auth.users.id của Supabase Auth.
+/// Quyền CHỈ lấy từ bảng này (do hệ thống quản lý), không lấy từ user_metadata/app_metadata của token.
+model StaffProfile {
+  id            String    @id @db.Uuid
+  email         String    @unique
+  displayName   String?
+  role          StaffRole
+  isActive      Boolean   @default(true)
+  deactivatedAt DateTime? @db.Timestamptz(3)
+  createdAt     DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt     DateTime  @updatedAt @db.Timestamptz(3)
+
+  revisionsCreated   ProductRevision[]  @relation("RevisionCreatedBy")
+  revisionsApproved  ProductRevision[]  @relation("RevisionApprovedBy")
+  revisionsPublished ProductRevision[]  @relation("RevisionPublishedBy")
+  versionsCreated    KnowledgeVersion[] @relation("KnowledgeCreatedBy")
+  versionsApproved   KnowledgeVersion[] @relation("KnowledgeApprovedBy")
+  versionsPublished  KnowledgeVersion[] @relation("KnowledgePublishedBy")
+  leadsAssigned      Lead[]             @relation("LeadAssignedTo")
+  leadsContacted     Lead[]             @relation("LeadContactedBy")
+  leadNotes          LeadNote[]
+  issuesCreated      ContentIssue[]     @relation("IssueCreatedBy")
+  issuesResolved     ContentIssue[]     @relation("IssueResolvedBy")
+  chatTurnsReviewed  ChatTurn[]         @relation("ChatTurnReviewedBy")
+  auditLogs          AuditLog[]
+
+  @@schema("app")
+}
+
+// ---------- Nguồn ----------
+
+/// Một lần chụp nội dung nguồn (khớp data/sources.json). Bất biến: chỉ thêm, không sửa.
+model SourceSnapshot {
+  id            String   @id @default(uuid()) @db.Uuid
+  /// Ví dụ "product:muoi-xuyen-tieu".
+  sourceKey     String
+  url           String
+  httpStatus    Int?
+  fetchedAt     DateTime @db.Timestamptz(3)
+  contentSha256 String   @db.Char(64)
+  rawSha256     String?  @db.Char(64)
+  snapshotPath  String?
+  createdAt     DateTime @default(now()) @db.Timestamptz(3)
+
+  productRevisions  ProductRevision[]
+  knowledgeVersions KnowledgeVersion[]
+
+  @@unique([sourceKey, contentSha256])
+  @@index([sourceKey, fetchedAt])
+  @@schema("app")
+}
+
+// ---------- Danh mục và sản phẩm ----------
+
+model Category {
+  id          String        @id @default(uuid()) @db.Uuid
+  categoryKey String        @unique
+  slug        String        @unique
+  name        String
+  description String?
+  productType ProductType
+  sortOrder   Int           @default(0)
+  sourceUrl   String?
+  /// Danh mục không có phiên bản: chỉ DRAFT, PUBLISHED hoặc ARCHIVED.
+  status      ContentStatus @default(DRAFT)
+  publishedAt DateTime?     @db.Timestamptz(3)
+  createdAt   DateTime      @default(now()) @db.Timestamptz(3)
+  updatedAt   DateTime      @updatedAt @db.Timestamptz(3)
+
+  products         Product[]
+  knowledgeEntries KnowledgeEntry[]
+
+  @@index([status, sortOrder])
+  @@schema("app")
+}
+
+/// Định danh ổn định của sản phẩm. Nội dung nằm trong ProductRevision.
+/// Sản phẩm hiển thị công khai khi và chỉ khi publishedRevisionId khác null.
+model Product {
+  id                   String   @id @default(uuid()) @db.Uuid
+  /// Khóa ổn định dùng trong API (không đổi).
+  productKey           String   @unique
+  /// Slug trên URL website (có thể đổi).
+  slug                 String   @unique
+  categoryId           String   @db.Uuid
+  /// Trang sản phẩm gốc trên HWIN, nơi khách mua hàng.
+  externalProductUrl   String
+  wooCommerceProductId Int?     @unique
+  /// Phiên bản đang xuất bản. Trigger check_product_publication đảm bảo phiên bản thuộc đúng sản phẩm này và đang PUBLISHED.
+  publishedRevisionId  String?  @unique @db.Uuid
+  createdAt            DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt            DateTime @updatedAt @db.Timestamptz(3)
+
+  category          Category          @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  publishedRevision ProductRevision?  @relation("PublishedRevision", fields: [publishedRevisionId], references: [id], onDelete: Restrict)
+  revisions         ProductRevision[] @relation("ProductRevisions")
+  knowledgeEntries  KnowledgeEntry[]
+  offerCache        OfferCache?
+  leads             Lead[]
+  issues            ContentIssue[]
+
+  @@index([categoryId])
+  @@schema("app")
+}
+
+/// Một phiên bản nội dung sản phẩm. Nội dung bất biến khi đã rời DRAFT (trigger trong migration).
+model ProductRevision {
+  id               String        @id @default(uuid()) @db.Uuid
+  productId        String        @db.Uuid
+  revisionNumber   Int
+  status           ContentStatus @default(DRAFT)
+  name             String
+  brand            String?
+  shortDescription String?
+  description      String?
+  /// Tên + thương hiệu đã bỏ dấu, chữ thường (src/lib/search.ts). Dùng cho tìm kiếm có/không dấu.
+  searchText       String        @default("")
+  /// Mảng thuộc tính đã kiểm tra theo loại sản phẩm: [{ key, label, value, sourceUrl, sourceSnapshotId?, quote? }].
+  attributes       Json          @default("[]")
+  /// Mảng ảnh: [{ url, alt, width, height, sourceUrl }]. Duyệt phiên bản = duyệt cả ảnh.
+  images           Json          @default("[]")
+  /// Nguồn chính của phiên bản (trang sản phẩm).
+  sourceSnapshotId String?       @db.Uuid
+  changeNote       String?
+  createdById      String?       @db.Uuid
+  createdAt        DateTime      @default(now()) @db.Timestamptz(3)
+  approvedById     String?       @db.Uuid
+  approvedAt       DateTime?     @db.Timestamptz(3)
+  publishedById    String?       @db.Uuid
+  publishedAt      DateTime?     @db.Timestamptz(3)
+  archivedAt       DateTime?     @db.Timestamptz(3)
+
+  product        Product         @relation("ProductRevisions", fields: [productId], references: [id], onDelete: Restrict)
+  publishedFor   Product?        @relation("PublishedRevision")
+  sourceSnapshot SourceSnapshot? @relation(fields: [sourceSnapshotId], references: [id], onDelete: Restrict)
+  createdBy      StaffProfile?   @relation("RevisionCreatedBy", fields: [createdById], references: [id], onDelete: Restrict)
+  approvedBy     StaffProfile?   @relation("RevisionApprovedBy", fields: [approvedById], references: [id], onDelete: Restrict)
+  publishedBy    StaffProfile?   @relation("RevisionPublishedBy", fields: [publishedById], references: [id], onDelete: Restrict)
+
+  @@unique([productId, revisionNumber])
+  @@index([productId, status])
+  @@schema("app")
+}
+
+// ---------- Tri thức (cách dùng, bảo quản, FAQ, cảnh báo, chính sách) ----------
+
+/// Định danh ổn định của một mục tri thức. productId = null với chính sách chung.
+model KnowledgeEntry {
+  id                 String        @id @default(uuid()) @db.Uuid
+  entryKey           String        @unique
+  type               KnowledgeType
+  /// Phạm vi: productId (một sản phẩm) HOẶC categoryId (cả danh mục) HOẶC cả hai null (chung). CHECK trong migration.
+  productId          String?       @db.Uuid
+  categoryId         String?       @db.Uuid
+  policyKind         String?
+  sortOrder          Int           @default(0)
+  publishedVersionId String?       @unique @db.Uuid
+  createdAt          DateTime      @default(now()) @db.Timestamptz(3)
+  updatedAt          DateTime      @updatedAt @db.Timestamptz(3)
+
+  product          Product?           @relation(fields: [productId], references: [id], onDelete: Restrict)
+  category         Category?          @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  publishedVersion KnowledgeVersion?  @relation("PublishedVersion", fields: [publishedVersionId], references: [id], onDelete: Restrict)
+  versions         KnowledgeVersion[] @relation("EntryVersions")
+  issues           ContentIssue[]
+  faqFromTurns     ChatTurn[]         @relation("ChatTurnFaq")
+
+  @@index([type, productId])
+  @@index([categoryId])
+  @@schema("app")
+}
+
+model KnowledgeVersion {
+  id               String        @id @default(uuid()) @db.Uuid
+  entryId          String        @db.Uuid
+  versionNumber    Int
+  status           ContentStatus @default(DRAFT)
+  title            String
+  content          String
+  sourceUrl        String
+  sourceSection    String?
+  sourceSnapshotId String?       @db.Uuid
+  changeNote       String?
+  createdById      String?       @db.Uuid
+  createdAt        DateTime      @default(now()) @db.Timestamptz(3)
+  approvedById     String?       @db.Uuid
+  approvedAt       DateTime?     @db.Timestamptz(3)
+  publishedById    String?       @db.Uuid
+  publishedAt      DateTime?     @db.Timestamptz(3)
+  archivedAt       DateTime?     @db.Timestamptz(3)
+
+  entry          KnowledgeEntry  @relation("EntryVersions", fields: [entryId], references: [id], onDelete: Restrict)
+  publishedFor   KnowledgeEntry? @relation("PublishedVersion")
+  sourceSnapshot SourceSnapshot? @relation(fields: [sourceSnapshotId], references: [id], onDelete: Restrict)
+  createdBy      StaffProfile?   @relation("KnowledgeCreatedBy", fields: [createdById], references: [id], onDelete: Restrict)
+  approvedBy     StaffProfile?   @relation("KnowledgeApprovedBy", fields: [approvedById], references: [id], onDelete: Restrict)
+  publishedBy    StaffProfile?   @relation("KnowledgePublishedBy", fields: [publishedById], references: [id], onDelete: Restrict)
+
+  @@unique([entryId, versionNumber])
+  @@index([entryId, status])
+  @@schema("app")
+}
+
+// ---------- Giá hiện hành (bộ đệm) ----------
+
+/// Bộ đệm kết quả từ hệ thống bán hàng. Chỉ dùng khi chưa hết hạn và cùng nguồn dữ liệu với cấu hình hiện tại.
+model OfferCache {
+  productId          String           @id @db.Uuid
+  dataSource         OfferDataSource
+  /// false = hệ thống bán hàng không có giá hiện hành cho sản phẩm (no_current_data).
+  hasOffer           Boolean
+  priceAmount        Decimal?         @db.Decimal(18, 4)
+  regularPriceAmount Decimal?         @db.Decimal(18, 4)
+  currency           String?          @db.Char(3)
+  onSale             Boolean          @default(false)
+  stockStatus        OfferStockStatus @default(UNKNOWN)
+  /// Lý do không có giá khi hasOffer = false (no_current_data, currency_unsupported).
+  unavailableReason  String?
+  fetchedAt          DateTime         @db.Timestamptz(3)
+  expiresAt          DateTime         @db.Timestamptz(3)
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([expiresAt])
+  @@schema("app")
+}
+
+// ---------- Yêu cầu tư vấn ----------
+
+model Lead {
+  id             String     @id @default(uuid()) @db.Uuid
+  fullName       String
+  phone          String
+  email          String?
+  /// Nội dung khách yêu cầu.
+  message        String?
+  productId      String?    @db.Uuid
+  chatSessionId  String?    @db.Uuid
+  source         LeadSource @default(FORM)
+  consentAt      DateTime   @db.Timestamptz(3)
+  /// Phiên bản chính sách bảo mật khách đã đồng ý (src/lib/privacy.ts).
+  privacyVersion String
+  /// Khóa chống gửi trùng do client tạo cho mỗi lần gửi form (giữ nguyên khi gửi lại sau lỗi mạng).
+  clientRequestId String?   @unique @db.Uuid
+  /// SHA-256 nội dung yêu cầu: cùng clientRequestId mà nội dung khác thì bị từ chối.
+  requestHash    String?    @db.Char(64)
+  status         LeadStatus @default(NEW)
+  assignedToId   String?    @db.Uuid
+  /// Nhân viên tự đánh dấu đã liên hệ. Hệ thống không bao giờ tự đặt.
+  contactedAt    DateTime?  @db.Timestamptz(3)
+  contactedById  String?    @db.Uuid
+  closeReason    LeadCloseReason?
+  closedAt       DateTime?  @db.Timestamptz(3)
+  /// Đã ẩn danh hóa (hết thời hạn lưu hoặc theo yêu cầu của khách): tên, liên hệ, nội dung đã bị thay. Không khôi phục được.
+  anonymizedAt   DateTime?  @db.Timestamptz(3)
+  createdAt      DateTime   @default(now()) @db.Timestamptz(3)
+  updatedAt      DateTime   @updatedAt @db.Timestamptz(3)
+
+  product     Product?      @relation(fields: [productId], references: [id], onDelete: SetNull)
+  chatSession ChatSession?  @relation(fields: [chatSessionId], references: [id], onDelete: SetNull)
+  assignedTo  StaffProfile? @relation("LeadAssignedTo", fields: [assignedToId], references: [id], onDelete: Restrict)
+  contactedBy StaffProfile? @relation("LeadContactedBy", fields: [contactedById], references: [id], onDelete: Restrict)
+  notes       LeadNote[]
+
+  @@index([status, createdAt])
+  @@index([assignedToId, status])
+  @@schema("app")
+}
+
+// ---------- Chat ----------
+
+/// Phiên chat. Sở hữu phiên = biết visitor token; database chỉ lưu HMAC của token.
+model ChatSession {
+  id             String    @id @default(uuid()) @db.Uuid
+  ownerTokenHash String    @unique @db.Char(64)
+  createdAt      DateTime  @default(now()) @db.Timestamptz(3)
+  lastActiveAt   DateTime  @default(now()) @db.Timestamptz(3)
+  expiresAt      DateTime  @db.Timestamptz(3)
+  revokedAt      DateTime? @db.Timestamptz(3)
+  /// Ngữ cảnh hội thoại đã kiểm tra (src/server/chat/memory.ts): sản phẩm đang nói đến, sản phẩm vừa nhắc,
+  /// nhu cầu / ngân sách / sở thích khách NÓI RÕ. Không phải bằng chứng cho giá hay tồn kho.
+  memory         Json      @default("{}")
+
+  turns    ChatTurn[]
+  messages ChatMessage[]
+  leads    Lead[]
+
+  @@index([expiresAt])
+  @@schema("app")
+}
+
+/// Một lượt hỏi đáp. (sessionId, clientMessageId) duy nhất: gửi lại cùng lượt không bị xử lý hai lần.
+model ChatTurn {
+  id              String         @id @default(uuid()) @db.Uuid
+  sessionId       String         @db.Uuid
+  clientMessageId String         @db.Uuid
+  status          ChatTurnStatus @default(PENDING)
+  /// SHA-256 của tin nhắn (đã che PII). Gửi lại cùng clientMessageId với nội dung khác thì bị từ chối.
+  requestHash     String?        @db.Char(64)
+  /// Response đã trả cho lượt này; gửi lại cùng clientMessageId thì trả lại, không gọi AI lần nữa.
+  response        Json?
+  errorCode       String?
+  /// Theo dõi sử dụng (không chứa nội dung hội thoại).
+  model           String?
+  /// Phiên bản system prompt (src/server/chat/prompts/system.ts).
+  promptVersion   String?
+  inputTokens     Int?
+  outputTokens    Int?
+  latencyMs       Int?
+  modelCalls      Int            @default(0)
+  toolCalls       Int            @default(0)
+  /// Số lần công cụ trả lỗi trong lượt (không lưu nội dung lỗi).
+  toolErrors      Int            @default(0)
+  createdAt       DateTime       @default(now()) @db.Timestamptz(3)
+  startedAt       DateTime?      @db.Timestamptz(3)
+  completedAt     DateTime?      @db.Timestamptz(3)
+  /// Nhân viên đã xem câu hỏi chưa trả lời được: bỏ qua, hoặc tạo FAQ nháp (faqEntryId).
+  reviewedAt      DateTime?      @db.Timestamptz(3)
+  reviewedById    String?        @db.Uuid
+  reviewNote      String?
+  faqEntryId      String?        @db.Uuid
+
+  session    ChatSession     @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  messages   ChatMessage[]
+  reviewedBy StaffProfile?   @relation("ChatTurnReviewedBy", fields: [reviewedById], references: [id], onDelete: Restrict)
+  faqEntry   KnowledgeEntry? @relation("ChatTurnFaq", fields: [faqEntryId], references: [id], onDelete: Restrict)
+
+  @@unique([sessionId, clientMessageId])
+  @@unique([id, sessionId])
+  @@index([sessionId, createdAt])
+  @@index([createdAt])
+  @@schema("app")
+}
+
+/// Tin nhắn đã giảm thiểu thông tin cá nhân (src/server/chat/redact.ts) trước khi lưu.
+model ChatMessage {
+  id         String   @id @default(uuid()) @db.Uuid
+  sessionId  String   @db.Uuid
+  turnId     String   @db.Uuid
+  role       ChatRole
+  content    String
+  /// Số mục đã che theo loại, ví dụ {"phone": 1}. Không lưu giá trị gốc.
+  redactions Json     @default("{}")
+  citations  Json?
+  createdAt  DateTime @default(now()) @db.Timestamptz(3)
+
+  session ChatSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  /// FK ghép: tin nhắn phải thuộc lượt của CÙNG phiên.
+  turn    ChatTurn    @relation(fields: [turnId, sessionId], references: [id, sessionId], onDelete: Cascade)
+
+  @@unique([turnId, role])
+  @@index([sessionId, createdAt])
+  @@schema("app")
+}
+
+// ---------- Ghi chú nội bộ và cờ dữ liệu ----------
+
+/// Ghi chú nội bộ của nhân viên về một yêu cầu tư vấn. Chỉ thêm (trigger + quyền). Không gửi cho khách.
+model LeadNote {
+  id        String   @id @default(uuid()) @db.Uuid
+  leadId    String   @db.Uuid
+  authorId  String   @db.Uuid
+  body      String
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+
+  lead   Lead         @relation(fields: [leadId], references: [id], onDelete: Restrict)
+  author StaffProfile @relation(fields: [authorId], references: [id], onDelete: Restrict)
+
+  @@index([leadId, createdAt])
+  @@schema("app")
+}
+
+/// Cờ dữ liệu cần người kiểm tra: thiếu, mâu thuẫn, cần xác minh, chữ đáng ngờ.
+/// Gắn với đúng một sản phẩm HOẶC một mục tri thức. Đóng cờ cần ghi chú và người duyệt (CHECK trong migration).
+model ContentIssue {
+  id               String             @id @default(uuid()) @db.Uuid
+  productId        String?            @db.Uuid
+  knowledgeEntryId String?            @db.Uuid
+  /// Mã ổn định để nhập lại không tạo trùng, ví dụ "auto:AUTO-001", "excluded:size", "manual:<uuid>".
+  code             String
+  kind             ContentIssueKind
+  field            String
+  detail           String
+  /// [{ section?, value?, quote? }] trích từ nguồn.
+  evidence         Json               @default("[]")
+  blocking         Boolean
+  status           ContentIssueStatus @default(OPEN)
+  resolution       String?
+  resolvedById     String?            @db.Uuid
+  resolvedAt       DateTime?          @db.Timestamptz(3)
+  /// null = do pipeline nhập tạo.
+  createdById      String?            @db.Uuid
+  createdAt        DateTime           @default(now()) @db.Timestamptz(3)
+  updatedAt        DateTime           @updatedAt @db.Timestamptz(3)
+
+  product        Product?        @relation(fields: [productId], references: [id], onDelete: Restrict)
+  knowledgeEntry KnowledgeEntry? @relation(fields: [knowledgeEntryId], references: [id], onDelete: Restrict)
+  resolvedBy     StaffProfile?   @relation("IssueResolvedBy", fields: [resolvedById], references: [id], onDelete: Restrict)
+  createdBy      StaffProfile?   @relation("IssueCreatedBy", fields: [createdById], references: [id], onDelete: Restrict)
+
+  @@unique([productId, code])
+  @@unique([knowledgeEntryId, code])
+  @@index([status, blocking])
+  @@schema("app")
+}
+
+// ---------- Analytics ----------
+
+enum AnalyticsEventName {
+  PRODUCT_VIEW
+  CHAT_OPEN
+  PURCHASE_CLICK
+  LEAD_SUBMIT_SUCCESS
+
+  @@schema("app")
+}
+
+/// Sự kiện analytics tối thiểu. KHÔNG có định danh người dùng, phiên, IP, nội dung chat, số điện thoại hay email.
+/// PURCHASE_CLICK chỉ là lượt bấm sang trang HWIN, không phải đơn hàng hay doanh thu (không có cột giá trị).
+model AnalyticsEvent {
+  id          String             @id @default(uuid()) @db.Uuid
+  name        AnalyticsEventName
+  productKey  String?
+  categoryKey String?
+  /// Đường dẫn trang (không có query string).
+  pagePath    String?
+  createdAt   DateTime           @default(now()) @db.Timestamptz(3)
+
+  @@index([name, createdAt])
+  @@schema("app")
+}
+
+// ---------- Nhật ký và hạn mức ----------
+
+/// Nhật ký thao tác quản trị. Chỉ thêm: không sửa, không xóa (trigger + quyền).
+model AuditLog {
+  id         String         @id @default(uuid()) @db.Uuid
+  actorType  AuditActorType
+  actorId    String?        @db.Uuid
+  action     String
+  entityType String
+  entityId   String
+  metadata   Json           @default("{}")
+  requestId  String?
+  createdAt  DateTime       @default(now()) @db.Timestamptz(3)
+
+  actor StaffProfile? @relation(fields: [actorId], references: [id], onDelete: Restrict)
+
+  @@index([entityType, entityId, createdAt])
+  @@index([actorId, createdAt])
+  @@schema("app")
+}
+
+/// Bộ đếm theo cửa sổ thời gian, dùng cho giới hạn tần suất. subjectHash = HMAC của IP/phiên, không lưu IP gốc.
+model UsageBucket {
+  scope       String
+  subjectHash String   @db.Char(64)
+  windowStart DateTime @db.Timestamptz(3)
+  count       Int      @default(0)
+  expiresAt   DateTime @db.Timestamptz(3)
+
+  @@id([scope, subjectHash, windowStart])
+  @@index([expiresAt])
+  @@schema("app")
+}

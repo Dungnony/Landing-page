@@ -1,0 +1,1314 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generator": "scripts/hwin/collect.mjs",
+    "status": "draft",
+    "pagesFetched": 13,
+    "limits": {
+      "maxPages": 20,
+      "timeoutMs": 20000,
+      "retries": 2,
+      "delayMs": 1200
+    }
+  },
+  "knowledge": [
+    {
+      "id": "chao-inox-ciwete-royal-knight-24cm--usage-1",
+      "type": "usage",
+      "productId": "chao-inox-ciwete-royal-knight-24cm",
+      "policyKind": null,
+      "title": "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?",
+      "content": "Với thiết kế tiện dụng và nhiều kích thước lựa chọn, chảo Ciwete Royal Knight có thể đồng hành cùng gia đình trong nhiều hoạt động nấu nướng:\n- Chiên, rán: Trứng, cá, thịt và nhiều món ăn khác.\n- Xào thực phẩm: Rau củ, thịt, hải sản và các món xào tổng hợp.\n- Áp chảo: Chế biến thịt, cá và các món ăn theo phong cách hiện đại.\n- Nấu nướng hằng ngày: Đáp ứng đa dạng nhu cầu chế biến trong bữa cơm gia đình.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+        "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+        "section": "tab:description",
+        "blockRange": [
+          41,
+          46
+        ]
+      }
+    },
+    {
+      "id": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--usage-1",
+      "type": "usage",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "policyKind": null,
+      "title": "Hướng dẫn sử dụng",
+      "content": "Dùng ăn trực tiếp.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+        "section": "short_description",
+        "blockRange": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--usage-2",
+      "type": "usage",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "policyKind": null,
+      "title": "Hướng dẫn sử dụng",
+      "content": "Dùng ăn trực tiếp. Tiện lợi làm món ăn nhẹ nơi công sở, mang theo đi dã ngoại, xem phim hoặc làm quà ăn vặt an toàn cho bé.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "id": "com-vang-noi-oi-300gr-vua-dinh-vi--storage-1",
+      "type": "storage",
+      "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "policyKind": null,
+      "title": "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN",
+      "content": "HDSD: Sản phẩm đã qua chế biến, sử dụng ngay sau khi mở túi (nên sử dụng ngay sau khi mở bao bì để giữ được độ giòn và hương vị thơm ngon đúng chuẩn của sản phẩm)\nHướng dẫn bảo quản sản phẩm:\n- Bảo quản sản phẩm ở nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp và nơi có nhiệt độ, độ ẩm cao.\n- Sau khi mở bao bì, cần đóng kín miệng túi hoặc bảo quản trong hộp kín để hạn chế tiếp xúc với không khí, giúp sản phẩm giữ được độ giòn.\n- Không sử dụng sản phẩm khi bao bì bị rách, hở hoặc sản phẩm có dấu hiệu bất thường.\nHạn sử dụng: Xem thông tin cụ thể được in trên bao bì sản phẩm.\nVới sự kết hợp hài hòa giữa cơm nướng vàng giòn, chà bông đậm vị và sốt gia vị đặc trưng, Cơm Vàng Nội Ơi là lựa chọn phù hợp cho những ai yêu thích các món ăn vặt mang hương vị truyền thống. Một túi 300gr tiện lợi để cả nhà cùng nhâm nhi, thưởng thức và tìm lại chút hương vị thân quen của những món quà quê.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          22,
+          29
+        ]
+      }
+    },
+    {
+      "id": "com-vang-noi-oi-300gr-vua-dinh-vi--usage-2",
+      "type": "usage",
+      "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "policyKind": null,
+      "title": "HDSD",
+      "content": "Sản phẩm đã qua chế biến, sử dụng ngay sau khi mở túi (nên sử dụng ngay sau khi mở bao bì để giữ được độ giòn và hương vị thơm ngon đúng chuẩn của sản phẩm)",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          23,
+          23
+        ]
+      }
+    },
+    {
+      "id": "com-vang-noi-oi-300gr-vua-dinh-vi--shelf_life-3",
+      "type": "shelf_life",
+      "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "policyKind": null,
+      "title": "Hạn sử dụng",
+      "content": "Xem thông tin cụ thể được in trên bao bì sản phẩm.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "id": "lon-den-khoi-mo-vua-dinh-vi--usage-1",
+      "type": "usage",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "policyKind": null,
+      "title": "HƯỚNG DẪN SỬ DỤNG",
+      "content": "- Xé thịt thành thớ nhỏ và thưởng thức trực tiếp.\n- Để tăng hương vị, có thể hấp nóng 3-5 phút trước khi ăn.\n- Ngon hơn khi ăn kèm chẩm chéo hoặc tương ớt.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          6,
+          9
+        ]
+      }
+    },
+    {
+      "id": "lon-den-khoi-mo-vua-dinh-vi--storage-2",
+      "type": "storage",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "policyKind": null,
+      "title": "HƯỚNG DẪN BẢO QUẢN",
+      "content": "- Chưa mở túi: Bảo quản ở nhiệt độ thường 5-7 ngày, ngăn mát tủ lạnh tối đa 2 tháng\n- Sau khi mở túi: Bọc kín và bảo quản trong ngăn đông.\n- Thời hạn bảo quản: Lên tới 06 tháng trong ngăn đông.\n- Thông tin cảnh báo: Vui lòng kiểm tra kỹ hạn sử dụng và tình trạng bao bì trước khi dùng. Nếu phát hiện sản phẩm có bất kỳ dấu hiệu hư hỏng nào như nấm mốc, rách hở… vui lòng không sử dụng để đảm bảo sức khỏe.\nTừ thịt lợn đen tươi ngon đến những gia vị đặc trưng của núi rừng Tây Bắc, Lợn Đen Khói Mơ mang đến trải nghiệm thưởng thức đậm đà và khác biệt. Một món đặc sản tiện lợi để nhâm nhi mỗi ngày, dùng trong những buổi tụ họp hoặc làm món quà mang hương vị Tây Bắc dành tặng người thân, bạn bè",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          10,
+          15
+        ]
+      }
+    },
+    {
+      "id": "lon-den-khoi-mo-vua-dinh-vi--storage-3",
+      "type": "storage",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "policyKind": null,
+      "title": "Chưa mở túi",
+      "content": "Bảo quản ở nhiệt độ thường 5-7 ngày, ngăn mát tủ lạnh tối đa 2 tháng",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "id": "lon-den-khoi-mo-vua-dinh-vi--storage-4",
+      "type": "storage",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "policyKind": null,
+      "title": "Sau khi mở túi",
+      "content": "Bọc kín và bảo quản trong ngăn đông.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "id": "lon-den-khoi-mo-vua-dinh-vi--storage-5",
+      "type": "storage",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "policyKind": null,
+      "title": "Thời hạn bảo quản",
+      "content": "Lên tới 06 tháng trong ngăn đông.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+        "section": "tab:description",
+        "blockRange": [
+          13,
+          13
+        ]
+      }
+    },
+    {
+      "id": "muoi-xuyen-tieu--usage-1",
+      "type": "usage",
+      "productId": "muoi-xuyen-tieu",
+      "policyKind": null,
+      "title": "HƯỚNG DẪN SỬ DỤNG",
+      "content": "Mở nắp, lấy lượng vừa đủ để dùng khi cần, đóng nắp khi không sử dụng. Dùng để chấm trái cây, chấm thịt, trộn salad.\n- Chấm trái cây: Cực kỳ hợp khi chấm các loại quả chua như xoài, cóc, ổi.\n- Chấm đồ ăn: Dùng để chấm thịt luộc, thịt nướng, hải sản hoặc các món ăn vặt.\n- Làm gia vị nêm/rắc: Có thể dùng một chút để rắc trực tiếp lên các món xào, thịt hoặc hải sản để tạo điểm nhấn bùng nổ hương vị.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:muoi-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+        "section": "tab:description",
+        "blockRange": [
+          7,
+          11
+        ]
+      }
+    },
+    {
+      "id": "muoi-xuyen-tieu--storage-2",
+      "type": "storage",
+      "productId": "muoi-xuyen-tieu",
+      "policyKind": null,
+      "title": "HƯỚNG DẪN BẢO QUẢN",
+      "content": "- Để ở nơi thoáng mát.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:muoi-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+        "section": "tab:description",
+        "blockRange": [
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "id": "muoi-xuyen-tieu--warning-3",
+      "type": "warning",
+      "productId": "muoi-xuyen-tieu",
+      "policyKind": null,
+      "title": "THÔNG TIN CẢNH BÁO AN TOÀN",
+      "content": "- Không sử dụng sản phẩm khi hết hạn sử dụng trên bao bì.\n- Không sử dụng khi thấy có dấu hiệu lạ, chảy nước hoặc biến đổi màu sắc sang đen.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "product:muoi-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+        "section": "tab:description",
+        "blockRange": [
+          14,
+          16
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--1",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Hỗ trợ khách hàng",
+      "content": "📞Gọi hotline\n💬Chat Zalo\n✉️Gửi yêu cầu",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Hỗ trợ khách hàng",
+        "blockRange": [
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--2",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Hướng dẫn mua hàng",
+      "content": "- Chọn sản phẩm và đặt hàng trên website.\n- HWIN xác nhận đơn hàng.\n- Đơn vị vận chuyển giao hàng đến bạn.\n- Kiểm tra hàng và thanh toán.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Hướng dẫn mua hàng",
+        "blockRange": [
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--3",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Giao hàng & thanh toán",
+      "content": "- Giao toàn quốc qua Giao Hàng Tiết Kiệm, J&T Express, Vietnam Post.\n- Nội thành Hà Nội 1–2 ngày, ngoại thành 2–3 ngày, tỉnh khác 3–7 ngày làm việc.\n- Thanh toán khi nhận hàng (COD) hoặc chuyển khoản ngân hàng.\nXem đầy đủ chính sách ›",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Giao hàng & thanh toán",
+        "blockRange": [
+          9,
+          13
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--4",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Kiểm tra hàng khi nhận",
+      "content": "- Được kiểm tra số lượng, chủng loại, mẫu mã và tình trạng bên ngoài (bao bì, vỏ hộp) trước khi thanh toán.\n- Không mở niêm phong, tem đảm bảo và không dùng thử sản phẩm.\n- Hàng sai hoặc hư hỏng: có quyền từ chối nhận và liên hệ HWIN để được xử lý.\nXem đầy đủ chính sách ›",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Kiểm tra hàng khi nhận",
+        "blockRange": [
+          14,
+          18
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--5",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Đổi trả & hoàn tiền",
+      "content": "- Áp dụng khi sản phẩm lỗi do nhà sản xuất, giao sai sản phẩm hoặc số lượng, hàng hư hỏng khi vận chuyển.\n- Cần video/ảnh ghi lại lúc mở kiện hàng và thông tin đơn hàng.\n- Hoàn tiền trong 1–3 ngày làm việc kể từ khi xác nhận đủ điều kiện.\nXem đầy đủ chính sách ›",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Đổi trả & hoàn tiền",
+        "blockRange": [
+          19,
+          23
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--6",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Chính sách bảo mật",
+      "content": "HWIN chỉ dùng thông tin khách hàng để xác nhận và giao đơn hàng, hỗ trợ tư vấn, giải quyết khiếu nại; không dùng ngoài các mục đích này nếu chưa có sự đồng ý của khách hàng.\nXem đầy đủ chính sách ›",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Chính sách bảo mật",
+        "blockRange": [
+          24,
+          26
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--7",
+      "type": "faq",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Tôi có được kiểm tra hàng trước khi nhận không?",
+      "content": "Có. Bạn được kiểm tra số lượng, mẫu mã và tình trạng bên ngoài. Không mở niêm phong và không dùng thử sản phẩm.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Tôi có được kiểm tra hàng trước khi nhận không?",
+        "blockRange": [
+          28,
+          29
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--8",
+      "type": "faq",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Giao hàng mất bao lâu?",
+      "content": "Nội thành Hà Nội 1–2 ngày, ngoại thành 2–3 ngày, tỉnh khác 3–7 ngày làm việc.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Giao hàng mất bao lâu?",
+        "blockRange": [
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--9",
+      "type": "faq",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Có những cách thanh toán nào?",
+      "content": "Thanh toán khi nhận hàng (COD) hoặc chuyển khoản ngân hàng.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Có những cách thanh toán nào?",
+        "blockRange": [
+          32,
+          33
+        ]
+      }
+    },
+    {
+      "id": "policy-ho-tro--10",
+      "type": "faq",
+      "productId": null,
+      "policyKind": "support",
+      "title": "Khi nào tôi được hoàn tiền?",
+      "content": "Khi sản phẩm lỗi do nhà sản xuất, giao sai hoặc hư hỏng khi vận chuyển. Tiền hoàn trong 1–3 ngày làm việc sau khi xác nhận đủ điều kiện.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ho-tro",
+        "url": "https://hwingroup.com/ho-tro/",
+        "section": "main > Khi nào tôi được hoàn tiền?",
+        "blockRange": [
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--1",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "CHÍNH SÁCH GIAO HÀNG",
+      "content": "Nhằm đảm bảo quyền lợi khách hàng và tuân thủ quy định thương mại điện tử của Bộ Công Thương Việt Nam, Hwin Group xây dựng chính sách giao hàng như sau:",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > CHÍNH SÁCH GIAO HÀNG",
+        "blockRange": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--2",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "1. Thông tin đơn vị",
+      "content": "Tên doanh nghiệp: CÔNG TY CỔ PHẦN TẬP ĐOÀN HWIN\n- Mã số thuế: 0110507138\n- Địa chỉ: Số 01 – 9th AVE và số 114 – MARKET STR – SUNRISE I – Khu đô thị The Manor Central Park, Phường Định Công, TP Hà Nội\n- Hotline: 0968689785\n- Email: hwingroup.hn@gmail.com",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 1. Thông tin đơn vị",
+        "blockRange": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--3",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "2. Phạm vi giao hàng",
+      "content": "Hwin Group hỗ trợ giao hàng trên toàn quốc thông qua các đơn vị vận chuyển uy tín.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 2. Phạm vi giao hàng",
+        "blockRange": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--4",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "3. Phương thức giao hàng",
+      "content": "Hwin hợp tác với các đơn vị vận chuyển như:\n- Giao Hàng Tiết Kiệm (GHTK)\n- J&T Express\n- Vietnam Post",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 3. Phương thức giao hàng",
+        "blockRange": [
+          9,
+          13
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--5",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "4. Thời gian giao hàng",
+      "content": "Thời gian giao hàng được tính từ khi đơn hàng được xác nhận:\n- Nội thành Hà Nội: 1 – 2 ngày làm việc\n- Ngoại thành Hà Nội: 2 – 3 ngày làm việc\n- Các tỉnh/thành khác: 3 – 7 ngày làm việc\nThời gian có thể thay đổi tùy vào:\n- Điều kiện thời tiết\n- Khu vực giao hàng\n- Đơn vị vận chuyển",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 4. Thời gian giao hàng",
+        "blockRange": [
+          14,
+          22
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--6",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "5. Phí vận chuyển",
+      "content": "Phí vận chuyển sẽ được thông báo cụ thể khi khách hàng đặt hàng\nCó thể thay đổi tùy theo khu vực và đơn vị vận chuyển",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 5. Phí vận chuyển",
+        "blockRange": [
+          23,
+          25
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--7",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "6. Quy trình giao nhận",
+      "content": "- Bước 1: Khách hàng đặt hàng trên website\n- Bước 2: Hwin xác nhận đơn hàng\n- Bước 3: Đơn vị vận chuyển tiến hành giao hàng\n- Bước 4: Khách hàng nhận hàng và thanh toán (nếu COD)",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 6. Quy trình giao nhận",
+        "blockRange": [
+          26,
+          30
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--8",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "7. Trách nhiệm trong quá trình giao hàng",
+      "content": "Đối với Hwin Group:\n- Đảm bảo cung cấp thông tin đơn hàng chính xác\n- Phối hợp với đơn vị vận chuyển để giao hàng đúng thời gian dự kiến\nĐối với đơn vị vận chuyển:\n- Giao hàng đúng người nhận\n- Đảm bảo hàng hóa nguyên vẹn khi giao",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 7. Trách nhiệm trong quá trình giao hàng",
+        "blockRange": [
+          31,
+          37
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--9",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "8. Xử lý chậm trễ hoặc sự cố",
+      "content": "Trong trường hợp phát sinh:\n- Giao hàng chậm so với dự kiến\n- Hàng hóa bị hư hỏng hoặc thất lạc\nHwin sẽ:\n- Chủ động thông báo cho khách hàng\n- Tiếp nhận và xử lý trong vòng 24 – 48 giờ làm việc\n- Hỗ trợ đổi trả hoặc bồi thường theo quy định\nKhách hàng có quyền:\n- Từ chối nhận hàng\n- Yêu cầu hủy đơn nếu giao hàng chậm không hợp lý\nLiên hệ hỗ trợ:\n- Hotline: 0968689785\n- Email: hwingroup.hn@gmail.com",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 8. Xử lý chậm trễ hoặc sự cố",
+        "blockRange": [
+          38,
+          51
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--10",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "9. Trường hợp giao hàng không thành công",
+      "content": "Trong trường hợp không liên hệ được người nhận hoặc thông tin không chính xác, đơn hàng có thể bị hoàn về\nHwin sẽ liên hệ lại để xác nhận giao lại\nChi phí phát sinh (nếu có): Khách hàng có thể chịu phí vận chuyển lại nếu lỗi phát sinh từ phía khách hàng",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 9. Trường hợp giao hàng không thành công",
+        "blockRange": [
+          52,
+          55
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--11",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "10. Yêu cầu thông tin giao hàng",
+      "content": "Khách hàng cần cung cấp đầy đủ và chính xác:\n- Họ tên\n- Số điện thoại\n- Địa chỉ nhận hàng\nHwin không chịu trách nhiệm đối với các trường hợp giao hàng chậm hoặc thất lạc do thông tin cung cấp không chính xác.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 10. Yêu cầu thông tin giao hàng",
+        "blockRange": [
+          56,
+          61
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-giao-hang--12",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "shipping",
+      "title": "11. Cam kết",
+      "content": "Hwin Group cam kết:\n- Giao hàng đúng thỏa thuận\n- Bảo vệ quyền lợi khách hàng\n- Tuân thủ các quy định về thương mại điện tử hiện hành\nChúng tôi hy vọng Chính sách giao hàng này đã giúp bạn nắm rõ các quy trình và thời gian vận chuyển để có thể chủ động đón nhận sản phẩm từ HWIN. Sự hài lòng và niềm tin của bạn trong từng đơn hàng chính là cam kết cho sự nỗ lực không ngừng của đội ngũ chúng tôi. Nếu bạn cần hỗ trợ về tình trạng đơn hàng hoặc có bất kỳ yêu cầu đặc biệt nào về vận chuyển, xin vui lòng liên hệ ngay với bộ phận chăm sóc khách hàng của HWIN để được hỗ trợ kịp thời.\nTrân trọng cảm ơn bạn đã tin tưởng và đồng hành cùng chúng tôi!",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-giao-hang",
+        "url": "https://hwingroup.com/chinh-sach-giao-hang/",
+        "section": "main > 11. Cam kết",
+        "blockRange": [
+          62,
+          68
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-thanh-toan--1",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "payment",
+      "title": "CHÍNH SÁCH THANH TOÁN",
+      "content": "Tại HWIN, chúng tôi luôn nỗ lực mang lại sự thuận tiện, nhanh chóng và an toàn tuyệt đối cho khách hàng trong mọi giao dịch. Chính sách thanh toán này được xây dựng nhằm cung cấp các hướng dẫn chi tiết, minh bạch về các phương thức thanh toán, quy trình giao dịch cũng như các quy định liên quan. Chúng tôi hợp tác với các cổng thanh toán uy tín và áp dụng các tiêu chuẩn bảo mật mã hóa cao nhất, giúp bạn hoàn toàn yên tâm trải nghiệm dịch vụ và mua sắm một cách suôn sẻ, dễ dàng.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-thanh-toan",
+        "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+        "section": "main > CHÍNH SÁCH THANH TOÁN",
+        "blockRange": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-thanh-toan--2",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "payment",
+      "title": "1. Phương thức thanh toán",
+      "content": "Hwin Group áp dụng các phương thức thanh toán sau:\n1.1 Thanh toán khi nhận hàng (COD)\n- Khách hàng thanh toán trực tiếp cho đơn vị vận chuyển khi nhận hàng\n- Được kiểm tra hàng hóa trước khi thanh toán theo chính sách kiểm hàng\n1.2 Thanh toán chuyển khoản\nKhách hàng có thể thanh toán qua chuyển khoản ngân hàng:\n- Chủ tài khoản: CÔNG TY CỔ PHẦN TẬP ĐOÀN HWIN\n- Số tài khoản: 4712038888\n- Ngân hàng: Ngân hàng Vietcombank\n- Nội dung chuyển khoản: Tên + Số điện thoại + Mã đơn hàng\nSau khi chuyển khoản, khách hàng vui lòng liên hệ xác nhận qua:\n- Hotline:0968689785\n- Email: hwingroup.hn@gmail.com",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-thanh-toan",
+        "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+        "section": "main > 1. Phương thức thanh toán",
+        "blockRange": [
+          1,
+          14
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-thanh-toan--3",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "payment",
+      "title": "2. Quy định thanh toán",
+      "content": "Khách hàng có trách nhiệm thanh toán đầy đủ giá trị đơn hàng\nCó quyền kiểm tra sản phẩm trước khi thanh toán\nTrong trường hợp từ chối nhận hàng, khách hàng cần thông báo rõ lý do\nHwin cam kết: Không phát sinh chi phí ẩn ngoài giá trị đơn hàng đã xác nhận",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-thanh-toan",
+        "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+        "section": "main > 2. Quy định thanh toán",
+        "blockRange": [
+          15,
+          19
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-thanh-toan--4",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "payment",
+      "title": "3. Quy trình thanh toán",
+      "content": "- Bước 1: Khách hàng đặt hàng trên website\n- Bước 2: Hwin xác nhận đơn hàng\n- Bước 3: Đơn vị vận chuyển giao hàng\n- Bước 4: Khách hàng kiểm tra và thanh toán",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-thanh-toan",
+        "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+        "section": "main > 3. Quy trình thanh toán",
+        "blockRange": [
+          20,
+          24
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-thanh-toan--5",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "payment",
+      "title": "4. Chính sách hoàn tiền",
+      "content": "4.1 Trường hợp áp dụng\nHwin thực hiện hoàn tiền khi:\n- Sản phẩm lỗi do nhà sản xuất\n- Giao sai sản phẩm hoặc sai số lượng\n- Hàng bị hư hỏng trong quá trình vận chuyển\n4.2 Thời gian hoàn tiền\n- Từ 1 – 3 ngày làm việc kể từ khi xác nhận đủ điều kiện\n4.3 Phương thức hoàn tiền\n- Chuyển khoản ngân hàng\n- Hoàn tiền theo phương thức thanh toán ban đầu (nếu có)",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-thanh-toan",
+        "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+        "section": "main > 4. Chính sách hoàn tiền",
+        "blockRange": [
+          25,
+          35
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-thanh-toan--6",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "payment",
+      "title": "5. Bảo mật thông tin thanh toán",
+      "content": "Hwin cam kết:\n- Không lưu trữ thông tin thẻ ngân hàng của khách hàng\n- Không chia sẻ thông tin thanh toán cho bên thứ ba\n- Áp dụng các biện pháp bảo mật trong quá trình thanh toán\n- Thông tin chỉ được cung cấp khi có yêu cầu từ cơ quan nhà nước có thẩm quyền theo quy định pháp luật.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-thanh-toan",
+        "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+        "section": "main > 5. Bảo mật thông tin thanh toán",
+        "blockRange": [
+          36,
+          41
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-thanh-toan--7",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "payment",
+      "title": "6. Cam kết",
+      "content": "Hwin Group cam kết:\n- Tuân thủ đầy đủ các quy định về thanh toán trong thương mại điện tử\n- Đảm bảo quyền lợi và an toàn cho khách hàng\n- Cung cấp thông tin thanh toán minh bạch, rõ ràng\nChúng tôi hy vọng rằng các Chính sách bảo mật và Chính sách thanh toán trên đã cung cấp cho bạn những thông tin minh bạch, rõ ràng để an tâm trải nghiệm dịch vụ tại HWIN. Sự tin tưởng và đồng hành của khách hàng là động lực lớn nhất để chúng tôi không ngừng hoàn thiện và nâng cao chất lượng phục vụ. Nếu bạn có bất kỳ câu hỏi, thắc mắc hoặc cần hỗ trợ thêm, xin vui lòng liên hệ trực tiếp với đội ngũ chăm sóc khách hàng của chúng tôi để được giải đáp tận tình và nhanh chóng nhất.\nTrân trọng cảm ơn bạn đã lựa chọn HWIN!",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-thanh-toan",
+        "url": "https://hwingroup.com/chinh-sach-thanh-toan/",
+        "section": "main > 6. Cam kết",
+        "blockRange": [
+          42,
+          48
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--1",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "CHÍNH SÁCH BẢO MẬT THÔNG TIN",
+      "content": "Tại HWIN, chúng tôi hiểu rằng sự riêng tư và bảo mật thông tin cá nhân là một trong những ưu tiên hàng đầu của khách hàng. Chính sách bảo mật này được xây dựng nhằm minh bạch hóa cách chúng tôi thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu của bạn khi bạn truy cập, đăng ký hoặc sử dụng các dịch vụ của chúng tôi.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > CHÍNH SÁCH BẢO MẬT THÔNG TIN",
+        "blockRange": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--2",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "1 Mục đích và phạm vi thu thập thông tin",
+      "content": "Hwin thu thập thông tin khách hàng khi đăng ký tài khoản hoặc đặt hàng trên website, bao gồm:\n- Họ và tên\n- Số điện thoại\n- Email\n- Địa chỉ giao hàng\nThông tin được sử dụng nhằm:\n- Xử lý đơn hàng\n- Liên hệ giao hàng\n- Nâng cao chất lượng dịch vụ",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > 1 Mục đích và phạm vi thu thập thông tin",
+        "blockRange": [
+          1,
+          10
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--3",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "2. Phạm vi sử dụng thông tin",
+      "content": "Thông tin khách hàng được sử dụng để:\n- Xác nhận đơn hàng và giao hàng\n- Hỗ trợ, tư vấn khách hàng\n- Giải quyết khiếu nại, chăm sóc khách hàng\nHwin cam kết không sử dụng thông tin ngoài các mục đích trên nếu không có sự đồng ý của khách hàng.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > 2. Phạm vi sử dụng thông tin",
+        "blockRange": [
+          11,
+          16
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--4",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "3. Thời gian và nơi lưu trữ thông tin",
+      "content": "Thông tin khách hàng được lưu trữ tại hệ thống máy chủ của Hwin\nThời gian lưu trữ: cho đến khi khách hàng yêu cầu xóa hoặc theo quy định pháp luật\nThông tin đơn vị quản lý dữ liệu:\n- Tên doanh nghiệp: CÔNG TY CỔ PHẦN TẬP ĐOÀN HWIN\n- Mã số doanh nghiệp: 0110507138\n- Địa chỉ: Số 01 – 9th AVE và số 114 – MARKET STR – SUNRISE I – KĐT The Manor Central Park, P. Định Công, Hà Nội\n- Hotline: 0968689785\n- Email: hwingroup.hn@gmail.com\nBộ phận quản lý dữ liệu: Hwin Group – Bộ phận Chăm sóc khách hàng",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > 3. Thời gian và nơi lưu trữ thông tin",
+        "blockRange": [
+          17,
+          26
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--5",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "4. Quyền của khách hàng đối với thông tin cá nhân",
+      "content": "Quyền của khách hàng về quản lý thông tin cá nhân\n- Kiểm tra, cập nhật, chỉnh sửa thông tin cá nhân\n- Yêu cầu xóa dữ liệu khi không còn nhu cầu\n- Gửi khiếu nại về việc sử dụng thông tin\nCách thức thực hiện khiếu nại:\nKhách hàng có thể liên hệ qua:\n- Hotline: 0968689785\n- Email: hwingroup.hn@gmail.com\nThời gian xử lý:\n- Trong vòng 24 – 72 giờ làm việc kể từ khi tiếp nhận yêu cầu",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > 4. Quyền của khách hàng đối với thông tin cá nhân",
+        "blockRange": [
+          27,
+          37
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--6",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "5. Đối tượng được tiếp cận thông tin",
+      "content": "Thông tin khách hàng có thể được cung cấp cho:\n- Bộ phận nội bộ của Hwin để xử lý đơn hàng\n- Đơn vị vận chuyển để giao hàng\n- Cơ quan nhà nước có thẩm quyền khi có yêu cầu hợp pháp\nHwin không chia sẻ thông tin cho bên thứ ba vì mục đích thương mại.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > 5. Đối tượng được tiếp cận thông tin",
+        "blockRange": [
+          38,
+          43
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--7",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "6. Biện pháp bảo mật thông tin",
+      "content": "Hwin áp dụng các biện pháp bảo mật:\n- Mã hóa dữ liệu trong quá trình truyền tải\n- Phân quyền truy cập thông tin nội bộ\n- Lưu trữ dữ liệu trên hệ thống bảo mật",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > 6. Biện pháp bảo mật thông tin",
+        "blockRange": [
+          44,
+          48
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-bao-mat-thong-tin--8",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "privacy",
+      "title": "7. Cam kết bảo mật thông tin",
+      "content": "Hwin cam kết:\n- Không mua bán hoặc trao đổi thông tin khách hàng\n- Chỉ sử dụng thông tin khi có sự đồng ý của khách hàng hoặc theo quy định pháp luật\n- Tuân thủ các quy định về bảo mật thông tin trong thương mại điện tử\nHwin có quyền từ chối phục vụ nếu phát hiện thông tin giả mạo hoặc có dấu hiệu vi phạm pháp luật.\nChúng tôi cam kết tuyệt đối tuân thủ các quy định pháp luật hiện hành về bảo vệ dữ liệu, đồng thời áp dụng các tiêu chuẩn công nghệ tiên tiến nhất để đảm bảo rằng thông tin của bạn luôn được an toàn và bảo mật trong mọi tình huống.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-bao-mat-thong-tin",
+        "url": "https://hwingroup.com/chinh-sach-bao-mat-thong-tin/",
+        "section": "main > 7. Cam kết bảo mật thông tin",
+        "blockRange": [
+          49,
+          55
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--1",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "CHÍNH SÁCH KIỂM TRA HÀNG HÓA",
+      "content": "Nhằm đảm bảo quyền lợi hợp pháp của khách hàng khi mua sắm tại HWIN GROUP, đồng thời tuân thủ các quy định của pháp luật về thương mại điện tử, chúng tôi ban hành Chính sách kiểm tra hàng hóa với các nội dung như sau:",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > CHÍNH SÁCH KIỂM TRA HÀNG HÓA",
+        "blockRange": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--2",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "1. Phạm vi áp dụng",
+      "content": "Chính sách này áp dụng đối với tất cả các đơn hàng được đặt mua thông qua website/ứng dụng chính thức của HWIN GROUP và được giao bởi các đơn vị vận chuyển.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > 1. Phạm vi áp dụng",
+        "blockRange": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--3",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "2. Quyền kiểm tra hàng hóa",
+      "content": "Khách hàng có quyền kiểm tra tình trạng bên ngoài của hàng hóa trước khi thanh toán và nhận hàng từ đơn vị vận chuyển.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > 2. Quyền kiểm tra hàng hóa",
+        "blockRange": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--4",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "3. Nội dung kiểm tra",
+      "content": "Khách hàng được kiểm tra các yếu tố sau:\n- Số lượng sản phẩm theo đơn hàng\n- Chủng loại, mẫu mã sản phẩm\n- Tình trạng bên ngoài của sản phẩm (bao bì, vỏ hộp: có bị rách, móp méo, ẩm ướt hay không)\nLưu ý:\n- Khách hàng không được phép mở niêm phong (seal) hoặc tem đảm bảo của sản phẩm.\n- Không được sử dụng thử hoặc làm thay đổi tình trạng ban đầu của sản phẩm.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > 3. Nội dung kiểm tra",
+        "blockRange": [
+          5,
+          12
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--5",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "4. Xử lý khi phát sinh vấn đề",
+      "content": "Trong quá trình kiểm tra, nếu phát hiện:\n- Sản phẩm không đúng với đơn hàng đã đặt\n- Sản phẩm có dấu hiệu hư hỏng, bể vỡ, móp méo\nKhách hàng có quyền:\n- Từ chối nhận hàng\n- Yêu cầu đơn vị vận chuyển lập biên bản xác nhận tình trạng hàng hóa (nếu có)\n- Liên hệ ngay với HWIN GROUP qua các kênh hỗ trợ để được xử lý kịp thời",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > 4. Xử lý khi phát sinh vấn đề",
+        "blockRange": [
+          13,
+          20
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--6",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "5. Xác nhận nhận hàng",
+      "content": "Khách hàng chỉ ký nhận khi đã kiểm tra và đồng ý với tình trạng hàng hóa.\nSau khi khách hàng đã ký nhận, HWIN GROUP mặc định sản phẩm đã được giao đúng và đầy đủ về mặt bên ngoài (ngoại quan) theo đơn hàng.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > 5. Xác nhận nhận hàng",
+        "blockRange": [
+          21,
+          23
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--7",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "6. Khiếu nại sau khi nhận hàng",
+      "content": "Trong trường hợp phát sinh khiếu nại sau khi đã nhận hàng, khách hàng cần cung cấp:\n- Video/ảnh ghi lại tại thời điểm mở kiện hàng\n- Thông tin đơn hàng liên quan\nHWIN GROUP sẽ tiếp nhận và xử lý theo Chính sách đổi trả và bảo hành hiện hành.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > 6. Khiếu nại sau khi nhận hàng",
+        "blockRange": [
+          24,
+          28
+        ]
+      }
+    },
+    {
+      "id": "policy-chinh-sach-kiem-tra-hang-hoa--8",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "discovered:chinh-sach-kiem-tra-hang-hoa",
+      "title": "7. Thông tin liên hệ",
+      "content": "Mọi thắc mắc hoặc yêu cầu hỗ trợ, vui lòng liên hệ:\n- Tên doanh nghiệp: CÔNG TY CỔ PHẦN TẬP ĐOÀN HWIN GROUP\n- Mã số thuế: 0110507138\n- Địa chỉ: Số 01 – 9th Avenue và số 114 – Market Street – Sunrise I, Khu đô thị The Manor Central Park, Phường Định Công, TP. Hà Nội\n- Hotline: 0968689785\n- Email: hwingroup.hn@gmail.com\nChúng tôi hy vọng Chính sách kiểm tra hàng hóa này đã mang đến cho bạn sự an tâm và minh bạch tuyệt đối trong suốt quá trình nhận hàng từ HWIN. Việc kỹ lưỡng trong khâu kiểm tra không chỉ giúp bảo vệ quyền lợi của bạn mà còn là cam kết của chúng tôi đối với chất lượng sản phẩm và dịch vụ.\nNếu bạn gặp bất kỳ vấn đề phát sinh nào hoặc cần hỗ trợ đổi trả ngay tại thời điểm nhận hàng, xin vui lòng liên hệ trực tiếp với bộ phận chăm sóc khách hàng của HWIN để được giải quyết nhanh chóng và thỏa đáng nhất.\nTrân trọng cảm ơn sự tin tưởng của bạn!",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:chinh-sach-kiem-tra-hang-hoa",
+        "url": "https://hwingroup.com/chinh-sach-kiem-tra-hang-hoa/",
+        "section": "main > 7. Thông tin liên hệ",
+        "blockRange": [
+          29,
+          38
+        ]
+      }
+    }
+  ]
+}

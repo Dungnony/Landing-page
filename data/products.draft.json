@@ -1,0 +1,3071 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generator": "scripts/hwin/collect.mjs",
+    "status": "draft",
+    "pagesFetched": 13,
+    "limits": {
+      "maxPages": 20,
+      "timeoutMs": 20000,
+      "retries": 2,
+      "delayMs": 1200
+    }
+  },
+  "products": [
+    {
+      "id": "chao-inox-ciwete-royal-knight-24cm",
+      "slug": "chao-inox-ciwete-royal-knight-24cm",
+      "status": "draft",
+      "categoryId": "gia-dung",
+      "sourceUrl": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+      "readable": true,
+      "name": {
+        "value": "CHẢO INOX CIWETE ROYAL KNIGHT 24CM",
+        "source": {
+          "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+          "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Gia dụng & Đời sống",
+        "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
+        "source": {
+          "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+          "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "li",
+            "text": "Tên sản phẩm: Chảo Inox Ciwete Royal Knight",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Thương hiệu: Ciwete – Mỹ",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Dòng sản phẩm: Royal Knight",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Kích thước: 20cm, 24cm, 28cm",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Chất liệu: Inox 304 cao cấp",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Cấu tạo đáy: 3 lớp",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Màu sắc: Vàng đồng",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Tay cầm: Thiết kế chắc chắn, cách nhiệt tốt",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Loại bếp: Bếp từ, bếp gas, bếp điện",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Chảo Inox Ciwete Royal Knight 20cm màu vàng đồng là sản phẩm gia dụng cao cấp đến từ Ciwete – thương hiệu Mỹ chuyên về các sản phẩm nhà bếp. Sở hữu thiết kế màu vàng đồng bóng sang trọng, chất liệu inox 304 cao cấp cùng cấu tạo đáy 3 lớp truyền nhiệt hiệu quả, sản phẩm không chỉ đáp ứng nhu cầu nấu nướng hằng ngày mà còn tạo điểm nhấn tinh tế cho không gian bếp.",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Với 3 kích thước 20cm, 24cm và 28cm, dòng chảo Ciwete Royal Knight mang đến nhiều lựa chọn phù hợp với từng nhu cầu chế biến, từ những món ăn đơn giản đến các bữa cơm gia đình đa dạng.",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "1. Ciwete Royal Knight – Dấu ấn sang trọng trong không gian bếp",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Ciwete là thương hiệu gia dụng đến từ Mỹ, hướng đến những sản phẩm kết hợp giữa công năng sử dụng và tính thẩm mỹ hiện đại.",
+            "path": [
+              "1. Ciwete Royal Knight – Dấu ấn sang trọng trong không gian bếp"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Dòng chảo Royal Knight nổi bật với lớp hoàn thiện màu vàng đồng bóng loáng, mang đến vẻ ngoài cao cấp và khác biệt so với những mẫu chảo inox thông thường. Thiết kế tinh tế giúp sản phẩm trở thành điểm nhấn nổi bật trong căn bếp, phù hợp với những gia đình yêu thích sự sang trọng và chỉn chu trong từng vật dụng.",
+            "path": [
+              "1. Ciwete Royal Knight – Dấu ấn sang trọng trong không gian bếp"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Thiết kế vàng đồng sang trọng, tạo điểm nhấn cho căn bếp",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Điểm thu hút đầu tiên của Ciwete Royal Knight chính là gam màu vàng đồng nổi bật, bề mặt sáng bóng và thiết kế hiện đại.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Thiết kế vàng đồng sang trọng, tạo điểm nhấn cho căn bếp"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Không chỉ là dụng cụ nấu nướng, sản phẩm còn góp phần nâng tầm thẩm mỹ cho không gian bếp, mang đến cảm giác sang trọng và cao cấp.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Thiết kế vàng đồng sang trọng, tạo điểm nhấn cho căn bếp"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Chất liệu inox 304 cao cấp, bền đẹp",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Chảo được chế tác từ inox 304 cao cấp, có khả năng chống ăn mòn và gỉ sét tốt, đáp ứng nhu cầu sử dụng thường xuyên trong gia đình.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Chất liệu inox 304 cao cấp, bền đẹp"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Chất liệu này có độ bền cao, bề mặt dễ vệ sinh và phù hợp để chế biến đa dạng món ăn, giúp người dùng an tâm hơn trong quá trình sử dụng.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Chất liệu inox 304 cao cấp, bền đẹp"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Cấu tạo đáy 3 lớp, hỗ trợ truyền nhiệt đồng đều",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Chảo Ciwete Royal Knight được thiết kế với cấu tạo đáy 3 lớp, hỗ trợ phân bổ nhiệt lượng đồng đều hơn trong quá trình nấu nướng.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Cấu tạo đáy 3 lớp, hỗ trợ truyền nhiệt đồng đều"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Nhờ đó, thực phẩm được gia nhiệt ổn định, hỗ trợ món ăn chín đều và góp phần nâng cao hiệu quả chế biến.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Cấu tạo đáy 3 lớp, hỗ trợ truyền nhiệt đồng đều"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Tay cầm chắc chắn, thuận tiện khi thao tác",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Phần tay cầm được thiết kế chắc chắn, chú trọng khả năng cách nhiệt và sự thuận tiện khi sử dụng.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Tay cầm chắc chắn, thuận tiện khi thao tác"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Kết cấu tay cầm giúp người dùng dễ dàng cầm nắm, di chuyển và thao tác trong quá trình nấu nướng. Tuy nhiên, nên sử dụng dụng cụ bảo vệ tay khi chảo nóng để đảm bảo an toàn.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Tay cầm chắc chắn, thuận tiện khi thao tác"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Dòng chảo Royal Knight có 3 lựa chọn kích thước:",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Size 20cm: Phù hợp chế biến khẩu phần nhỏ, chiên trứng, áp chảo hoặc chuẩn bị các món ăn nhanh.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Size 24cm: Kích thước linh hoạt cho nhu cầu nấu nướng hằng ngày của gia đình.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Size 28cm: Không gian rộng rãi, phù hợp khi chiên, xào hoặc chế biến lượng thực phẩm lớn hơn.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sự đa dạng về kích thước giúp người dùng dễ dàng lựa chọn sản phẩm phù hợp hoặc kết hợp nhiều size để hoàn thiện bộ dụng cụ nhà bếp.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Tương thích nhiều loại bếp, linh hoạt sử dụng",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Với thiết kế mặt đáy phẳng và cấu tạo phù hợp, chảo có thể sử dụng trên nhiều loại bếp phổ biến:",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Tương thích nhiều loại bếp, linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bếp từ.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Tương thích nhiều loại bếp, linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bếp gas.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Tương thích nhiều loại bếp, linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bếp điện.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Tương thích nhiều loại bếp, linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sự tương thích đa dạng giúp sản phẩm dễ dàng đáp ứng nhu cầu sử dụng trong nhiều không gian bếp khác nhau.",
+            "path": [
+              "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+              "Tương thích nhiều loại bếp, linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Thông tin chi tiết:",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Tên sản phẩm: Chảo Inox Ciwete Royal Knight",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Thương hiệu: Ciwete – Mỹ",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Dòng sản phẩm: Royal Knight",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Kích thước: 20cm, 24cm, 28cm",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Chất liệu: Inox 304 cao cấp",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Cấu tạo đáy: 3 lớp",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Màu sắc: Vàng đồng",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Tay cầm: Thiết kế chắc chắn, cách nhiệt tốt",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Loại bếp: Bếp từ, bếp gas, bếp điện",
+            "path": [
+              "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Với thiết kế tiện dụng và nhiều kích thước lựa chọn, chảo Ciwete Royal Knight có thể đồng hành cùng gia đình trong nhiều hoạt động nấu nướng:",
+            "path": [
+              "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Chiên, rán: Trứng, cá, thịt và nhiều món ăn khác.",
+            "path": [
+              "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Xào thực phẩm: Rau củ, thịt, hải sản và các món xào tổng hợp.",
+            "path": [
+              "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Áp chảo: Chế biến thịt, cá và các món ăn theo phong cách hiện đại.",
+            "path": [
+              "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Nấu nướng hằng ngày: Đáp ứng đa dạng nhu cầu chế biến trong bữa cơm gia đình.",
+            "path": [
+              "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "5. Vì sao nên lựa chọn Chảo Ciwete Royal Knight tại HWIN?",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "HWIN mang đến cho khách hàng cơ hội tiếp cận những sản phẩm gia dụng chất lượng từ các thương hiệu quốc tế, với định hướng chú trọng nguồn gốc, chất lượng và giá trị sử dụng.",
+            "path": [
+              "5. Vì sao nên lựa chọn Chảo Ciwete Royal Knight tại HWIN?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Chảo Inox Ciwete Royal Knight là lựa chọn đáng cân nhắc cho những gia đình đang tìm kiếm một sản phẩm có thiết kế đẹp mắt, chất liệu inox 304 cao cấp và khả năng sử dụng linh hoạt.",
+            "path": [
+              "5. Vì sao nên lựa chọn Chảo Ciwete Royal Knight tại HWIN?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ciwete Royal Knight – Không chỉ là dụng cụ nấu nướng, mà còn là điểm nhấn sang trọng cho căn bếp hiện đại.",
+            "path": [
+              "5. Vì sao nên lựa chọn Chảo Ciwete Royal Knight tại HWIN?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Liên hệ HWIN để được tư vấn chi tiết về sản phẩm và chính sách phân phối.",
+            "path": [
+              "5. Vì sao nên lựa chọn Chảo Ciwete Royal Knight tại HWIN?"
+            ]
+          }
+        ],
+        "source": {
+          "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+          "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "name": [
+          {
+            "value": "Chảo Inox Ciwete Royal Knight",
+            "label": "Tên sản phẩm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Tên sản phẩm: Chảo Inox Ciwete Royal Knight"
+            }
+          },
+          {
+            "value": "Chảo Inox Ciwete Royal Knight",
+            "label": "Tên sản phẩm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 32,
+              "quote": "Tên sản phẩm: Chảo Inox Ciwete Royal Knight"
+            }
+          }
+        ],
+        "brand": [
+          {
+            "value": "Ciwete",
+            "label": "Thương hiệu",
+            "derivedFrom": "Ciwete – Mỹ",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Ciwete – Mỹ"
+            }
+          },
+          {
+            "value": "Ciwete",
+            "label": "Thương hiệu",
+            "derivedFrom": "Ciwete – Mỹ",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 33,
+              "quote": "Thương hiệu: Ciwete – Mỹ"
+            }
+          }
+        ],
+        "brand_country": [
+          {
+            "value": "Mỹ",
+            "label": "Thương hiệu",
+            "derivedFrom": "Ciwete – Mỹ",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Ciwete – Mỹ"
+            }
+          },
+          {
+            "value": "Mỹ",
+            "label": "Thương hiệu",
+            "derivedFrom": "Ciwete – Mỹ",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 33,
+              "quote": "Thương hiệu: Ciwete – Mỹ"
+            }
+          }
+        ],
+        "product_line": [
+          {
+            "value": "Royal Knight",
+            "label": "Dòng sản phẩm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 2,
+              "quote": "Dòng sản phẩm: Royal Knight"
+            }
+          },
+          {
+            "value": "Royal Knight",
+            "label": "Dòng sản phẩm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 34,
+              "quote": "Dòng sản phẩm: Royal Knight"
+            }
+          }
+        ],
+        "size": [
+          {
+            "value": "20cm, 24cm, 28cm",
+            "label": "Kích thước",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 3,
+              "quote": "Kích thước: 20cm, 24cm, 28cm"
+            }
+          },
+          {
+            "value": "20cm, 24cm, 28cm",
+            "label": "Kích thước",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 35,
+              "quote": "Kích thước: 20cm, 24cm, 28cm"
+            }
+          }
+        ],
+        "material": [
+          {
+            "value": "Inox 304 cao cấp",
+            "label": "Chất liệu",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 4,
+              "quote": "Chất liệu: Inox 304 cao cấp"
+            }
+          },
+          {
+            "value": "Inox 304 cao cấp",
+            "label": "Chất liệu",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 36,
+              "quote": "Chất liệu: Inox 304 cao cấp"
+            }
+          }
+        ],
+        "base_construction": [
+          {
+            "value": "3 lớp",
+            "label": "Cấu tạo đáy",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 5,
+              "quote": "Cấu tạo đáy: 3 lớp"
+            }
+          },
+          {
+            "value": "3 lớp",
+            "label": "Cấu tạo đáy",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 37,
+              "quote": "Cấu tạo đáy: 3 lớp"
+            }
+          }
+        ],
+        "color": [
+          {
+            "value": "Vàng đồng",
+            "label": "Màu sắc",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 6,
+              "quote": "Màu sắc: Vàng đồng"
+            }
+          },
+          {
+            "value": "Vàng đồng",
+            "label": "Màu sắc",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 38,
+              "quote": "Màu sắc: Vàng đồng"
+            }
+          }
+        ],
+        "handle": [
+          {
+            "value": "Thiết kế chắc chắn, cách nhiệt tốt",
+            "label": "Tay cầm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 7,
+              "quote": "Tay cầm: Thiết kế chắc chắn, cách nhiệt tốt"
+            }
+          },
+          {
+            "value": "Thiết kế chắc chắn, cách nhiệt tốt",
+            "label": "Tay cầm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 39,
+              "quote": "Tay cầm: Thiết kế chắc chắn, cách nhiệt tốt"
+            }
+          }
+        ],
+        "stove_types": [
+          {
+            "value": "Bếp từ, bếp gas, bếp điện",
+            "label": "Loại bếp",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 8,
+              "quote": "Loại bếp: Bếp từ, bếp gas, bếp điện"
+            }
+          },
+          {
+            "value": "Bếp từ, bếp gas, bếp điện",
+            "label": "Loại bếp",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "3. Thông số sản phẩm Chảo Inox Ciwete Royal Knight"
+              ],
+              "blockIndex": 40,
+              "quote": "Loại bếp: Bếp từ, bếp gas, bếp điện"
+            }
+          }
+        ],
+        "category_meta": [
+          {
+            "value": "Gia dụng & Đời sống",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Gia dụng & Đời sống"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Mỹ",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Mỹ"
+            }
+          }
+        ],
+        "other": [
+          {
+            "value": "Phù hợp chế biến khẩu phần nhỏ, chiên trứng, áp chảo hoặc chuẩn bị các món ăn nhanh.",
+            "label": "Size 20cm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+                "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+              ],
+              "blockIndex": 20,
+              "quote": "Size 20cm: Phù hợp chế biến khẩu phần nhỏ, chiên trứng, áp chảo hoặc chuẩn bị các món ăn nhanh."
+            }
+          },
+          {
+            "value": "Kích thước linh hoạt cho nhu cầu nấu nướng hằng ngày của gia đình.",
+            "label": "Size 24cm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+                "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+              ],
+              "blockIndex": 21,
+              "quote": "Size 24cm: Kích thước linh hoạt cho nhu cầu nấu nướng hằng ngày của gia đình."
+            }
+          },
+          {
+            "value": "Không gian rộng rãi, phù hợp khi chiên, xào hoặc chế biến lượng thực phẩm lớn hơn.",
+            "label": "Size 28cm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "2. 6 ưu điểm nổi bật của Chảo Inox Ciwete Royal Knight",
+                "Đa dạng kích thước, đáp ứng nhiều nhu cầu chế biến"
+              ],
+              "blockIndex": 22,
+              "quote": "Size 28cm: Không gian rộng rãi, phù hợp khi chiên, xào hoặc chế biến lượng thực phẩm lớn hơn."
+            }
+          },
+          {
+            "value": "Trứng, cá, thịt và nhiều món ăn khác.",
+            "label": "Chiên, rán",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+              ],
+              "blockIndex": 43,
+              "quote": "Chiên, rán: Trứng, cá, thịt và nhiều món ăn khác."
+            }
+          },
+          {
+            "value": "Rau củ, thịt, hải sản và các món xào tổng hợp.",
+            "label": "Xào thực phẩm",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+              ],
+              "blockIndex": 44,
+              "quote": "Xào thực phẩm: Rau củ, thịt, hải sản và các món xào tổng hợp."
+            }
+          },
+          {
+            "value": "Chế biến thịt, cá và các món ăn theo phong cách hiện đại.",
+            "label": "Áp chảo",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+              ],
+              "blockIndex": 45,
+              "quote": "Áp chảo: Chế biến thịt, cá và các món ăn theo phong cách hiện đại."
+            }
+          },
+          {
+            "value": "Đáp ứng đa dạng nhu cầu chế biến trong bữa cơm gia đình.",
+            "label": "Nấu nướng hằng ngày",
+            "source": {
+              "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+              "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+              "section": "tab:description",
+              "headingPath": [
+                "4. Chảo Ciwete Royal Knight phù hợp chế biến những món ăn nào?"
+              ],
+              "blockIndex": 46,
+              "quote": "Nấu nướng hằng ngày: Đáp ứng đa dạng nhu cầu chế biến trong bữa cơm gia đình."
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 639000,
+          "regularAmount": 639000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "639.000 ₫",
+          "availability": "http://schema.org/InStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:41.432Z",
+          "source": {
+            "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+            "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "chao-inox-ciwete-royal-knight-24cm--img-1"
+      ],
+      "knowledgeIds": [
+        "chao-inox-ciwete-royal-knight-24cm--usage-1"
+      ],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    },
+    {
+      "id": "bo-xuyen-tieu",
+      "slug": "bo-xuyen-tieu",
+      "status": "draft",
+      "categoryId": "food",
+      "sourceUrl": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+      "readable": true,
+      "name": {
+        "value": "Bò Xuyên Tiêu",
+        "source": {
+          "sourceId": "product:bo-xuyen-tieu",
+          "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Food",
+        "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+        "source": {
+          "sourceId": "product:bo-xuyen-tieu",
+          "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "p",
+            "text": "Bò Xuyên Tiêu thương hiệu Masterchef",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "🌱 Nguyễn liệu từ thịt bò mông tươi",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "🌱 Sử dụng công nghệ sấy dẻo giữ được độ mềm, dai của thịt bò không bị khô cứng",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "🌱 Đạt tiêu chuẩn ISO 22000 vệ sinh an toàn thực phẩm.",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Bò Xuyên Tiêu thương hiệu Masterchef",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "🌱 Nguyễn liệu từ thịt bò mông tươi",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "🌱 Sử dụng công nghệ sấy dẻo giữ được độ mềm, dai của thịt bò không bị khô cứng",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "🌱 Đạt tiêu chuẩn ISO 22000 vệ sinh an toàn thực phẩm.",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Bò Xuyên Tiêu là món ăn chế biến sẵn được phát triển theo công thức của MasterChef Phạm Tuấn Hải, mang đến hương vị đậm đà, thơm đặc trưng của xuyên tiêu – loại gia vị nổi tiếng với vị tê nhẹ và hương thơm cuốn hút.",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Thịt bò được tuyển chọn, tẩm ướp kỹ lưỡng và chế biến theo quy trình đảm bảo chất lượng, giúp giữ được độ mềm và hương vị hài hòa. Sản phẩm tiện lợi, chỉ cần hâm nóng trong vài phút là có thể thưởng thức cùng cơm nóng, xôi, bánh mì hoặc dùng làm món ăn kèm trong các bữa cơm gia đình.",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Với sự kết hợp giữa nguyên liệu chất lượng và công thức chế biến của MasterChef Phạm Tuấn Hải, Bò Xuyên Tiêu là lựa chọn phù hợp cho những ai yêu thích hương vị mới lạ nhưng vẫn mong muốn sự tiện lợi trong cuộc sống bận rộn.",
+            "path": []
+          }
+        ],
+        "source": {
+          "sourceId": "product:bo-xuyen-tieu",
+          "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "category_meta": [
+          {
+            "value": "Food",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:bo-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Food"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Việt Nam",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:bo-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Việt Nam"
+            }
+          }
+        ],
+        "net_weight": [
+          {
+            "value": "200g",
+            "label": "Trọng lượng",
+            "source": {
+              "sourceId": "product:bo-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+              "section": "tab:additional_information:table",
+              "headingPath": [],
+              "blockIndex": null,
+              "quote": "Trọng lượng: 200g"
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 339000,
+          "regularAmount": 339000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "339.000 ₫",
+          "availability": "http://schema.org/InStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:43.353Z",
+          "source": {
+            "sourceId": "product:bo-xuyen-tieu",
+            "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 339000,
+          "regularAmount": 339000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "339.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:39.778Z",
+          "source": {
+            "sourceId": "category:food",
+            "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+            "section": "category_listing"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "bo-xuyen-tieu--img-1",
+        "bo-xuyen-tieu--img-2",
+        "bo-xuyen-tieu--img-3",
+        "bo-xuyen-tieu--img-4"
+      ],
+      "knowledgeIds": [],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    },
+    {
+      "id": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "slug": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "status": "draft",
+      "categoryId": "food",
+      "sourceUrl": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+      "readable": true,
+      "name": {
+        "value": "CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI – VUA ĐỈNH VỊ",
+        "source": {
+          "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Food",
+        "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+        "source": {
+          "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "li",
+            "text": "Thành phần: Gạo, dầu thực vật, đường, muối, ớt, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G); Bột Phomai Glamor",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Hướng dẫn sử dụng: Dùng ăn trực tiếp.",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Trọng lượng thực: 200g",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Sản phẩm đã qua chế biến, sử dụng ngay sau khi mở túi",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Bạn là tín đồ của các món ăn vặt giòn rụm nhưng lại ngại dầu mỡ? Bạn muốn tìm một món bánh snack vừa thơm ngon, vừa chất lượng cho cả gia đình? Hwin xin giới thiệu siêu phẩm đang cực “hot” trên thị trường hiện nay: Cơm nướng cháy cạnh vị phô mai 200g đến từ thương hiệu trứ danh Vua Đỉnh Vị.",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "TẠO SAO CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI LẠI “GÂY SỐT”",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Đột phá công nghệ nướng cháy cạnh: Khác biệt hoàn toàn với các loại cơm cháy chiên dầu truyền thống, sản phẩm được ứng dụng công nghệ nướng hiện đại. Miếng cơm chín vàng, giòn rụm tự nhiên, không bị cứng và đặc biệt là không hề ngấy dầu, bảo vệ sức khỏe người tiêu dùng.",
+            "path": [
+              "TẠO SAO CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI LẠI “GÂY SỐT”"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Hương vị phô mai độc bản: Lớp bột phô mai cao cấp được phủ đều, mang lại vị béo ngậy, mằn mặn, ngọt nhẹ đan xen cực kỳ cuốn miệng. Vị thơm của phô mai hòa quyện cùng mùi gạo nướng tạo nên một trải nghiệm ẩm thực gây nghiện ngay từ miếng đầu tiên.",
+            "path": [
+              "TẠO SAO CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI LẠI “GÂY SỐT”"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Nguyên liệu tuyển chọn: Sản phẩm sử dụng nguồn gạo sạch chất lượng cao, quy trình chế biến khép kín, đạt chuẩn vệ sinh an toàn thực phẩm.",
+            "path": [
+              "TẠO SAO CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI LẠI “GÂY SỐT”"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "THÔNG TIN SẢN PHẨM",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Thương hiệu: Vua Đỉnh Vị",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Đơn vị phân phối: Hwin",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Trọng lượng thực: 200g",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Quy cách đóng gói: Túi zip dày dặn, sang trọng, giúp bảo quản độ giòn nguyên bản của cơm sau khi mở bao bì.",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Hướng dẫn sử dụng: Dùng ăn trực tiếp. Tiện lợi làm món ăn nhẹ nơi công sở, mang theo đi dã ngoại, xem phim hoặc làm quà ăn vặt an toàn cho bé.",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Thành phần: Gạo, dầu thực vật, đường, muối, ớt, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G); Bột Phomai Glamor",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Khi lựa chọn mua sắm tại hệ thống của Hwin, quý khách hàng hoàn toàn yên tâm bởi:",
+            "path": [
+              "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Hàng chính hãng: Date mới liên tục, bao bì nguyên vẹn, rõ ràng nguồn gốc xuất xứ.",
+            "path": [
+              "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Giá cả cạnh tranh: Nhiều chương trình ưu đãi độc quyền dành riêng cho khách hàng của Hwin.",
+            "path": [
+              "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Giao hàng siêu tốc: Ship hàng nhanh chóng, đóng gói cẩn thận, dịch vụ chăm sóc khách hàng tận tâm.",
+            "path": [
+              "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Là đối tác phân phối chính thức, Hwin cam kết mang đến cho bạn sản phẩm chính hãng 100% với chất lượng và mức giá tốt nhất!",
+            "path": [
+              "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+            ]
+          }
+        ],
+        "source": {
+          "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "ingredients": [
+          {
+            "value": "Gạo, dầu thực vật, đường, muối, ớt, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G); Bột Phomai Glamor",
+            "label": "Thành phần",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Thành phần: Gạo, dầu thực vật, đường, muối, ớt, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G); Bột Phomai Glamor"
+            }
+          },
+          {
+            "value": "Gạo, dầu thực vật, đường, muối, ớt, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G); Bột Phomai Glamor",
+            "label": "Thành phần",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 11,
+              "quote": "Thành phần: Gạo, dầu thực vật, đường, muối, ớt, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G); Bột Phomai Glamor"
+            }
+          }
+        ],
+        "usage": [
+          {
+            "value": "Dùng ăn trực tiếp.",
+            "label": "Hướng dẫn sử dụng",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Hướng dẫn sử dụng: Dùng ăn trực tiếp."
+            }
+          },
+          {
+            "value": "Dùng ăn trực tiếp. Tiện lợi làm món ăn nhẹ nơi công sở, mang theo đi dã ngoại, xem phim hoặc làm quà ăn vặt an toàn cho bé.",
+            "label": "Hướng dẫn sử dụng",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 10,
+              "quote": "Hướng dẫn sử dụng: Dùng ăn trực tiếp. Tiện lợi làm món ăn nhẹ nơi công sở, mang theo đi dã ngoại, xem phim hoặc làm quà ăn vặt an toàn cho bé."
+            }
+          }
+        ],
+        "net_weight": [
+          {
+            "value": "200g",
+            "label": "Trọng lượng thực",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 2,
+              "quote": "Trọng lượng thực: 200g"
+            }
+          },
+          {
+            "value": "200g",
+            "label": "Trọng lượng thực",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 8,
+              "quote": "Trọng lượng thực: 200g"
+            }
+          }
+        ],
+        "category_meta": [
+          {
+            "value": "Food",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Food"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Việt Nam",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Việt Nam"
+            }
+          }
+        ],
+        "other": [
+          {
+            "value": "Khác biệt hoàn toàn với các loại cơm cháy chiên dầu truyền thống, sản phẩm được ứng dụng công nghệ nướng hiện đại. Miếng cơm chín vàng, giòn rụm tự nhiên, không bị cứng và đặc biệt là không hề ngấy dầu, bảo vệ sức khỏe người tiêu dùng.",
+            "label": "Đột phá công nghệ nướng cháy cạnh",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "TẠO SAO CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI LẠI “GÂY SỐT”"
+              ],
+              "blockIndex": 2,
+              "quote": "Đột phá công nghệ nướng cháy cạnh: Khác biệt hoàn toàn với các loại cơm cháy chiên dầu truyền thống, sản phẩm được ứng dụng công nghệ nướng hiện đại. Miếng cơm chín vàng, giòn rụm tự nhiên, không bị cứng và đặc biệt là không hề ngấy dầu, bảo vệ sức khỏe người tiêu dùng."
+            }
+          },
+          {
+            "value": "Lớp bột phô mai cao cấp được phủ đều, mang lại vị béo ngậy, mằn mặn, ngọt nhẹ đan xen cực kỳ cuốn miệng. Vị thơm của phô mai hòa quyện cùng mùi gạo nướng tạo nên một trải nghiệm ẩm thực gây nghiện ngay từ miếng đầu tiên.",
+            "label": "Hương vị phô mai độc bản",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "TẠO SAO CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI LẠI “GÂY SỐT”"
+              ],
+              "blockIndex": 3,
+              "quote": "Hương vị phô mai độc bản: Lớp bột phô mai cao cấp được phủ đều, mang lại vị béo ngậy, mằn mặn, ngọt nhẹ đan xen cực kỳ cuốn miệng. Vị thơm của phô mai hòa quyện cùng mùi gạo nướng tạo nên một trải nghiệm ẩm thực gây nghiện ngay từ miếng đầu tiên."
+            }
+          },
+          {
+            "value": "Sản phẩm sử dụng nguồn gạo sạch chất lượng cao, quy trình chế biến khép kín, đạt chuẩn vệ sinh an toàn thực phẩm.",
+            "label": "Nguyên liệu tuyển chọn",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "TẠO SAO CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI LẠI “GÂY SỐT”"
+              ],
+              "blockIndex": 4,
+              "quote": "Nguyên liệu tuyển chọn: Sản phẩm sử dụng nguồn gạo sạch chất lượng cao, quy trình chế biến khép kín, đạt chuẩn vệ sinh an toàn thực phẩm."
+            }
+          },
+          {
+            "value": "Date mới liên tục, bao bì nguyên vẹn, rõ ràng nguồn gốc xuất xứ.",
+            "label": "Hàng chính hãng",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+              ],
+              "blockIndex": 14,
+              "quote": "Hàng chính hãng: Date mới liên tục, bao bì nguyên vẹn, rõ ràng nguồn gốc xuất xứ."
+            }
+          },
+          {
+            "value": "Nhiều chương trình ưu đãi độc quyền dành riêng cho khách hàng của Hwin.",
+            "label": "Giá cả cạnh tranh",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+              ],
+              "blockIndex": 15,
+              "quote": "Giá cả cạnh tranh: Nhiều chương trình ưu đãi độc quyền dành riêng cho khách hàng của Hwin."
+            }
+          },
+          {
+            "value": "Ship hàng nhanh chóng, đóng gói cẩn thận, dịch vụ chăm sóc khách hàng tận tâm.",
+            "label": "Giao hàng siêu tốc",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "ĐẶT CƠM NƯỚNG VỊ PHOMAI TẠI HWIN – YÊN TÂM TUYỆT ĐỐI"
+              ],
+              "blockIndex": 16,
+              "quote": "Giao hàng siêu tốc: Ship hàng nhanh chóng, đóng gói cẩn thận, dịch vụ chăm sóc khách hàng tận tâm."
+            }
+          }
+        ],
+        "brand": [
+          {
+            "value": "Vua Đỉnh Vị",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 6,
+              "quote": "Thương hiệu: Vua Đỉnh Vị"
+            }
+          }
+        ],
+        "distributor": [
+          {
+            "value": "Hwin",
+            "label": "Đơn vị phân phối",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 7,
+              "quote": "Đơn vị phân phối: Hwin"
+            }
+          }
+        ],
+        "packaging": [
+          {
+            "value": "Túi zip dày dặn, sang trọng, giúp bảo quản độ giòn nguyên bản của cơm sau khi mở bao bì.",
+            "label": "Quy cách đóng gói",
+            "source": {
+              "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 9,
+              "quote": "Quy cách đóng gói: Túi zip dày dặn, sang trọng, giúp bảo quản độ giòn nguyên bản của cơm sau khi mở bao bì."
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 115000,
+          "regularAmount": 115000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "115.000 ₫",
+          "availability": "http://schema.org/InStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:46.511Z",
+          "source": {
+            "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+            "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 115000,
+          "regularAmount": 115000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "115.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:39.778Z",
+          "source": {
+            "sourceId": "category:food",
+            "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+            "section": "category_listing"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-1",
+        "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-2",
+        "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-3",
+        "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-4"
+      ],
+      "knowledgeIds": [
+        "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--usage-1",
+        "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--usage-2"
+      ],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    },
+    {
+      "id": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "slug": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "status": "draft",
+      "categoryId": "food",
+      "sourceUrl": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+      "readable": true,
+      "name": {
+        "value": "CƠM VÀNG NỘI ƠI 300GR – VUA ĐỈNH VỊ",
+        "source": {
+          "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Food",
+        "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+        "source": {
+          "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "li",
+            "text": "Tên sản phẩm: Cơm Vàng Nội Ơi",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Thương hiệu: Vua Đỉnh Vị",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Khối lượng tịnh: 300gr",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Dạng sản phẩm: Cơm cháy nướng phủ chà bông",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Quy cách đóng gói: Túi 300gr",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Cơm Vàng Nội Ơi 300gr của Vua Đỉnh Vị là món ăn vặt mang hương vị cơm cháy truyền thống, kết hợp cốt cơm ép mỏng nướng vàng giòn cùng chà bông và gia vị đậm đà. Từng miếng cơm vàng ruộm, giòn thơm, hòa quyện vị mặn ngọt vừa miệng, gợi nhớ hương vị thân quen của những món quà quê dân dã.",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "THÔNG TIN SẢN PHẨM",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Tên sản phẩm: Cơm Vàng Nội Ơi",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Thương hiệu: Vua Đỉnh Vị",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Khối lượng tịnh: 300gr",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Dạng sản phẩm: Cơm cháy nướng phủ chà bông",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Quy cách đóng gói: Túi 300gr",
+            "path": [
+              "THÔNG TIN SẢN PHẨM"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "THÀNH PHẦN",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Cơm Vàng Nội Ơi được tạo nên từ các thành phần chính:",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Thành phần: Gạo, ruốc, dầu thực vật, đường, mạch nha, mắm, ớt, tỏi, muối, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G)",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Cách chế biến:",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Cốt cơm: Cơm được ép mỏng và nướng vàng, tạo độ giòn thơm đặc trưng.",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Chà bông heo: Xé tơi, đậm đà với vị mặn ngọt hài hòa, phủ đều trên bề mặt cơm.",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Sốt gia vị: Kết hợp các gia vị đặc trưng như mắm, ớt, hành, tạo vị thơm đậm đà và kích thích vị giác.",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sự kết hợp giữa cốt cơm nướng giòn, chà bông và phần sốt gia vị giúp mỗi miếng Cơm Vàng Nội Ơi có hương vị đậm đà nhưng vẫn giữ được nét đặc trưng của món cơm cháy truyền thống.",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "ĐẶC ĐIỂM NỔI BẬT",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Cốt cơm ép mỏng, nướng vàng giòn",
+            "path": [
+              "ĐẶC ĐIỂM NỔI BẬT"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Cơm được ép thành miếng mỏng rồi nướng vàng, tạo nên lớp ngoài giòn rụm cùng hương thơm đặc trưng của cơm cháy.",
+            "path": [
+              "ĐẶC ĐIỂM NỔI BẬT"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Chà bông phủ đều, đậm vị",
+            "path": [
+              "ĐẶC ĐIỂM NỔI BẬT"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Lớp chà bông heo được phủ trên bề mặt, mang đến vị mặn ngọt vừa miệng, giúp món ăn thêm phần hấp dẫn.",
+            "path": [
+              "ĐẶC ĐIỂM NỔI BẬT"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Hương vị cơm cháy truyền thống",
+            "path": [
+              "ĐẶC ĐIỂM NỔI BẬT"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sốt gia vị mắm, ớt, hành hòa quyện cùng cơm nướng và chà bông, tạo nên hương vị đậm đà, gợi nhớ những món ăn dân dã quen thuộc.",
+            "path": [
+              "ĐẶC ĐIỂM NỔI BẬT"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "HDSD: Sản phẩm đã qua chế biến, sử dụng ngay sau khi mở túi (nên sử dụng ngay sau khi mở bao bì để giữ được độ giòn và hương vị thơm ngon đúng chuẩn của sản phẩm)",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Hướng dẫn bảo quản sản phẩm:",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bảo quản sản phẩm ở nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp và nơi có nhiệt độ, độ ẩm cao.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Sau khi mở bao bì, cần đóng kín miệng túi hoặc bảo quản trong hộp kín để hạn chế tiếp xúc với không khí, giúp sản phẩm giữ được độ giòn.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Không sử dụng sản phẩm khi bao bì bị rách, hở hoặc sản phẩm có dấu hiệu bất thường.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Hạn sử dụng: Xem thông tin cụ thể được in trên bao bì sản phẩm.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Với sự kết hợp hài hòa giữa cơm nướng vàng giòn, chà bông đậm vị và sốt gia vị đặc trưng, Cơm Vàng Nội Ơi là lựa chọn phù hợp cho những ai yêu thích các món ăn vặt mang hương vị truyền thống. Một túi 300gr tiện lợi để cả nhà cùng nhâm nhi, thưởng thức và tìm lại chút hương vị thân quen của những món quà quê.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+            ]
+          }
+        ],
+        "source": {
+          "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "name": [
+          {
+            "value": "Cơm Vàng Nội Ơi",
+            "label": "Tên sản phẩm",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Tên sản phẩm: Cơm Vàng Nội Ơi"
+            }
+          },
+          {
+            "value": "Cơm Vàng Nội Ơi",
+            "label": "Tên sản phẩm",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 2,
+              "quote": "Tên sản phẩm: Cơm Vàng Nội Ơi"
+            }
+          }
+        ],
+        "brand": [
+          {
+            "value": "Vua Đỉnh Vị",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Vua Đỉnh Vị"
+            }
+          },
+          {
+            "value": "Vua Đỉnh Vị",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 3,
+              "quote": "Thương hiệu: Vua Đỉnh Vị"
+            }
+          }
+        ],
+        "net_weight": [
+          {
+            "value": "300gr",
+            "label": "Khối lượng tịnh",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 2,
+              "quote": "Khối lượng tịnh: 300gr"
+            }
+          },
+          {
+            "value": "300gr",
+            "label": "Khối lượng tịnh",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 4,
+              "quote": "Khối lượng tịnh: 300gr"
+            }
+          }
+        ],
+        "product_form": [
+          {
+            "value": "Cơm cháy nướng phủ chà bông",
+            "label": "Dạng sản phẩm",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 3,
+              "quote": "Dạng sản phẩm: Cơm cháy nướng phủ chà bông"
+            }
+          },
+          {
+            "value": "Cơm cháy nướng phủ chà bông",
+            "label": "Dạng sản phẩm",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 5,
+              "quote": "Dạng sản phẩm: Cơm cháy nướng phủ chà bông"
+            }
+          }
+        ],
+        "packaging": [
+          {
+            "value": "Túi 300gr",
+            "label": "Quy cách đóng gói",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 4,
+              "quote": "Quy cách đóng gói: Túi 300gr"
+            }
+          },
+          {
+            "value": "Túi 300gr",
+            "label": "Quy cách đóng gói",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÔNG TIN SẢN PHẨM"
+              ],
+              "blockIndex": 6,
+              "quote": "Quy cách đóng gói: Túi 300gr"
+            }
+          }
+        ],
+        "category_meta": [
+          {
+            "value": "Food",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Food"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Việt Nam",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Việt Nam"
+            }
+          }
+        ],
+        "ingredients": [
+          {
+            "value": "Gạo, ruốc, dầu thực vật, đường, mạch nha, mắm, ớt, tỏi, muối, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G)",
+            "label": "Thành phần",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHẦN"
+              ],
+              "blockIndex": 9,
+              "quote": "Thành phần: Gạo, ruốc, dầu thực vật, đường, mạch nha, mắm, ớt, tỏi, muối, chiết xuất nấm men model: 905 (Maltodextrin; MSG (Bột ngọt), đường trắng; Nước, Glucose; Muối; I + G)"
+            }
+          }
+        ],
+        "other": [
+          {
+            "value": "Cơm được ép mỏng và nướng vàng, tạo độ giòn thơm đặc trưng.",
+            "label": "Cốt cơm",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHẦN"
+              ],
+              "blockIndex": 11,
+              "quote": "Cốt cơm: Cơm được ép mỏng và nướng vàng, tạo độ giòn thơm đặc trưng."
+            }
+          },
+          {
+            "value": "Xé tơi, đậm đà với vị mặn ngọt hài hòa, phủ đều trên bề mặt cơm.",
+            "label": "Chà bông heo",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHẦN"
+              ],
+              "blockIndex": 12,
+              "quote": "Chà bông heo: Xé tơi, đậm đà với vị mặn ngọt hài hòa, phủ đều trên bề mặt cơm."
+            }
+          },
+          {
+            "value": "Kết hợp các gia vị đặc trưng như mắm, ớt, hành, tạo vị thơm đậm đà và kích thích vị giác.",
+            "label": "Sốt gia vị",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHẦN"
+              ],
+              "blockIndex": 13,
+              "quote": "Sốt gia vị: Kết hợp các gia vị đặc trưng như mắm, ớt, hành, tạo vị thơm đậm đà và kích thích vị giác."
+            }
+          }
+        ],
+        "usage": [
+          {
+            "value": "Sản phẩm đã qua chế biến, sử dụng ngay sau khi mở túi (nên sử dụng ngay sau khi mở bao bì để giữ được độ giòn và hương vị thơm ngon đúng chuẩn của sản phẩm)",
+            "label": "HDSD",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+              ],
+              "blockIndex": 23,
+              "quote": "HDSD: Sản phẩm đã qua chế biến, sử dụng ngay sau khi mở túi (nên sử dụng ngay sau khi mở bao bì để giữ được độ giòn và hương vị thơm ngon đúng chuẩn của sản phẩm)"
+            }
+          }
+        ],
+        "shelf_life": [
+          {
+            "value": "Xem thông tin cụ thể được in trên bao bì sản phẩm.",
+            "label": "Hạn sử dụng",
+            "source": {
+              "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN SỬ DỤNG VÀ BẢO QUẢN"
+              ],
+              "blockIndex": 28,
+              "quote": "Hạn sử dụng: Xem thông tin cụ thể được in trên bao bì sản phẩm."
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 445000,
+          "regularAmount": 445000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "445.000 ₫",
+          "availability": "http://schema.org/InStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:48.215Z",
+          "source": {
+            "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+            "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 445000,
+          "regularAmount": 445000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "445.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:39.778Z",
+          "source": {
+            "sourceId": "category:food",
+            "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+            "section": "category_listing"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "com-vang-noi-oi-300gr-vua-dinh-vi--img-1",
+        "com-vang-noi-oi-300gr-vua-dinh-vi--img-2",
+        "com-vang-noi-oi-300gr-vua-dinh-vi--img-3"
+      ],
+      "knowledgeIds": [
+        "com-vang-noi-oi-300gr-vua-dinh-vi--storage-1",
+        "com-vang-noi-oi-300gr-vua-dinh-vi--usage-2",
+        "com-vang-noi-oi-300gr-vua-dinh-vi--shelf_life-3"
+      ],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    },
+    {
+      "id": "lon-den-khoi-mo-vua-dinh-vi",
+      "slug": "lon-den-khoi-mo-vua-dinh-vi",
+      "status": "draft",
+      "categoryId": "food",
+      "sourceUrl": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+      "readable": true,
+      "name": {
+        "value": "LỢN ĐEN KHÓI MƠ – VUA ĐỈNH VỊ",
+        "source": {
+          "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Food",
+        "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+        "source": {
+          "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "li",
+            "text": "Tên sản phẩm: Lợn Đen Khói Mơ Tây Bắc",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Thương hiệu: Vua Đỉnh Vị",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Dạng sản phẩm: Thịt lợn đen chế biến",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Đặc trưng: Tẩm ướp gia vị Tây Bắc",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Thành phần thịt lợn: 99%",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Chất bảo quản: Không sử dụng chất bảo quản",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Lợn Đen Khói Mơ Tây Bắc của Vua Đỉnh Vị là đặc sản được chế biến từ thịt lợn đen tươi ngon, kết hợp cùng hệ gia vị đặc trưng của núi rừng Tây Bắc như mắc khén, hạt dổi, thảo quả, tỏi, ớt, tiêu và muối. Thịt được tẩm ướp kỹ lưỡng, sau đó chế biến theo phương pháp phù hợp để tạo nên hương vị thơm đậm, đặc trưng và hấp dẫn.",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Từng thớ thịt mang vị đậm đà của gia vị Tây Bắc, quyện cùng hương thơm đặc trưng của thịt hun khói, tạo nên món đặc sản tiện lợi để thưởng thức tại nhà hoặc làm món nhâm nhi trong những buổi sum họp, gặp gỡ bạn bè.",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "THÀNH PHẦN",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Trọng lượng: Loại 200g hoặc 500g",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Thịt lợn đen tươi ngon (99%), được tẩm ướp tinh tế với các gia vị đặc trưng Tây Bắc: mắc khén, hạt dổi, thảo quả, tỏi, ớt, tiêu và muối.",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Không sử dụng chất bảo quản.",
+            "path": [
+              "THÀNH PHẦN"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "HƯỚNG DẪN SỬ DỤNG",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Xé thịt thành thớ nhỏ và thưởng thức trực tiếp.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Để tăng hương vị, có thể hấp nóng 3-5 phút trước khi ăn.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Ngon hơn khi ăn kèm chẩm chéo hoặc tương ớt.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "HƯỚNG DẪN BẢO QUẢN",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Chưa mở túi: Bảo quản ở nhiệt độ thường 5-7 ngày, ngăn mát tủ lạnh tối đa 2 tháng",
+            "path": [
+              "HƯỚNG DẪN BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Sau khi mở túi: Bọc kín và bảo quản trong ngăn đông.",
+            "path": [
+              "HƯỚNG DẪN BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Thời hạn bảo quản: Lên tới 06 tháng trong ngăn đông.",
+            "path": [
+              "HƯỚNG DẪN BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Thông tin cảnh báo: Vui lòng kiểm tra kỹ hạn sử dụng và tình trạng bao bì trước khi dùng. Nếu phát hiện sản phẩm có bất kỳ dấu hiệu hư hỏng nào như nấm mốc, rách hở… vui lòng không sử dụng để đảm bảo sức khỏe.",
+            "path": [
+              "HƯỚNG DẪN BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Từ thịt lợn đen tươi ngon đến những gia vị đặc trưng của núi rừng Tây Bắc, Lợn Đen Khói Mơ mang đến trải nghiệm thưởng thức đậm đà và khác biệt. Một món đặc sản tiện lợi để nhâm nhi mỗi ngày, dùng trong những buổi tụ họp hoặc làm món quà mang hương vị Tây Bắc dành tặng người thân, bạn bè",
+            "path": [
+              "HƯỚNG DẪN BẢO QUẢN"
+            ]
+          }
+        ],
+        "source": {
+          "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+          "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "name": [
+          {
+            "value": "Lợn Đen Khói Mơ Tây Bắc",
+            "label": "Tên sản phẩm",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Tên sản phẩm: Lợn Đen Khói Mơ Tây Bắc"
+            }
+          }
+        ],
+        "brand": [
+          {
+            "value": "Vua Đỉnh Vị",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Vua Đỉnh Vị"
+            }
+          }
+        ],
+        "product_form": [
+          {
+            "value": "Thịt lợn đen chế biến",
+            "label": "Dạng sản phẩm",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 2,
+              "quote": "Dạng sản phẩm: Thịt lợn đen chế biến"
+            }
+          }
+        ],
+        "flavor": [
+          {
+            "value": "Tẩm ướp gia vị Tây Bắc",
+            "label": "Đặc trưng",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 3,
+              "quote": "Đặc trưng: Tẩm ướp gia vị Tây Bắc"
+            }
+          }
+        ],
+        "ingredient_ratio": [
+          {
+            "value": "99%",
+            "label": "Thành phần thịt lợn",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 4,
+              "quote": "Thành phần thịt lợn: 99%"
+            }
+          }
+        ],
+        "preservative_claim": [
+          {
+            "value": "Không sử dụng chất bảo quản",
+            "label": "Chất bảo quản",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 5,
+              "quote": "Chất bảo quản: Không sử dụng chất bảo quản"
+            }
+          }
+        ],
+        "category_meta": [
+          {
+            "value": "Food",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Food"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Việt Nam",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Việt Nam"
+            }
+          }
+        ],
+        "net_weight": [
+          {
+            "value": "Loại 200g hoặc 500g",
+            "label": "Trọng lượng",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHẦN"
+              ],
+              "blockIndex": 3,
+              "quote": "Trọng lượng: Loại 200g hoặc 500g"
+            }
+          }
+        ],
+        "storage": [
+          {
+            "value": "Bảo quản ở nhiệt độ thường 5-7 ngày, ngăn mát tủ lạnh tối đa 2 tháng",
+            "label": "Chưa mở túi",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN BẢO QUẢN"
+              ],
+              "blockIndex": 11,
+              "quote": "Chưa mở túi: Bảo quản ở nhiệt độ thường 5-7 ngày, ngăn mát tủ lạnh tối đa 2 tháng"
+            }
+          },
+          {
+            "value": "Bọc kín và bảo quản trong ngăn đông.",
+            "label": "Sau khi mở túi",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN BẢO QUẢN"
+              ],
+              "blockIndex": 12,
+              "quote": "Sau khi mở túi: Bọc kín và bảo quản trong ngăn đông."
+            }
+          },
+          {
+            "value": "Lên tới 06 tháng trong ngăn đông.",
+            "label": "Thời hạn bảo quản",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN BẢO QUẢN"
+              ],
+              "blockIndex": 13,
+              "quote": "Thời hạn bảo quản: Lên tới 06 tháng trong ngăn đông."
+            }
+          }
+        ],
+        "warning": [
+          {
+            "value": "Vui lòng kiểm tra kỹ hạn sử dụng và tình trạng bao bì trước khi dùng. Nếu phát hiện sản phẩm có bất kỳ dấu hiệu hư hỏng nào như nấm mốc, rách hở… vui lòng không sử dụng để đảm bảo sức khỏe.",
+            "label": "Thông tin cảnh báo",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN BẢO QUẢN"
+              ],
+              "blockIndex": 14,
+              "quote": "Thông tin cảnh báo: Vui lòng kiểm tra kỹ hạn sử dụng và tình trạng bao bì trước khi dùng. Nếu phát hiện sản phẩm có bất kỳ dấu hiệu hư hỏng nào như nấm mốc, rách hở… vui lòng không sử dụng để đảm bảo sức khỏe."
+            }
+          }
+        ],
+        "ingredients": [
+          {
+            "value": "Thịt lợn đen tươi ngon (99%), được tẩm ướp tinh tế với các gia vị đặc trưng Tây Bắc: mắc khén, hạt dổi, thảo quả, tỏi, ớt, tiêu và muối.",
+            "label": "THÀNH PHẦN",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHẦN"
+              ],
+              "blockIndex": 4,
+              "quote": "Thịt lợn đen tươi ngon (99%), được tẩm ướp tinh tế với các gia vị đặc trưng Tây Bắc: mắc khén, hạt dổi, thảo quả, tỏi, ớt, tiêu và muối."
+            }
+          },
+          {
+            "value": "Không sử dụng chất bảo quản.",
+            "label": "THÀNH PHẦN",
+            "source": {
+              "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+              "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHẦN"
+              ],
+              "blockIndex": 5,
+              "quote": "Không sử dụng chất bảo quản."
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 265000,
+          "regularAmount": 265000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "265.000 ₫",
+          "availability": "http://schema.org/OutOfStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:50.330Z",
+          "source": {
+            "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+            "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 265000,
+          "regularAmount": 265000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "265.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:39.778Z",
+          "source": {
+            "sourceId": "category:food",
+            "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+            "section": "category_listing"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "lon-den-khoi-mo-vua-dinh-vi--img-1"
+      ],
+      "knowledgeIds": [
+        "lon-den-khoi-mo-vua-dinh-vi--usage-1",
+        "lon-den-khoi-mo-vua-dinh-vi--storage-2",
+        "lon-den-khoi-mo-vua-dinh-vi--storage-3",
+        "lon-den-khoi-mo-vua-dinh-vi--storage-4",
+        "lon-den-khoi-mo-vua-dinh-vi--storage-5"
+      ],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    },
+    {
+      "id": "muoi-xuyen-tieu",
+      "slug": "muoi-xuyen-tieu",
+      "status": "draft",
+      "categoryId": "food",
+      "sourceUrl": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+      "readable": true,
+      "name": {
+        "value": "MUỐI XUYÊN TIÊU",
+        "source": {
+          "sourceId": "product:muoi-xuyen-tieu",
+          "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Food",
+        "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+        "source": {
+          "sourceId": "product:muoi-xuyen-tieu",
+          "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "p",
+            "text": "Gia vị chấm và rắc độc quyền có vị cay nồng, thơm mùi tiêu đặc trưng, giúp nâng tầm hương vị cho mọi món ăn.",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Hương vị: Cay thơm vừa đủ, mặn đậm đà, thơm nức mùi tiêu rang kết hợp từ nhiều loại tiêu và các thảo mộc.",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Quy cách: Đóng lọ tiện lợi, trọng lượng phổ biến là lọ 100gr.",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Cảm giác: Càng chấm càng cuốn, vị cay nồng nhưng không gắt, tạo điểm nhấn đậm đà cho món ăn.",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Muối Xuyên Tiêu Chef Hải là loại gia vị chấm và rắc độc quyền có vị cay nồng, thơm mùi tiêu đặc trưng, giúp nâng tầm hương vị cho mọi món ăn.",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "ĐẶC ĐIỂM VÀ HƯƠNG VỊ",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Hương vị: Cay thơm vừa đủ, mặn đậm đà, thơm nức mùi tiêu rang kết hợp từ nhiều loại tiêu và các thảo mộc.",
+            "path": [
+              "ĐẶC ĐIỂM VÀ HƯƠNG VỊ"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Quy cách: Đóng lọ tiện lợi, trọng lượng phổ biến là lọ 100gr.",
+            "path": [
+              "ĐẶC ĐIỂM VÀ HƯƠNG VỊ"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Cảm giác: Càng chấm càng cuốn, vị cay nồng nhưng không gắt, tạo điểm nhấn đậm đà cho món ăn.",
+            "path": [
+              "ĐẶC ĐIỂM VÀ HƯƠNG VỊ"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "THÀNH PHÂN",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Muối hạt sạch, Bột ngọt, Đường, Hạt mắc khén, Xuyên tiêu xanh, Ớt bột khô.",
+            "path": [
+              "THÀNH PHÂN"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "HƯỚNG DẪN SỬ DỤNG",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Mở nắp, lấy lượng vừa đủ để dùng khi cần, đóng nắp khi không sử dụng. Dùng để chấm trái cây, chấm thịt, trộn salad.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Chấm trái cây: Cực kỳ hợp khi chấm các loại quả chua như xoài, cóc, ổi.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Chấm đồ ăn: Dùng để chấm thịt luộc, thịt nướng, hải sản hoặc các món ăn vặt.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Làm gia vị nêm/rắc: Có thể dùng một chút để rắc trực tiếp lên các món xào, thịt hoặc hải sản để tạo điểm nhấn bùng nổ hương vị.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "text": "HƯỚNG DẪN BẢO QUẢN",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Để ở nơi thoáng mát.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG",
+              "HƯỚNG DẪN BẢO QUẢN"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 6,
+            "text": "THÔNG TIN CẢNH BÁO AN TOÀN",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Không sử dụng sản phẩm khi hết hạn sử dụng trên bao bì.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG",
+              "THÔNG TIN CẢNH BÁO AN TOÀN"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Không sử dụng khi thấy có dấu hiệu lạ, chảy nước hoặc biến đổi màu sắc sang đen.",
+            "path": [
+              "HƯỚNG DẪN SỬ DỤNG",
+              "THÔNG TIN CẢNH BÁO AN TOÀN"
+            ]
+          }
+        ],
+        "source": {
+          "sourceId": "product:muoi-xuyen-tieu",
+          "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "flavor": [
+          {
+            "value": "Cay thơm vừa đủ, mặn đậm đà, thơm nức mùi tiêu rang kết hợp từ nhiều loại tiêu và các thảo mộc.",
+            "label": "Hương vị",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Hương vị: Cay thơm vừa đủ, mặn đậm đà, thơm nức mùi tiêu rang kết hợp từ nhiều loại tiêu và các thảo mộc."
+            }
+          },
+          {
+            "value": "Càng chấm càng cuốn, vị cay nồng nhưng không gắt, tạo điểm nhấn đậm đà cho món ăn.",
+            "label": "Cảm giác",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 3,
+              "quote": "Cảm giác: Càng chấm càng cuốn, vị cay nồng nhưng không gắt, tạo điểm nhấn đậm đà cho món ăn."
+            }
+          },
+          {
+            "value": "Cay thơm vừa đủ, mặn đậm đà, thơm nức mùi tiêu rang kết hợp từ nhiều loại tiêu và các thảo mộc.",
+            "label": "Hương vị",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "tab:description",
+              "headingPath": [
+                "ĐẶC ĐIỂM VÀ HƯƠNG VỊ"
+              ],
+              "blockIndex": 2,
+              "quote": "Hương vị: Cay thơm vừa đủ, mặn đậm đà, thơm nức mùi tiêu rang kết hợp từ nhiều loại tiêu và các thảo mộc."
+            }
+          },
+          {
+            "value": "Càng chấm càng cuốn, vị cay nồng nhưng không gắt, tạo điểm nhấn đậm đà cho món ăn.",
+            "label": "Cảm giác",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "tab:description",
+              "headingPath": [
+                "ĐẶC ĐIỂM VÀ HƯƠNG VỊ"
+              ],
+              "blockIndex": 4,
+              "quote": "Cảm giác: Càng chấm càng cuốn, vị cay nồng nhưng không gắt, tạo điểm nhấn đậm đà cho món ăn."
+            }
+          }
+        ],
+        "packaging": [
+          {
+            "value": "Đóng lọ tiện lợi, trọng lượng phổ biến là lọ 100gr.",
+            "label": "Quy cách",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 2,
+              "quote": "Quy cách: Đóng lọ tiện lợi, trọng lượng phổ biến là lọ 100gr."
+            }
+          },
+          {
+            "value": "Đóng lọ tiện lợi, trọng lượng phổ biến là lọ 100gr.",
+            "label": "Quy cách",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "tab:description",
+              "headingPath": [
+                "ĐẶC ĐIỂM VÀ HƯƠNG VỊ"
+              ],
+              "blockIndex": 3,
+              "quote": "Quy cách: Đóng lọ tiện lợi, trọng lượng phổ biến là lọ 100gr."
+            }
+          }
+        ],
+        "category_meta": [
+          {
+            "value": "Food",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Food"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Việt Nam",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Việt Nam"
+            }
+          }
+        ],
+        "other": [
+          {
+            "value": "Cực kỳ hợp khi chấm các loại quả chua như xoài, cóc, ổi.",
+            "label": "Chấm trái cây",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN SỬ DỤNG"
+              ],
+              "blockIndex": 9,
+              "quote": "Chấm trái cây: Cực kỳ hợp khi chấm các loại quả chua như xoài, cóc, ổi."
+            }
+          },
+          {
+            "value": "Dùng để chấm thịt luộc, thịt nướng, hải sản hoặc các món ăn vặt.",
+            "label": "Chấm đồ ăn",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN SỬ DỤNG"
+              ],
+              "blockIndex": 10,
+              "quote": "Chấm đồ ăn: Dùng để chấm thịt luộc, thịt nướng, hải sản hoặc các món ăn vặt."
+            }
+          },
+          {
+            "value": "Có thể dùng một chút để rắc trực tiếp lên các món xào, thịt hoặc hải sản để tạo điểm nhấn bùng nổ hương vị.",
+            "label": "Làm gia vị nêm/rắc",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "tab:description",
+              "headingPath": [
+                "HƯỚNG DẪN SỬ DỤNG"
+              ],
+              "blockIndex": 11,
+              "quote": "Làm gia vị nêm/rắc: Có thể dùng một chút để rắc trực tiếp lên các món xào, thịt hoặc hải sản để tạo điểm nhấn bùng nổ hương vị."
+            }
+          }
+        ],
+        "ingredients": [
+          {
+            "value": "Muối hạt sạch, Bột ngọt, Đường, Hạt mắc khén, Xuyên tiêu xanh, Ớt bột khô.",
+            "label": "THÀNH PHÂN",
+            "source": {
+              "sourceId": "product:muoi-xuyen-tieu",
+              "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+              "section": "tab:description",
+              "headingPath": [
+                "THÀNH PHÂN"
+              ],
+              "blockIndex": 6,
+              "quote": "Muối hạt sạch, Bột ngọt, Đường, Hạt mắc khén, Xuyên tiêu xanh, Ớt bột khô."
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 48000,
+          "regularAmount": 48000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "48.000 ₫",
+          "availability": "http://schema.org/InStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:52.296Z",
+          "source": {
+            "sourceId": "product:muoi-xuyen-tieu",
+            "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 48000,
+          "regularAmount": 48000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "48.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-16T13:32:39.778Z",
+          "source": {
+            "sourceId": "category:food",
+            "url": "https://hwingroup.com/danh-muc-san-pham/food/",
+            "section": "category_listing"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "muoi-xuyen-tieu--img-1"
+      ],
+      "knowledgeIds": [
+        "muoi-xuyen-tieu--usage-1",
+        "muoi-xuyen-tieu--storage-2",
+        "muoi-xuyen-tieu--warning-3"
+      ],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    }
+  ]
+}

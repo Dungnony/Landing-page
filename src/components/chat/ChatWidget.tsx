@@ -1,0 +1,182 @@
+'use client';
+
+import { usePathname } from 'next/navigation';
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react';
+import { CHAT_MESSAGE_MAX_LENGTH, type ChatResponse } from '@/lib/contracts';
+import { browserSessionStore, createChatApi, sendMessage, type ChatFailure } from '@/lib/client/chat-client';
+import { useControls } from '../providers/AppProviders';
+import { pageContextStore } from './page-context-store';
+import { ChatAnswer } from './ChatAnswer';
+
+type UserMessage = { id: string; role: 'user'; text: string; status: 'sending' | 'sent' | 'failed'; failure: ChatFailure | null };
+type AssistantMessage = { id: string; role: 'assistant'; response: ChatResponse };
+type Message = UserMessage | AssistantMessage;
+
+const api = createChatApi();
+
+/**
+ * Khung chat. Gửi đúng 1 tin nhắn mỗi lượt (không gửi đồng thời), kèm trang đang xem tại thời điểm gửi.
+ * Không gửi system prompt hay lịch sử: lịch sử chính thức do server giữ.
+ * Hội thoại chỉ nằm trong bộ nhớ trang (không localStorage); chuyển trang trong site vẫn giữ vì widget ở layout.
+ */
+export function ChatWidget() {
+  const { chatOpen, openChat, closeChat, openLeadForm } = useControls();
+  const pathname = usePathname();
+  const [messages, setMessages] = useState<Message[]>([]);
+  const [input, setInput] = useState('');
+  const [pending, setPending] = useState(false);
+  const launcherRef = useRef<HTMLButtonElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
+  const endRef = useRef<HTMLDivElement>(null);
+  const onProductPage = pathname.startsWith('/san-pham/');
+
+  useEffect(() => {
+    if (chatOpen) inputRef.current?.focus();
+  }, [chatOpen]);
+
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ block: 'end' });
+  }, [messages, pending]);
+
+  const deliver = async (id: string, text: string) => {
+    if (pending) return;
+    setPending(true);
+    setMessages((list) => list.map((m) => (m.id === id && m.role === 'user' ? { ...m, status: 'sending', failure: null } : m)));
+    // Trang hiện tại đọc lúc gửi (kể cả khi thử lại sau khi đã chuyển trang).
+    const result = await sendMessage(api, browserSessionStore, { clientMessageId: id, message: text, pageContext: pageContextStore.get() });
+    setMessages((list) => {
+      const updated = list.map((m) => (m.id === id && m.role === 'user' ? { ...m, status: result.ok ? ('sent' as const) : ('failed' as const), failure: result.ok ? null : result } : m));
+      return result.ok ? [...updated, { id: result.response.messageId, role: 'assistant', response: result.response }] : updated;
+    });
+    setPending(false);
+    inputRef.current?.focus();
+  };
+
+  const onSubmit = (e?: FormEvent) => {
+    e?.preventDefault();
+    const text = input.trim();
+    if (!text || pending) return;
+    const id = crypto.randomUUID();
+    setMessages((list) => [...list, { id, role: 'user', text, status: 'sending', failure: null }]);
+    setInput('');
+    void deliver(id, text);
+  };
+
+  const onInputKeyDown = (e: KeyboardEvent<HTMLTextAreaElement>) => {
+    if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
+      e.preventDefault();
+      onSubmit();
+    }
+  };
+
+  const close = () => {
+    closeChat();
+    requestAnimationFrame(() => launcherRef.current?.focus());
+  };
+
+  const openLead = (productKey: string | null, productName: string | null) =>
+    openLeadForm({ productKey, productName, sessionId: browserSessionStore.get(), source: 'chat' });
+
+  if (!chatOpen) {
+    return (
+      <button
+        ref={launcherRef}
+        type="button"
+        onClick={openChat}
+        aria-label="Mở trợ lý tư vấn"
+        className={`fixed right-4 z-30 flex items-center gap-2 rounded-full bg-charcoal px-4 py-3 text-sm font-semibold text-paper shadow-lg hover:bg-copper-dark md:bottom-6 ${onProductPage ? 'bottom-24' : 'bottom-4'}`}
+      >
+        <span aria-hidden="true">💬</span> Hỏi trợ lý
+      </button>
+    );
+  }
+
+  return (
+    <section
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby="chat-title"
+      onKeyDown={(e) => {
+        if (e.key === 'Escape') {
+          e.stopPropagation();
+          close();
+        }
+      }}
+      className="fixed inset-0 z-40 flex flex-col bg-paper text-charcoal shadow-2xl md:inset-auto md:bottom-6 md:right-6 md:h-[min(640px,calc(100vh-3rem))] md:w-[380px] md:rounded-2xl md:border md:border-line"
+    >
+      <header className="flex items-center justify-between gap-3 border-b border-line px-4 py-3">
+        <div className="min-w-0">
+          <h2 id="chat-title" className="font-semibold">
+            Trợ lý tư vấn HWIN
+          </h2>
+          <p className="text-xs text-muted">Trả lời dựa trên thông tin đã duyệt, kèm nguồn</p>
+        </div>
+        <button type="button" onClick={close} className="rounded-full px-3 py-1 text-sm text-muted hover:bg-ivory" aria-label="Đóng trợ lý (Esc)">
+          Đóng
+        </button>
+      </header>
+
+      <div className="flex-1 space-y-3 overflow-y-auto px-4 py-4" aria-live="polite" aria-relevant="additions" aria-busy={pending}>
+        <div className="rounded-xl bg-ivory px-3 py-2 text-sm">
+          <p>Xin chào! Bạn có thể hỏi về thành phần, cách dùng, cách bảo quản hoặc giá của sản phẩm Gia dụng và Food tại HWIN.</p>
+          <p className="mt-1 text-xs text-muted">Vui lòng không gửi số điện thoại hay thông tin cá nhân trong khung chat. Cần tư vấn trực tiếp, hãy dùng form yêu cầu tư vấn.</p>
+        </div>
+
+        {messages.map((m) =>
+          m.role === 'user' ? (
+            <div key={m.id} className="flex flex-col items-end">
+              <p className="max-w-[85%] whitespace-pre-wrap break-words rounded-xl bg-charcoal px-3 py-2 text-sm text-paper">{m.text}</p>
+              {m.status === 'failed' && m.failure && (
+                <div role="alert" className="mt-1 flex max-w-[85%] flex-wrap items-center justify-end gap-2 text-xs text-red-800">
+                  <span>{m.failure.message}</span>
+                  {m.failure.kind !== 'invalid' && (
+                    <button type="button" disabled={pending} onClick={() => void deliver(m.id, m.text)} className="rounded-full border border-red-800 px-2 py-0.5 font-medium disabled:opacity-50">
+                      Thử lại
+                    </button>
+                  )}
+                  {m.failure.kind === 'unavailable' && (
+                    <button type="button" onClick={() => openLead(pageContextStore.get().productKey, null)} className="rounded-full border border-copper-dark px-2 py-0.5 font-medium text-copper-dark">
+                      Yêu cầu tư vấn
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+          ) : (
+            <ChatAnswer key={m.id} response={m.response} onOpenLead={openLead} onNavigate={() => window.matchMedia('(max-width: 767px)').matches && closeChat()} />
+          ),
+        )}
+
+        {pending && (
+          <p className="text-sm text-muted" role="status">
+            <span className="motion-safe:animate-pulse">Trợ lý đang trả lời…</span>
+          </p>
+        )}
+        <div ref={endRef} />
+      </div>
+
+      <form onSubmit={onSubmit} className="border-t border-line p-3">
+        <label htmlFor="chat-input" className="sr-only">
+          Câu hỏi của bạn
+        </label>
+        <div className="flex items-end gap-2">
+          <textarea
+            id="chat-input"
+            ref={inputRef}
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            onKeyDown={onInputKeyDown}
+            rows={2}
+            maxLength={CHAT_MESSAGE_MAX_LENGTH}
+            placeholder="Nhập câu hỏi…"
+            className="min-h-11 flex-1 resize-none rounded-xl border border-line bg-ivory px-3 py-2 text-base"
+          />
+          <button type="submit" disabled={pending || !input.trim()} className="rounded-full bg-copper-dark px-4 py-2.5 font-semibold text-paper disabled:opacity-50">
+            Gửi
+          </button>
+        </div>
+        <p className="mt-2 text-xs text-muted">Trợ lý AI có thể sai. Giá cuối cùng theo trang HWIN.</p>
+      </form>
+    </section>
+  );
+}

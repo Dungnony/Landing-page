@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generator": "scripts/hwin/collect.mjs",
+    "status": "draft",
+    "pagesFetched": 13,
+    "limits": {
+      "maxPages": 20,
+      "timeoutMs": 20000,
+      "retries": 2,
+      "delayMs": 1200
+    }
+  },
+  "issues": [
+    {
+      "id": "AUTO-001",
+      "type": "unit_mismatch",
+      "productId": "chao-inox-ciwete-royal-knight-24cm",
+      "field": "length",
+      "detail": "Tiêu đề ghi \"24CM\" nhưng nội dung có giá trị length khác. Cần người kiểm tra: mô tả cả dòng sản phẩm hay mâu thuẫn thật.",
+      "evidence": [
+        {
+          "section": "short_description",
+          "value": "20cm",
+          "quote": "Kích thước: 20cm, 24cm, 28cm"
+        },
+        {
+          "section": "short_description",
+          "value": "28cm",
+          "quote": "Kích thước: 20cm, 24cm, 28cm"
+        },
+        {
+          "section": "tab:description",
+          "value": "20cm",
+          "quote": "Chảo Inox Ciwete Royal Knight 20cm màu vàng đồng là sản phẩm gia dụng cao cấp đến từ Ciwete – thương hiệu Mỹ chuyên về các sản phẩm nhà bếp. Sở hữu thiết kế màu vàng đồng bóng sang trọng, chất liệu inox 304 cao cấp cùng cấu tạo đáy 3 lớp truyền nhiệt hiệu quả, sản phẩm không chỉ đáp ứng nhu cầu nấu nướng hằng ngày mà còn tạo điểm nhấn tinh tế cho không gian bếp."
+        },
+        {
+          "section": "tab:description",
+          "value": "20cm",
+          "quote": "Với 3 kích thước 20cm, 24cm và 28cm, dòng chảo Ciwete Royal Knight mang đến nhiều lựa chọn phù hợp với từng nhu cầu chế biến, từ những món ăn đơn giản đến các bữa cơm gia đình đa dạng."
+        },
+        {
+          "section": "tab:description",
+          "value": "28cm",
+          "quote": "Với 3 kích thước 20cm, 24cm và 28cm, dòng chảo Ciwete Royal Knight mang đến nhiều lựa chọn phù hợp với từng nhu cầu chế biến, từ những món ăn đơn giản đến các bữa cơm gia đình đa dạng."
+        },
+        {
+          "section": "tab:description",
+          "value": "20cm",
+          "quote": "Size 20cm: Phù hợp chế biến khẩu phần nhỏ, chiên trứng, áp chảo hoặc chuẩn bị các món ăn nhanh."
+        },
+        {
+          "section": "tab:description",
+          "value": "28cm",
+          "quote": "Size 28cm: Không gian rộng rãi, phù hợp khi chiên, xào hoặc chế biến lượng thực phẩm lớn hơn."
+        },
+        {
+          "section": "tab:description",
+          "value": "20cm",
+          "quote": "Kích thước: 20cm, 24cm, 28cm"
+        },
+        {
+          "section": "tab:description",
+          "value": "28cm",
+          "quote": "Kích thước: 20cm, 24cm, 28cm"
+        }
+      ]
+    },
+    {
+      "id": "AUTO-002",
+      "type": "price_variant_ambiguity",
+      "productId": "chao-inox-ciwete-royal-knight-24cm",
+      "field": "size",
+      "detail": "\"20cm, 24cm, 28cm\" nêu nhiều quy cách nhưng trang chỉ có một mức giá và không có biến thể; chưa xác định giá ứng với quy cách nào.",
+      "evidence": [
+        {
+          "value": "20cm, 24cm, 28cm",
+          "section": "tab:description",
+          "quote": "Kích thước: 20cm, 24cm, 28cm"
+        }
+      ]
+    },
+    {
+      "id": "AUTO-003",
+      "type": "missing",
+      "productId": "chao-inox-ciwete-royal-knight-24cm",
+      "field": "warranty",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-004",
+      "type": "needs_verification",
+      "productId": "chao-inox-ciwete-royal-knight-24cm",
+      "field": "manufacturing_place",
+      "detail": "Có quốc gia thương hiệu nhưng nguồn không nêu nơi sản xuất; không được coi quốc gia thương hiệu là xuất xứ hàng hóa."
+    },
+    {
+      "id": "AUTO-005",
+      "type": "missing",
+      "productId": "bo-xuyen-tieu",
+      "field": "brand",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-006",
+      "type": "missing",
+      "productId": "bo-xuyen-tieu",
+      "field": "ingredients",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-007",
+      "type": "missing",
+      "productId": "bo-xuyen-tieu",
+      "field": "packaging",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-008",
+      "type": "missing",
+      "productId": "bo-xuyen-tieu",
+      "field": "flavor",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-009",
+      "type": "missing",
+      "productId": "bo-xuyen-tieu",
+      "field": "usage",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-010",
+      "type": "missing",
+      "productId": "bo-xuyen-tieu",
+      "field": "storage",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-011",
+      "type": "missing",
+      "productId": "bo-xuyen-tieu",
+      "field": "shelf_life",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-012",
+      "type": "missing",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "field": "flavor",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-013",
+      "type": "missing",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "field": "storage",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-014",
+      "type": "missing",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "field": "shelf_life",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-015",
+      "type": "missing",
+      "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "field": "flavor",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-016",
+      "type": "price_variant_ambiguity",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "field": "net_weight",
+      "detail": "\"Loại 200g hoặc 500g\" nêu nhiều quy cách nhưng trang chỉ có một mức giá và không có biến thể; chưa xác định giá ứng với quy cách nào.",
+      "evidence": [
+        {
+          "value": "Loại 200g hoặc 500g",
+          "section": "tab:description",
+          "quote": "Trọng lượng: Loại 200g hoặc 500g"
+        }
+      ]
+    },
+    {
+      "id": "AUTO-017",
+      "type": "missing",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "field": "packaging",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-018",
+      "type": "missing",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "field": "shelf_life",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-019",
+      "type": "missing",
+      "productId": "muoi-xuyen-tieu",
+      "field": "brand",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-020",
+      "type": "missing",
+      "productId": "muoi-xuyen-tieu",
+      "field": "net_weight",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-021",
+      "type": "missing",
+      "productId": "muoi-xuyen-tieu",
+      "field": "shelf_life",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    }
+  ]
+}

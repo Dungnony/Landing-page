@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generator": "scripts/hwin/collect.mjs",
+    "status": "draft",
+    "pagesFetched": 13,
+    "limits": {
+      "maxPages": 20,
+      "timeoutMs": 20000,
+      "retries": 2,
+      "delayMs": 1200
+    }
+  },
+  "assets": [
+    {
+      "id": "chao-inox-ciwete-royal-knight-24cm--img-1",
+      "productId": "chao-inox-ciwete-royal-knight-24cm",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/11/CHAO-inox-24cm.jpg",
+      "role": "gallery",
+      "alt": "CHAO inox 24cm",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"CHAO inox 24cm\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1200,
+      "height": 1200,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
+        "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "bo-xuyen-tieu--img-1",
+      "productId": "bo-xuyen-tieu",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/bo-xuyen-tieu-hwin.jpg",
+      "role": "gallery",
+      "alt": "bo-xuyen-tieu-hwin",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"bo-xuyen-tieu-hwin\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 900,
+      "height": 900,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:bo-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "bo-xuyen-tieu--img-2",
+      "productId": "bo-xuyen-tieu",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/faf0127562334e0888c033aa881ac9991773660670.webp",
+      "role": "gallery",
+      "alt": "Bò Xuyên Tiêu - Ảnh 2",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"Bò Xuyên Tiêu - Ảnh 2\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1758,
+      "height": 2048,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:bo-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "bo-xuyen-tieu--img-3",
+      "productId": "bo-xuyen-tieu",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/9d722835079f4c82ac1caa561cd62e331773660671.webp",
+      "role": "gallery",
+      "alt": "Bò Xuyên Tiêu - Ảnh 3",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"Bò Xuyên Tiêu - Ảnh 3\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1791,
+      "height": 1791,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:bo-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "bo-xuyen-tieu--img-4",
+      "productId": "bo-xuyen-tieu",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/BO-XUYEN-TIEU.jpg",
+      "role": "gallery",
+      "alt": "BO-XUYEN-TIEU",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"BO-XUYEN-TIEU\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1200,
+      "height": 1200,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:bo-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-1",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/COM-NUONG-CHAY-CANH-PHOMAI.jpg",
+      "role": "gallery",
+      "alt": "CƠM NƯỚNG CHÁY CẠNH PHOMAI",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"CƠM NƯỚNG CHÁY CẠNH PHOMAI\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 900,
+      "height": 900,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-2",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/com-nuong-chay-canh.jpg",
+      "role": "gallery",
+      "alt": "CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI - VUA ĐỈNH VỊ - Ảnh 2",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI - VUA ĐỈNH VỊ - Ảnh 2\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1024,
+      "height": 1024,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-3",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/com-nuong-chay-canh-phomai-vua-dinh-vi.jpg",
+      "role": "gallery",
+      "alt": "com nuong chay canh phomai vua dinh vi",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"com nuong chay canh phomai vua dinh vi\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1024,
+      "height": 1024,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi--img-4",
+      "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/com-nuong-chay-canh-phomai.jpg",
+      "role": "gallery",
+      "alt": "CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI - VUA ĐỈNH VỊ - Ảnh 4",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"CƠM NƯỚNG CHÁY CẠNH VỊ PHOMAI - VUA ĐỈNH VỊ - Ảnh 4\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1024,
+      "height": 1024,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "com-vang-noi-oi-300gr-vua-dinh-vi--img-1",
+      "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/COM-VANG-NOI-OI-VUAQ-DINH-VI.jpg",
+      "role": "gallery",
+      "alt": "CƠM VÀNG NỘI ƠI VUAQ ĐỈNH VỊ",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"CƠM VÀNG NỘI ƠI VUAQ ĐỈNH VỊ\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 900,
+      "height": 900,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "com-vang-noi-oi-300gr-vua-dinh-vi--img-2",
+      "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/COM-VANG-NOI-OI.jpg",
+      "role": "gallery",
+      "alt": "CƠM VÀNG NỘI ƠI",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"CƠM VÀNG NỘI ƠI\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1024,
+      "height": 1024,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "com-vang-noi-oi-300gr-vua-dinh-vi--img-3",
+      "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/com-vang-noi-oi-com-chay-thu-cong.webp",
+      "role": "gallery",
+      "alt": "CƠM VÀNG NỘI ƠI 300GR – VUA ĐỈNH VỊ - Ảnh 3",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"CƠM VÀNG NỘI ƠI 300GR – VUA ĐỈNH VỊ - Ảnh 3\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 600,
+      "height": 600,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "lon-den-khoi-mo-vua-dinh-vi--img-1",
+      "productId": "lon-den-khoi-mo-vua-dinh-vi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/09/LON-DEN-KHOI-MO-VUA-DINH-VI.jpg",
+      "role": "gallery",
+      "alt": "LỢN ĐEN KHÓI MƠ VUA ĐỈNH VỊ",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"LỢN ĐEN KHÓI MƠ VUA ĐỈNH VỊ\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 900,
+      "height": 900,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
+        "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "muoi-xuyen-tieu--img-1",
+      "productId": "muoi-xuyen-tieu",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/MUOI-xuyen-tieu-hwin.jpg",
+      "role": "gallery",
+      "alt": "MUOI-xuyen-tieu-hwin",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"MUOI-xuyen-tieu-hwin\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 900,
+      "height": 900,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:muoi-xuyen-tieu",
+        "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
+        "section": "gallery"
+      }
+    }
+  ]
+}
