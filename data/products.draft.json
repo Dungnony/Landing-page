@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generatedAt": "2026-11-17T13:11:59.151Z",
     "generator": "scripts/hwin/collect.mjs",
     "status": "draft",
-    "pagesFetched": 13,
+    "pagesFetched": 16,
     "limits": {
       "maxPages": 20,
       "timeoutMs": 20000,
@@ -12,6 +12,222 @@
     }
   },
   "products": [
+    {
+      "id": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "slug": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "status": "draft",
+      "categoryId": "gia-dung",
+      "sourceUrl": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+      "readable": true,
+      "name": {
+        "value": "Bộ chảo inox liền khối cao cấp Ciwete Royal Knight 32cm",
+        "source": {
+          "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+          "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Gia dụng & Đời sống",
+        "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
+        "source": {
+          "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+          "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "p",
+            "text": "Chảo inox đáy liền, hai tay cầm ngắn hai bên",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Thân chảo：Inox 18/10 đáy liền dày 2.5mm",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Xửng hấp 32cm",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Kích thước: 32*9cm",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Bộ chảo inox liền khối cao cấp Ciwete Royal Knight 32cm lòng sâu kèm xửng hấp đa năng – SS0105-3PC",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Chảo inox đáy liền, hai tay cầm ngắn hai bên",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Thân chảo：Inox 18/10 đáy liền dày 2.5mm",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Xửng hấp 32cm",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Kích thước: 32*9cm",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Chất liệu: Inox 304 Bề mặt chảo rán bóng, dễ lau chùi, có thể rửa bằng máy rửa chén Khả năng dẫn nhiệt, chống trầy xước và đáy chống cong vênh cực tốt Thích hợp cho mọi bếp kể cả bếp từ, an toàn với lò nướng lên đến 420℉",
+            "path": []
+          }
+        ],
+        "source": {
+          "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+          "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "size": [
+          {
+            "value": "32*9cm",
+            "label": "Kích thước",
+            "source": {
+              "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+              "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 3,
+              "quote": "Kích thước: 32*9cm"
+            }
+          },
+          {
+            "value": "32*9cm",
+            "label": "Kích thước",
+            "source": {
+              "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+              "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+              "section": "tab:description",
+              "headingPath": [],
+              "blockIndex": 4,
+              "quote": "Kích thước: 32*9cm"
+            }
+          }
+        ],
+        "category_meta": [
+          {
+            "value": "Gia dụng & Đời sống",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+              "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Gia dụng & Đời sống"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Việt Nam",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+              "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Việt Nam"
+            }
+          }
+        ],
+        "material": [
+          {
+            "value": "Inox 304 Bề mặt chảo rán bóng, dễ lau chùi, có thể rửa bằng máy rửa chén Khả năng dẫn nhiệt, chống trầy xước và đáy chống cong vênh cực tốt Thích hợp cho mọi bếp kể cả bếp từ, an toàn với lò nướng lên đến 420℉",
+            "label": "Chất liệu",
+            "source": {
+              "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+              "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+              "section": "tab:description",
+              "headingPath": [],
+              "blockIndex": 5,
+              "quote": "Chất liệu: Inox 304 Bề mặt chảo rán bóng, dễ lau chùi, có thể rửa bằng máy rửa chén Khả năng dẫn nhiệt, chống trầy xước và đáy chống cong vênh cực tốt Thích hợp cho mọi bếp kể cả bếp từ, an toàn với lò nướng lên đến 420℉"
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 2690000,
+          "regularAmount": 2690000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "2.690.000 ₫",
+          "availability": "http://schema.org/InStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-17T13:11:32.426Z",
+          "source": {
+            "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+            "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 2690000,
+          "regularAmount": 2690000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "2.690.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-17T13:11:21.999Z",
+          "source": {
+            "sourceId": "category:gia-dung-doi-song",
+            "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
+            "section": "category_listing"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm--img-1",
+        "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm--img-2",
+        "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm--img-3"
+      ],
+      "knowledgeIds": [],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    },
     {
       "id": "chao-inox-ciwete-royal-knight-24cm",
       "slug": "chao-inox-ciwete-royal-knight-24cm",
@@ -907,11 +1123,33 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:41.432Z",
+          "observedAt": "2026-11-17T13:11:36.504Z",
           "source": {
             "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
             "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
             "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 639000,
+          "regularAmount": 639000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "639.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-17T13:11:21.999Z",
+          "source": {
+            "sourceId": "category:gia-dung-doi-song",
+            "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
+            "section": "category_listing"
           }
         }
       ],
@@ -921,6 +1159,853 @@
       "knowledgeIds": [
         "chao-inox-ciwete-royal-knight-24cm--usage-1"
       ],
+      "review": {
+        "status": "draft",
+        "approvedBy": null,
+        "approvedAt": null
+      }
+    },
+    {
+      "id": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "slug": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "status": "draft",
+      "categoryId": "gia-dung",
+      "sourceUrl": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+      "readable": true,
+      "name": {
+        "value": "NỒI LUỘC GÀ CIWETE 28CM INOX LIỀN KHỐI – DUNG TÍCH 11,35L",
+        "source": {
+          "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+          "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+          "section": "title"
+        }
+      },
+      "sourceCategory": {
+        "name": "Gia dụng & Đời sống",
+        "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
+        "source": {
+          "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+          "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+          "section": "jsonld:BreadcrumbList"
+        }
+      },
+      "description": {
+        "short": [
+          {
+            "type": "p",
+            "text": "Nồi Luộc Gà Ciwete 28cm Inox Liền Khối | Thương hiệu: Ciwete – thương hiệu Mỹ",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Dung tích: 12 Quart, khoảng 11,35L | Đường kính: 28cm",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Trọng lượng: khoảng 3,7kg | Chất liệu: Inox 18/10 cao cấp",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Cấu tạo: Inox 3 lớp liền khối | Gồm: Inox 18/10, lõi nhôm, inox từ tính",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Nắp nồi: Kính cường lực chịu nhiệt | Tay cầm: Inox đúc nguyên khối mạ vàng đồng",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Màu sắc: Bạc inox phối quai vàng đồng | Tiện ích: Vạch chia dung tích khắc laser bên trong",
+            "path": []
+          }
+        ],
+        "long": [
+          {
+            "type": "p",
+            "text": "Nồi Luộc Gà Ciwete 28cm Inox Liền Khối là sản phẩm gia dụng cao cấp đến từ thương hiệu Mỹ Ciwete, nổi bật với thiết kế hiện đại, dung tích lớn 11,35L và cấu tạo inox 3 lớp liền khối. Không chỉ đáp ứng nhu cầu luộc gà nguyên con, hầm xương hay nấu các món nước, sản phẩm còn mang đến trải nghiệm nấu nướng tiện nghi và vẻ đẹp sang trọng cho không gian bếp gia đình.",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Sử dụng chất liệu inox 18/10 cao cấp kết hợp lõi nhôm và lớp inox từ tính, nồi được thiết kế nhằm tối ưu khả năng truyền nhiệt, hỗ trợ thực phẩm chín đều và đáp ứng nhu cầu sử dụng lâu dài.",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Ciwete – Thương hiệu gia dụng đến từ Mỹ",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Ciwete là thương hiệu Mỹ với định hướng phát triển các sản phẩm gia dụng có thiết kế hiện đại, chú trọng chất lượng và tính tiện dụng. Các sản phẩm của thương hiệu nhận được sự quan tâm và nhiều đánh giá tích cực từ người tiêu dùng trên Amazon Mỹ.",
+            "path": [
+              "Ciwete – Thương hiệu gia dụng đến từ Mỹ"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Nồi Luộc Gà Ciwete 28cm là lựa chọn phù hợp cho những gia đình đang tìm kiếm một sản phẩm nhà bếp có dung tích lớn, chất liệu bền đẹp và thiết kế tinh tế.",
+            "path": [
+              "Ciwete – Thương hiệu gia dụng đến từ Mỹ"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+            "path": []
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Dung tích lớn 11,35L – Thoải mái chế biến món ăn",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Với dung tích 12 Quart (khoảng 11,35L), đường kính 28cm và chiều cao 18,5cm, nồi có không gian rộng rãi để luộc gà nguyên con, hầm xương, nấu phở, bún bò hoặc chế biến các món lẩu.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Dung tích lớn 11,35L – Thoải mái chế biến món ăn"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Dung tích lớn đặc biệt tiện lợi khi gia đình có đông thành viên, thường xuyên tổ chức tiệc hoặc cần chuẩn bị lượng thực phẩm lớn.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Dung tích lớn 11,35L – Thoải mái chế biến món ăn"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Inox 18/10 cao cấp – Bền đẹp theo thời gian",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Thân nồi sử dụng inox 18/10 cao cấp, có khả năng chống ăn mòn và gỉ sét tốt, duy trì vẻ sáng bóng trong quá trình sử dụng.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Inox 18/10 cao cấp – Bền đẹp theo thời gian"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Đây là chất liệu được đánh giá cao trong các sản phẩm đồ dùng nhà bếp nhờ độ bền, tính thẩm mỹ và khả năng đáp ứng nhu cầu nấu nướng thường xuyên.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Inox 18/10 cao cấp – Bền đẹp theo thời gian"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Điểm nổi bật của sản phẩm nằm ở cấu tạo 3 lớp liền khối gồm:",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Lớp trong: Inox 18/10 cao cấp, tiếp xúc trực tiếp với thực phẩm.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Lớp giữa: Lõi nhôm hỗ trợ truyền và phân bổ nhiệt.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Lớp ngoài: Inox từ tính, tương thích với bếp từ.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Kết cấu nhiều lớp giúp nhiệt lượng phân bổ đồng đều hơn từ đáy lên thành nồi, hỗ trợ thực phẩm chín ổn định, hạn chế tình trạng nóng tập trung tại một vị trí và nâng cao hiệu quả nấu nướng.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Thiết kế sang trọng – Điểm nhấn cho không gian bếp",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Nồi sở hữu gam màu bạc inox sáng bóng kết hợp tay cầm inox đúc nguyên khối mạ vàng đồng, tạo nên tổng thể hiện đại và tinh tế.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Thiết kế sang trọng – Điểm nhấn cho không gian bếp"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Phần tay cầm chắc chắn, thiết kế nổi bật không chỉ tăng tính thẩm mỹ mà còn góp phần tạo sự thuận tiện khi thao tác. Nắp kính cường lực chịu nhiệt giúp người dùng dễ dàng quan sát quá trình chế biến mà không cần thường xuyên mở nắp.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Thiết kế sang trọng – Điểm nhấn cho không gian bếp"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Vạch chia dung tích khắc laser – Đong đo thuận tiện",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Bên trong lòng nồi được tích hợp vạch chia dung tích khắc laser, giúp người dùng dễ dàng kiểm soát lượng nước và thực phẩm khi chế biến.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Vạch chia dung tích khắc laser – Đong đo thuận tiện"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Chi tiết nhỏ nhưng thiết thực, đặc biệt hữu ích khi nấu các món cần căn chỉnh lượng nước như hầm xương, nấu nước dùng, nấu phở hoặc luộc thực phẩm.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Vạch chia dung tích khắc laser – Đong đo thuận tiện"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Tương thích nhiều loại bếp – Linh hoạt sử dụng",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Nhờ cấu tạo đáy có lớp inox từ tính, Nồi Ciwete 28cm có thể sử dụng trên nhiều loại bếp khác nhau:",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Tương thích nhiều loại bếp – Linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bếp từ.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Tương thích nhiều loại bếp – Linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bếp gas.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Tương thích nhiều loại bếp – Linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bếp hồng ngoại.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Tương thích nhiều loại bếp – Linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Bếp điện.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Tương thích nhiều loại bếp – Linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sự linh hoạt này giúp sản phẩm dễ dàng phù hợp với nhiều không gian bếp và thói quen nấu nướng của gia đình.",
+            "path": [
+              "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+              "Tương thích nhiều loại bếp – Linh hoạt sử dụng"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm",
+            "path": []
+          },
+          {
+            "type": "li",
+            "text": "Tên sản phẩm: Nồi Luộc Gà Ciwete 28cm Inox Liền Khối | Thương hiệu: Ciwete – thương hiệu Mỹ",
+            "path": [
+              "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Dung tích: 12 Quart, khoảng 11,35L | Đường kính: 28cm",
+            "path": [
+              "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm",
+            "path": [
+              "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Trọng lượng: khoảng 3,7kg | Chất liệu: Inox 18/10 cao cấp",
+            "path": [
+              "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Cấu tạo: Inox 3 lớp liền khối | Gồm: Inox 18/10, lõi nhôm, inox từ tính",
+            "path": [
+              "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Nắp nồi: Kính cường lực chịu nhiệt | Tay cầm: Inox đúc nguyên khối mạ vàng đồng",
+            "path": [
+              "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Màu sắc: Bạc inox phối quai vàng đồng | Tiện ích: Vạch chia dung tích khắc laser bên trong",
+            "path": [
+              "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Với dung tích rộng rãi và kết cấu chắc chắn, sản phẩm có thể đáp ứng đa dạng nhu cầu chế biến trong gia đình:",
+            "path": [
+              "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Luộc gà nguyên con: Không gian nồi rộng giúp việc luộc gà thuận tiện hơn.",
+            "path": [
+              "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Hầm xương, nấu nước dùng: Dung tích lớn phù hợp để chuẩn bị nước dùng cho nhiều món ăn.",
+            "path": [
+              "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Nấu phở, bún bò: Hỗ trợ chế biến lượng nước dùng lớn cho gia đình.",
+            "path": [
+              "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Nấu lẩu: Phù hợp cho những bữa ăn sum họp đông người.",
+            "path": [
+              "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+            ]
+          },
+          {
+            "type": "li",
+            "text": "Chế biến món ăn hằng ngày: Đáp ứng nhu cầu nấu nướng đa dạng với một sản phẩm tiện dụng.",
+            "path": [
+              "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Bảo hành chính hãng 10 năm – An tâm sử dụng lâu dài",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "Không chỉ chú trọng chất liệu và thiết kế, Nồi Luộc Gà Ciwete 28cm còn đi kèm chính sách bảo hành chính hãng lên đến 10 năm.",
+            "path": [
+              "Bảo hành chính hãng 10 năm – An tâm sử dụng lâu dài"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Đây là điểm cộng giúp khách hàng thêm an tâm khi lựa chọn sản phẩm cho căn bếp gia đình, đồng thời thể hiện sự chú trọng đến giá trị sử dụng lâu dài.",
+            "path": [
+              "Bảo hành chính hãng 10 năm – An tâm sử dụng lâu dài"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Vì sao nên lựa chọn Nồi Luộc Gà Ciwete tại HWIN?",
+            "path": []
+          },
+          {
+            "type": "p",
+            "text": "HWIN hướng đến việc kết nối người tiêu dùng Việt Nam với những sản phẩm chất lượng từ các thương hiệu trong nước và quốc tế.",
+            "path": [
+              "Vì sao nên lựa chọn Nồi Luộc Gà Ciwete tại HWIN?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Nồi Luộc Gà Ciwete 28cm Inox Liền Khối là một trong những lựa chọn dành cho khách hàng yêu thích đồ gia dụng cao cấp, đề cao chất liệu bền đẹp, công năng tiện ích và thiết kế sang trọng.",
+            "path": [
+              "Vì sao nên lựa chọn Nồi Luộc Gà Ciwete tại HWIN?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Lựa chọn Ciwete – nâng tầm trải nghiệm nấu nướng, chăm chút chất lượng cho từng bữa ăn gia đình.",
+            "path": [
+              "Vì sao nên lựa chọn Nồi Luộc Gà Ciwete tại HWIN?"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Liên hệ HWIN để được tư vấn chi tiết về sản phẩm và chính sách phân phối.",
+            "path": [
+              "Vì sao nên lựa chọn Nồi Luộc Gà Ciwete tại HWIN?"
+            ]
+          }
+        ],
+        "source": {
+          "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+          "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+          "sections": [
+            "short_description",
+            "tab:description"
+          ]
+        }
+      },
+      "attributes": {
+        "capacity": [
+          {
+            "value": "12 Quart, khoảng 11,35L | Đường kính: 28cm",
+            "label": "Dung tích",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Dung tích: 12 Quart, khoảng 11,35L | Đường kính: 28cm"
+            }
+          },
+          {
+            "value": "12 Quart, khoảng 11,35L | Đường kính: 28cm",
+            "label": "Dung tích",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+              ],
+              "blockIndex": 33,
+              "quote": "Dung tích: 12 Quart, khoảng 11,35L | Đường kính: 28cm"
+            }
+          }
+        ],
+        "other": [
+          {
+            "value": "18,5cm | Kích thước: 28 x 28 x 18,5cm",
+            "label": "Chiều cao",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 2,
+              "quote": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm"
+            }
+          },
+          {
+            "value": "Inox 3 lớp liền khối | Gồm: Inox 18/10, lõi nhôm, inox từ tính",
+            "label": "Cấu tạo",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 4,
+              "quote": "Cấu tạo: Inox 3 lớp liền khối | Gồm: Inox 18/10, lõi nhôm, inox từ tính"
+            }
+          },
+          {
+            "value": "Kính cường lực chịu nhiệt | Tay cầm: Inox đúc nguyên khối mạ vàng đồng",
+            "label": "Nắp nồi",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 5,
+              "quote": "Nắp nồi: Kính cường lực chịu nhiệt | Tay cầm: Inox đúc nguyên khối mạ vàng đồng"
+            }
+          },
+          {
+            "value": "Inox 18/10 cao cấp, tiếp xúc trực tiếp với thực phẩm.",
+            "label": "Lớp trong",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+                "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+              ],
+              "blockIndex": 14,
+              "quote": "Lớp trong: Inox 18/10 cao cấp, tiếp xúc trực tiếp với thực phẩm."
+            }
+          },
+          {
+            "value": "Lõi nhôm hỗ trợ truyền và phân bổ nhiệt.",
+            "label": "Lớp giữa",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+                "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+              ],
+              "blockIndex": 15,
+              "quote": "Lớp giữa: Lõi nhôm hỗ trợ truyền và phân bổ nhiệt."
+            }
+          },
+          {
+            "value": "Inox từ tính, tương thích với bếp từ.",
+            "label": "Lớp ngoài",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "6 ưu điểm nổi bật của Nồi Luộc Gà Ciwete 28cm Inox Liền Khối",
+                "Cấu tạo inox 3 lớp liền khối – Tối ưu truyền nhiệt"
+              ],
+              "blockIndex": 16,
+              "quote": "Lớp ngoài: Inox từ tính, tương thích với bếp từ."
+            }
+          },
+          {
+            "value": "18,5cm | Kích thước: 28 x 28 x 18,5cm",
+            "label": "Chiều cao",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+              ],
+              "blockIndex": 34,
+              "quote": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm"
+            }
+          },
+          {
+            "value": "Inox 3 lớp liền khối | Gồm: Inox 18/10, lõi nhôm, inox từ tính",
+            "label": "Cấu tạo",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+              ],
+              "blockIndex": 36,
+              "quote": "Cấu tạo: Inox 3 lớp liền khối | Gồm: Inox 18/10, lõi nhôm, inox từ tính"
+            }
+          },
+          {
+            "value": "Kính cường lực chịu nhiệt | Tay cầm: Inox đúc nguyên khối mạ vàng đồng",
+            "label": "Nắp nồi",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+              ],
+              "blockIndex": 37,
+              "quote": "Nắp nồi: Kính cường lực chịu nhiệt | Tay cầm: Inox đúc nguyên khối mạ vàng đồng"
+            }
+          },
+          {
+            "value": "Không gian nồi rộng giúp việc luộc gà thuận tiện hơn.",
+            "label": "Luộc gà nguyên con",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+              ],
+              "blockIndex": 41,
+              "quote": "Luộc gà nguyên con: Không gian nồi rộng giúp việc luộc gà thuận tiện hơn."
+            }
+          },
+          {
+            "value": "Dung tích lớn phù hợp để chuẩn bị nước dùng cho nhiều món ăn.",
+            "label": "Hầm xương, nấu nước dùng",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+              ],
+              "blockIndex": 42,
+              "quote": "Hầm xương, nấu nước dùng: Dung tích lớn phù hợp để chuẩn bị nước dùng cho nhiều món ăn."
+            }
+          },
+          {
+            "value": "Hỗ trợ chế biến lượng nước dùng lớn cho gia đình.",
+            "label": "Nấu phở, bún bò",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+              ],
+              "blockIndex": 43,
+              "quote": "Nấu phở, bún bò: Hỗ trợ chế biến lượng nước dùng lớn cho gia đình."
+            }
+          },
+          {
+            "value": "Phù hợp cho những bữa ăn sum họp đông người.",
+            "label": "Nấu lẩu",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+              ],
+              "blockIndex": 44,
+              "quote": "Nấu lẩu: Phù hợp cho những bữa ăn sum họp đông người."
+            }
+          },
+          {
+            "value": "Đáp ứng nhu cầu nấu nướng đa dạng với một sản phẩm tiện dụng.",
+            "label": "Chế biến món ăn hằng ngày",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Nồi Ciwete 28cm phù hợp với những nhu cầu nào?"
+              ],
+              "blockIndex": 45,
+              "quote": "Chế biến món ăn hằng ngày: Đáp ứng nhu cầu nấu nướng đa dạng với một sản phẩm tiện dụng."
+            }
+          }
+        ],
+        "net_weight": [
+          {
+            "value": "khoảng 3,7kg | Chất liệu: Inox 18/10 cao cấp",
+            "label": "Trọng lượng",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 3,
+              "quote": "Trọng lượng: khoảng 3,7kg | Chất liệu: Inox 18/10 cao cấp"
+            }
+          },
+          {
+            "value": "khoảng 3,7kg | Chất liệu: Inox 18/10 cao cấp",
+            "label": "Trọng lượng",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+              ],
+              "blockIndex": 35,
+              "quote": "Trọng lượng: khoảng 3,7kg | Chất liệu: Inox 18/10 cao cấp"
+            }
+          }
+        ],
+        "color": [
+          {
+            "value": "Bạc inox phối quai vàng đồng | Tiện ích: Vạch chia dung tích khắc laser bên trong",
+            "label": "Màu sắc",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "short_description",
+              "headingPath": [],
+              "blockIndex": 6,
+              "quote": "Màu sắc: Bạc inox phối quai vàng đồng | Tiện ích: Vạch chia dung tích khắc laser bên trong"
+            }
+          },
+          {
+            "value": "Bạc inox phối quai vàng đồng | Tiện ích: Vạch chia dung tích khắc laser bên trong",
+            "label": "Màu sắc",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+              ],
+              "blockIndex": 38,
+              "quote": "Màu sắc: Bạc inox phối quai vàng đồng | Tiện ích: Vạch chia dung tích khắc laser bên trong"
+            }
+          }
+        ],
+        "category_meta": [
+          {
+            "value": "Gia dụng & Đời sống",
+            "label": "Danh mục",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 0,
+              "quote": "Danh mục: Gia dụng & Đời sống"
+            }
+          }
+        ],
+        "brand_taxonomy_term": [
+          {
+            "value": "Mỹ",
+            "label": "Thương hiệu",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "meta",
+              "headingPath": [],
+              "blockIndex": 1,
+              "quote": "Thương hiệu: Mỹ"
+            }
+          }
+        ],
+        "name": [
+          {
+            "value": "Nồi Luộc Gà Ciwete 28cm Inox Liền Khối | Thương hiệu: Ciwete – thương hiệu Mỹ",
+            "label": "Tên sản phẩm",
+            "source": {
+              "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+              "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+              "section": "tab:description",
+              "headingPath": [
+                "Thông số kỹ thuật Nồi Luộc Gà Ciwete 28cm"
+              ],
+              "blockIndex": 32,
+              "quote": "Tên sản phẩm: Nồi Luộc Gà Ciwete 28cm Inox Liền Khối | Thương hiệu: Ciwete – thương hiệu Mỹ"
+            }
+          }
+        ]
+      },
+      "priceObservations": [
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 1790000,
+          "regularAmount": 1790000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "1.790.000 ₫",
+          "availability": "http://schema.org/InStock",
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-17T13:11:38.421Z",
+          "source": {
+            "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+            "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
+            "section": "summary.price + jsonld:Offer"
+          }
+        },
+        {
+          "status": "survey_snapshot",
+          "isCurrentPrice": false,
+          "amount": 1790000,
+          "regularAmount": 1790000,
+          "saleAmount": null,
+          "currency": "VND",
+          "displayText": "1.790.000 ₫",
+          "availability": null,
+          "stockText": null,
+          "appliesTo": {
+            "variant": null,
+            "packaging": null,
+            "confirmed": false
+          },
+          "observedAt": "2026-11-17T13:11:21.999Z",
+          "source": {
+            "sourceId": "category:gia-dung-doi-song",
+            "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
+            "section": "category_listing"
+          }
+        }
+      ],
+      "imageAssetIds": [
+        "noi-luoc-ga-ciwete-28cm-inox-lien-khoi--img-1"
+      ],
+      "knowledgeIds": [],
       "review": {
         "status": "draft",
         "approvedBy": null,
@@ -1080,7 +2165,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:43.353Z",
+          "observedAt": "2026-11-17T13:11:40.101Z",
           "source": {
             "sourceId": "product:bo-xuyen-tieu",
             "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
@@ -1102,7 +2187,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:39.778Z",
+          "observedAt": "2026-11-17T13:11:23.770Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -1566,7 +2651,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:46.511Z",
+          "observedAt": "2026-11-17T13:11:41.854Z",
           "source": {
             "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
             "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
@@ -1588,7 +2673,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:39.778Z",
+          "observedAt": "2026-11-17T13:11:23.770Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -2157,7 +3242,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:48.215Z",
+          "observedAt": "2026-11-17T13:11:43.795Z",
           "source": {
             "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
             "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
@@ -2179,7 +3264,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:39.778Z",
+          "observedAt": "2026-11-17T13:11:23.770Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -2612,7 +3697,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:50.330Z",
+          "observedAt": "2026-11-17T13:11:46.222Z",
           "source": {
             "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
             "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
@@ -2634,7 +3719,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:39.778Z",
+          "observedAt": "2026-11-17T13:11:23.770Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -3023,7 +4108,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:52.296Z",
+          "observedAt": "2026-11-17T13:11:48.149Z",
           "source": {
             "sourceId": "product:muoi-xuyen-tieu",
             "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
@@ -3045,7 +4130,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-16T13:32:39.778Z",
+          "observedAt": "2026-11-17T13:11:23.770Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",

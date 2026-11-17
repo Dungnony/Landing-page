@@ -1,6 +1,6 @@
 import 'server-only';
 import type { ProductImage, ProductSummary } from '@/lib/contracts';
-import type { Highlight, ProductCardData, ProductPageData } from '@/lib/storefront-types';
+import type { Highlight, ProductCardData, ProductPageData, RunwayData } from '@/lib/storefront-types';
 import { CARD_HIGHLIGHTS, STOREFRONTS, type ProductTypeName } from '@/lib/product-display';
 import { getProduct, listCategories, listProducts, publicProductWhere } from '../catalog/service';
 import { getDb } from '../db/client';
@@ -99,6 +99,30 @@ export function getHomeData(): Promise<Loaded<HomeData>> {
   });
 }
 
+
+/**
+ * Trang chủ dạng "runway": mọi sản phẩm đã xuất bản của các gian hàng, theo thứ tự gian hàng.
+ * Mỗi gian tối đa 12 sản phẩm để vòng trưng bày không quá dày.
+ */
+export function getRunwayData(): Promise<Loaded<RunwayData>> {
+  return load(async () => {
+    const { items: categories } = await listCategories();
+    const groups = await Promise.all(
+      STOREFRONTS.map(async (s) => {
+        const category = categories.find((c) => c.categoryKey === s.categoryKey);
+        if (!category) return null;
+        const page = await listProducts({ category: s.categoryKey, limit: 12 });
+        const highlights = await highlightsFor(page.items.map((p) => p.productKey), s.productType);
+        return {
+          category: { categoryKey: s.categoryKey, name: category.name, path: s.path, productCount: category.productCount },
+          items: page.items.map((p) => ({ ...p, highlights: highlights.get(p.productKey) ?? [], categoryName: category.name, categoryPath: s.path })),
+        };
+      }),
+    );
+    const present = groups.filter((g) => g !== null);
+    return { categories: present.map((g) => g.category), items: present.flatMap((g) => g.items) };
+  });
+}
 
 /**
  * Sản phẩm theo slug. Truy cập bằng productKey (khác slug) hoặc slug cũ trùng productKey thì trả `redirectTo`

@@ -5,6 +5,7 @@ import { submitLead, validateLead, type LeadFormValues } from '@/lib/client/lead
 import { PRIVACY_POLICY_VERSION } from '@/lib/privacy';
 import { track } from '@/lib/client/analytics';
 import { useControls } from '../providers/AppProviders';
+import { BRAND_NAME } from '@/lib/site';
 
 const EMPTY: LeadFormValues = { fullName: '', phone: '', email: '', message: '', consent: false };
 type Status = { kind: 'idle' } | { kind: 'submitting' } | { kind: 'error'; message: string } | { kind: 'success' };
@@ -110,7 +111,7 @@ export function LeadFormDialog() {
 
         {status.kind === 'success' ? (
           <div role="status" className="mt-4 space-y-3">
-            <p className="font-medium">HWIN đã nhận yêu cầu của bạn.</p>
+            <p className="font-medium">{BRAND_NAME} đã nhận yêu cầu của bạn.</p>
             <p className="text-sm text-muted">Nhân viên tư vấn sẽ liên hệ theo số điện thoại bạn đã để lại.</p>
             <form method="dialog">
               <button type="submit" className="rounded-full bg-copper-dark px-5 py-2 font-semibold text-paper">
@@ -152,7 +153,7 @@ export function LeadFormDialog() {
                   aria-describedby={`${id}-privacy`}
                   className="mt-1 h-4 w-4 accent-copper-dark"
                 />
-                <span>Tôi đồng ý để HWIN dùng thông tin trên để liên hệ tư vấn theo yêu cầu này.</span>
+                <span>Tôi đồng ý để {BRAND_NAME} dùng thông tin trên để liên hệ tư vấn theo yêu cầu này.</span>
               </label>
               {errors.consent && <p className="mt-1 text-sm text-red-800">{errors.consent}</p>}
               <p id={`${id}-privacy`} className="mt-1 text-xs text-muted">

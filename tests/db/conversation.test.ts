@@ -12,6 +12,8 @@ import { startTestDatabase, type TestDatabase } from './harness';
 import { seedPublishedCatalog } from './real-data';
 
 const PAN = 'chao-inox-ciwete-royal-knight-24cm';
+/** Bộ chảo 32cm (thêm từ lần thu thập 2026-11-17): cũng là "chảo", nên câu hỏi chung về chảo khớp cả hai. */
+const PAN32 = 'bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm';
 const MUOI = 'muoi-xuyen-tieu';
 const LON = 'lon-den-khoi-mo-vua-dinh-vi';
 
@@ -35,7 +37,7 @@ const contextOf = (call: { input: unknown[] }) => String((call.input[0] as { con
 describe('1. Hỏi rất ngắn, không dấu, gõ sai', () => {
   it('tìm kiếm hiểu câu hỏi không dấu, viết tắt và lỗi gõ', async () => {
     const keys = async (q: string) => (await searchProducts({ query: q, categoryKey: null, limit: null })).matches.map((m) => m.productKey);
-    expect(await keys('chao co dung bep tu dc ko')).toEqual([PAN]);
+    expect((await keys('chao co dung bep tu dc ko')).sort()).toEqual([PAN32, PAN]);
     expect(await keys('muoii xuyen tieu')).toEqual([MUOI]); // sửa lỗi gõ 1 ký tự
     expect(await keys('lon den gia bn')).toEqual([LON]);
     const pink = await searchProducts({ query: 'muối hồng', categoryKey: null, limit: null });
@@ -46,7 +48,12 @@ describe('1. Hỏi rất ngắn, không dấu, gõ sai', () => {
     useProvider([
       () => toolCalls(['search_products', { query: 'chao co dung bep tu dc ko', categoryKey: null, limit: null }]),
       (req) => {
-        expect(toolOutputs(req)[0]!.data.matches).toEqual([expect.objectContaining({ productKey: PAN, matchType: 'all_terms' })]);
+        // "dùng" là từ hỏi: kể cả khi có sản phẩm tên chứa "dung tích", hai chảo vẫn khớp đủ từ ("chao").
+        const matches = toolOutputs(req)[0]!.data.matches as { productKey: string; matchType: string }[];
+        expect(matches.map((m) => [m.productKey, m.matchType]).sort()).toEqual([
+          [PAN32, 'all_terms'],
+          [PAN, 'all_terms'],
+        ]);
         return toolCalls(['get_product_facts', { productKey: PAN, fields: ['stove_types'] }]);
       },
       (req) => final({ answer: 'Có bạn nhé, chảo dùng được bếp từ, bếp gas và bếp điện.', focusProductKey: PAN, citedEvidenceIds: [evidenceIdOf(req, 'stove_types')] }),

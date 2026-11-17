@@ -59,6 +59,9 @@ export type Env = {
   databaseUrl: string | undefined;
   directUrl: string | undefined;
   visitorTokenPepper: string | undefined;
+  /** Nhà cung cấp model chat: "openai" (mặc định), "groq" hoặc "gemini" (có gói miễn phí). undefined khi AI_PROVIDER sai. */
+  aiProvider: AiProvider | undefined;
+  /** Khóa và model của nhà cung cấp đang chọn: OPENAI_API_KEY / OPENAI_CHAT_MODEL hoặc GROQ_API_KEY / GROQ_CHAT_MODEL. */
   openaiApiKey: string | undefined;
   openaiChatModel: string | undefined;
   /** undefined khi COMMERCE_MODE có giá trị không hợp lệ. */
@@ -77,6 +80,9 @@ export type Env = {
   /** Tên các biến có giá trị không hợp lệ (không chứa giá trị). */
   invalid: string[];
 };
+
+export const AI_PROVIDERS = ['openai', 'groq', 'gemini'] as const;
+export type AiProvider = (typeof AI_PROVIDERS)[number];
 
 function read(name: string): string | undefined {
   const value = process.env[name]?.trim();
@@ -137,6 +143,9 @@ export function getEnv(): Env {
     else invalid.push(name);
   }
 
+  const rawProvider = read('AI_PROVIDER') ?? 'openai';
+  const aiProvider = (AI_PROVIDERS as readonly string[]).includes(rawProvider) ? (rawProvider as AiProvider) : undefined;
+  if (!aiProvider) invalid.push('AI_PROVIDER');
   return {
     appEnv,
     appUrl: read('APP_URL'),
@@ -145,8 +154,9 @@ export function getEnv(): Env {
     databaseUrl: read('DATABASE_URL'),
     directUrl: read('DIRECT_URL'),
     visitorTokenPepper: read('VISITOR_TOKEN_PEPPER'),
-    openaiApiKey: read('OPENAI_API_KEY'),
-    openaiChatModel: read('OPENAI_CHAT_MODEL'),
+    aiProvider,
+    openaiApiKey: aiProvider === 'groq' ? read('GROQ_API_KEY') : aiProvider === 'gemini' ? read('GEMINI_API_KEY') : read('OPENAI_API_KEY'),
+    openaiChatModel: aiProvider === 'groq' ? read('GROQ_CHAT_MODEL') : aiProvider === 'gemini' ? read('GEMINI_CHAT_MODEL') : read('OPENAI_CHAT_MODEL'),
     commerceMode,
     woocommerceUrl: read('WOOCOMMERCE_URL'),
     woocommerceConsumerKey: read('WOOCOMMERCE_CONSUMER_KEY'),

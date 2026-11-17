@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generatedAt": "2026-11-17T13:11:59.151Z",
     "generator": "scripts/hwin/collect.mjs",
     "status": "draft",
-    "pagesFetched": 13,
+    "pagesFetched": 16,
     "limits": {
       "maxPages": 20,
       "timeoutMs": 20000,
@@ -14,6 +14,63 @@
   "issues": [
     {
       "id": "AUTO-001",
+      "type": "unit_mismatch",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "field": "length",
+      "detail": "Tiêu đề ghi \"32cm\" nhưng nội dung có giá trị length khác. Cần người kiểm tra: mô tả cả dòng sản phẩm hay mâu thuẫn thật.",
+      "evidence": [
+        {
+          "section": "short_description",
+          "value": "2.5mm",
+          "quote": "Thân chảo：Inox 18/10 đáy liền dày 2.5mm"
+        },
+        {
+          "section": "short_description",
+          "value": "9cm",
+          "quote": "Kích thước: 32*9cm"
+        },
+        {
+          "section": "tab:description",
+          "value": "2.5mm",
+          "quote": "Thân chảo：Inox 18/10 đáy liền dày 2.5mm"
+        },
+        {
+          "section": "tab:description",
+          "value": "9cm",
+          "quote": "Kích thước: 32*9cm"
+        }
+      ]
+    },
+    {
+      "id": "AUTO-002",
+      "type": "missing",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "field": "brand",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-003",
+      "type": "missing",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "field": "stove_types",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-004",
+      "type": "missing",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "field": "usage",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-005",
+      "type": "missing",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "field": "warranty",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-006",
       "type": "unit_mismatch",
       "productId": "chao-inox-ciwete-royal-knight-24cm",
       "field": "length",
@@ -67,7 +124,7 @@
       ]
     },
     {
-      "id": "AUTO-002",
+      "id": "AUTO-007",
       "type": "price_variant_ambiguity",
       "productId": "chao-inox-ciwete-royal-knight-24cm",
       "field": "size",
@@ -81,98 +138,174 @@
       ]
     },
     {
-      "id": "AUTO-003",
+      "id": "AUTO-008",
       "type": "missing",
       "productId": "chao-inox-ciwete-royal-knight-24cm",
       "field": "warranty",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-004",
+      "id": "AUTO-009",
       "type": "needs_verification",
       "productId": "chao-inox-ciwete-royal-knight-24cm",
       "field": "manufacturing_place",
       "detail": "Có quốc gia thương hiệu nhưng nguồn không nêu nơi sản xuất; không được coi quốc gia thương hiệu là xuất xứ hàng hóa."
     },
     {
-      "id": "AUTO-005",
+      "id": "AUTO-010",
+      "type": "unit_mismatch",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "field": "length",
+      "detail": "Tiêu đề ghi \"28CM\" nhưng nội dung có giá trị length khác. Cần người kiểm tra: mô tả cả dòng sản phẩm hay mâu thuẫn thật.",
+      "evidence": [
+        {
+          "section": "short_description",
+          "value": "18,5cm",
+          "quote": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm"
+        },
+        {
+          "section": "short_description",
+          "value": "18,5cm",
+          "quote": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm"
+        },
+        {
+          "section": "tab:description",
+          "value": "18,5cm",
+          "quote": "Với dung tích 12 Quart (khoảng 11,35L), đường kính 28cm và chiều cao 18,5cm, nồi có không gian rộng rãi để luộc gà nguyên con, hầm xương, nấu phở, bún bò hoặc chế biến các món lẩu."
+        },
+        {
+          "section": "tab:description",
+          "value": "18,5cm",
+          "quote": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm"
+        },
+        {
+          "section": "tab:description",
+          "value": "18,5cm",
+          "quote": "Chiều cao: 18,5cm | Kích thước: 28 x 28 x 18,5cm"
+        }
+      ]
+    },
+    {
+      "id": "AUTO-011",
+      "type": "missing",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "field": "brand",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-012",
+      "type": "missing",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "field": "material",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-013",
+      "type": "missing",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "field": "size",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-014",
+      "type": "missing",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "field": "stove_types",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-015",
+      "type": "missing",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "field": "usage",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-016",
+      "type": "missing",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "field": "warranty",
+      "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
+    },
+    {
+      "id": "AUTO-017",
       "type": "missing",
       "productId": "bo-xuyen-tieu",
       "field": "brand",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-006",
+      "id": "AUTO-018",
       "type": "missing",
       "productId": "bo-xuyen-tieu",
       "field": "ingredients",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-007",
+      "id": "AUTO-019",
       "type": "missing",
       "productId": "bo-xuyen-tieu",
       "field": "packaging",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-008",
+      "id": "AUTO-020",
       "type": "missing",
       "productId": "bo-xuyen-tieu",
       "field": "flavor",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-009",
+      "id": "AUTO-021",
       "type": "missing",
       "productId": "bo-xuyen-tieu",
       "field": "usage",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-010",
+      "id": "AUTO-022",
       "type": "missing",
       "productId": "bo-xuyen-tieu",
       "field": "storage",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-011",
+      "id": "AUTO-023",
       "type": "missing",
       "productId": "bo-xuyen-tieu",
       "field": "shelf_life",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-012",
+      "id": "AUTO-024",
       "type": "missing",
       "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
       "field": "flavor",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-013",
+      "id": "AUTO-025",
       "type": "missing",
       "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
       "field": "storage",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-014",
+      "id": "AUTO-026",
       "type": "missing",
       "productId": "com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
       "field": "shelf_life",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-015",
+      "id": "AUTO-027",
       "type": "missing",
       "productId": "com-vang-noi-oi-300gr-vua-dinh-vi",
       "field": "flavor",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-016",
+      "id": "AUTO-028",
       "type": "price_variant_ambiguity",
       "productId": "lon-den-khoi-mo-vua-dinh-vi",
       "field": "net_weight",
@@ -186,35 +319,35 @@
       ]
     },
     {
-      "id": "AUTO-017",
+      "id": "AUTO-029",
       "type": "missing",
       "productId": "lon-den-khoi-mo-vua-dinh-vi",
       "field": "packaging",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-018",
+      "id": "AUTO-030",
       "type": "missing",
       "productId": "lon-den-khoi-mo-vua-dinh-vi",
       "field": "shelf_life",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-019",
+      "id": "AUTO-031",
       "type": "missing",
       "productId": "muoi-xuyen-tieu",
       "field": "brand",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-020",
+      "id": "AUTO-032",
       "type": "missing",
       "productId": "muoi-xuyen-tieu",
       "field": "net_weight",
       "detail": "Nguồn không có nhãn rõ ràng cho thuộc tính này"
     },
     {
-      "id": "AUTO-021",
+      "id": "AUTO-033",
       "type": "missing",
       "productId": "muoi-xuyen-tieu",
       "field": "shelf_life",

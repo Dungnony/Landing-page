@@ -476,6 +476,48 @@ Chi tiết: [DEPLOYMENT.md](DEPLOYMENT.md), [OPERATIONS.md](OPERATIONS.md), [SMO
 
 **Chưa làm được:** live evaluation (thiếu khóa); dataset huấn luyện thật (chưa có hội thoại đã duyệt).
 
+## Giai đoạn 13: Giao diện "runway" và thương hiệu HWIN (2026-11-17)
+
+**Đã làm**
+- Dữ liệu: bộ thu thập đọc cả danh mục Gia dụng & Đời sống (trước chỉ 1 chảo chỉ định) → 8 sản phẩm (3 Gia dụng, 5 Food). `data:validate` đạt, snapshot khớp `rawSha256`.
+- Thương hiệu: cấu hình chung `src/lib/site.ts` (`BRAND`). Logo chính thức tải từ header hwingroup.com (`logo-ngang.7795116f.png`, 994×234) và favicon chính thức → `public/brand/`, `src/app/icon.png`, `src/app/apple-icon.png` (thay `icon.svg`). Màu nhấn #323276 lấy từ logo. Prompt `hwin-chat-2.1.1` (chỉ tên tự xưng).
+- Trang chủ: vòng trưng bày 3D (desktop) / hàng chéo (điện thoại), autoplay 5 giây có nút dừng, kéo/vuốt/phím mũi tên/trackpad, xem nhanh, bảng thông tin + "Cùng gian", CTA xem chi tiết / mua tại HWIN (`externalProductUrl`) / hỏi trợ lý. Hai cột từ 1024px, dưới đó xếp chồng; một vùng cuộn trong bảng.
+- Autoplay tạm ngưng khi kéo, rê chuột trên bảng, mở xem nhanh/chat/form/danh sách, tab ẩn hoặc ra khỏi màn hình; tắt khi `prefers-reduced-motion`.
+- Danh sách quan tâm: chỉ lưu `productKey` (localStorage `hwin-shortlist-v2`), đọc lại thông tin qua `GET /api/products/{key}`, bỏ được, tải TXT.
+- Nút chat nổi: ẩn khi vùng có CTA (`data-chat-avoid`) đang hiển thị; tính safe-area và thanh CTA dính đáy trang sản phẩm; khung chat z-60 (trước đó header đè lên khung chat trên điện thoại).
+- Footer: logo, gian hàng, tư vấn, 5 trang chính sách (đã thu thập, HTTP 200), liên hệ lấy nguyên văn từ trang Hỗ trợ chính thức.
+- Ảnh: lỗi 500 của `XUNG-HAP-HWIN.jpg` là upstream timeout của bộ tối ưu ảnh khi tải nhiều ảnh cùng lúc (URL gốc trả 200); thêm trạng thái "Không tải được ảnh", không đổi allowlist.
+- Tìm kiếm: sửa lỗi do dữ liệu mới lộ ra — tên "… DUNG TÍCH 11,35L" làm từ hỏi "dùng" thành từ nhận diện sản phẩm; thêm từ ghép `dung tich`.
+
+**Kiểm tra đã chạy**
+- `npm run check`: lint, typecheck, 508/508 test, build. `qa:bundle` sạch. `ft validate seed-v1`: 0 lỗi.
+- Trình duyệt (build production + PGlite): 320/390/768/1024/1440px không tràn ngang; trước/sau, phím mũi tên, kéo; xem nhanh mở/Escape/trả focus; lưu–bỏ–tải TXT; chat mở/Escape; ảnh lỗi; reduced-motion.
+
+**Test cập nhật theo dữ liệu thực tế:** số sản phẩm 6→8, nguồn 12→15, audit 6+59→8+59, mã cờ chảo 24cm AUTO-001..004→006..009 (đánh số theo `checks.auto.json`), "chảo inox" trả 2 chảo.
+
+## Giai đoạn 14: Chatbot miễn phí (Groq), liên hệ, đồng bộ giao diện (2026-11-17)
+
+**Đã làm**
+- Chat: thêm `AI_PROVIDER=groq` (gói miễn phí của Groq, Responses API tương thích OpenAI). Khóa/model: `GROQ_API_KEY`, `GROQ_CHAT_MODEL` (nên dùng `openai/gpt-oss-20b` hoặc `openai/gpt-oss-120b`). Mặc định vẫn OpenAI, không đổi hành vi cũ.
+  - Groq chưa hỗ trợ structured output cùng lúc với công cụ và không có `store`: chế độ Groq không gửi `text.format`/`store`, yêu cầu JSON bằng chỉ dẫn, bỏ khung ```json. Output vẫn qua `parseModelOutput` (ModelOutputSchema), lượt sửa và grounding như cũ.
+  - Test `tests/ai-provider-groq.test.ts` (fetch giả, không gọi mạng). `check-env`, `scan-bundle`, `smoke` nhận biết `GROQ_API_KEY` / `gsk_…`.
+- Liên hệ: cụm nút nổi Zalo / Messenger / gọi hotline theo mẫu hwingroup.com (icon gốc trong `public/brand/contact/`); tự ẩn khi CTA hoặc footer đang hiển thị. Footer thêm Zalo, Messenger. `BRAND.contact` trong `src/lib/site.ts`.
+- Trang chủ: bỏ khối "Thông tin ở đây đến từ đâu?" và khối liên hệ trùng; thêm "Mua hàng tại HWIN" (giao hàng, kiểm hàng, thanh toán, hoàn tiền) tóm tắt từ chính sách chính thức, có link nguồn.
+- Bỏ chữ "Trợ lý AI" trên giao diện khách; bỏ dòng ghi chú cuối footer.
+- Ảnh chia sẻ link `src/app/opengraph-image.png` (+ `twitter-image.png`) 1200×630 từ logo chính thức.
+- Trang danh mục, trang chi tiết: đồng bộ phong cách (tiêu đề mảnh, nút vuông, nhãn chữ hoa giãn cách).
+- `scan-bundle` cho phép riêng hotline công khai 0968689785 trong bundle (nút nổi là client component); số khác vẫn bị chặn.
+
+**Kiểm tra:** `npm run check` (512/512 test, build), `qa:bundle` sạch, trình duyệt 1440/390 (trang chủ, danh mục, chi tiết, cụm nút nổi), thẻ `og:image` có trong HTML.
+
+**Chạy thật với Groq (khóa của chủ dự án trong `.env.local`, gpt-oss-120b):** 4 câu thử đều đúng: đặc điểm (chảo dùng bếp từ, có nguồn), giá (thẻ giá, lời không tự nêu giá), bảo quản (có nguồn), ngoài phạm vi (iPhone → chưa có thông tin). Qua giao diện: "món này" hiểu theo trang đang xem. Các lỗi gặp khi thử và đã sửa: 429 giới hạn token/phút, gpt-oss "gọi công cụ json", Groq từ chối tham số null bị bỏ, lệnh gọi công cụ hỏng cú pháp (chi tiết `docs/CHAT.md` 5b).
+
+**Gemini (AI_PROVIDER=gemini, `src/server/ai/gemini.ts`):** adapter Chat Completions, test bằng fetch giả; thử live: phần lớn model 503 quá tải, flash-lite trả lời chậm và hiểu sai ngữ cảnh. Chọn **Groq gpt-oss-120b** cho demo.
+
+**Fine-tuning:** không thực hiện. Gemini API đã ngừng tuning (chỉ còn Vertex AI trả phí), Groq gói miễn phí không có, chưa có hội thoại thật đã duyệt. Lỗi thấy khi thử live ("món này" theo sản phẩm lượt trước) sửa ở server: giải nghĩa tham chiếu thành PAGE_PRODUCT (đã kiểm live với Groq).
+
+**Chưa làm được:** chưa deploy; chưa chạy bộ eval live 110 ca (vượt hạn mức miễn phí).
+
 ## Giai đoạn tiếp theo (đề xuất, chưa bắt đầu)
 
 - Kiểm tra giao diện với câu trả lời chat thật và trên thiết bị iOS/Android thật.

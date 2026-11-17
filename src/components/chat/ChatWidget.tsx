@@ -7,6 +7,9 @@ import { browserSessionStore, createChatApi, sendMessage, type ChatFailure } fro
 import { useControls } from '../providers/AppProviders';
 import { pageContextStore } from './page-context-store';
 import { ChatAnswer } from './ChatAnswer';
+import Image from 'next/image';
+import { BRAND, BRAND_NAME } from '@/lib/site';
+import { useLauncherAvoidance } from './launcher-avoid';
 
 type UserMessage = { id: string; role: 'user'; text: string; status: 'sending' | 'sent' | 'failed'; failure: ChatFailure | null };
 type AssistantMessage = { id: string; role: 'assistant'; response: ChatResponse };
@@ -29,6 +32,7 @@ export function ChatWidget() {
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
   const onProductPage = pathname.startsWith('/san-pham/');
+  const avoid = useLauncherAvoidance(pathname);
 
   useEffect(() => {
     if (chatOpen) inputRef.current?.focus();
@@ -83,10 +87,12 @@ export function ChatWidget() {
         ref={launcherRef}
         type="button"
         onClick={openChat}
-        aria-label="Mở trợ lý tư vấn"
-        className={`fixed right-4 z-30 flex items-center gap-2 rounded-full bg-charcoal px-4 py-3 text-sm font-semibold text-paper shadow-lg hover:bg-copper-dark md:bottom-6 ${onProductPage ? 'bottom-24' : 'bottom-4'}`}
+        aria-label="Mở trợ lý tư vấn HWIN"
+        hidden={avoid}
+        className={`chat-launcher fixed right-4 z-30 flex items-center gap-2 rounded-full bg-copper-dark p-1.5 text-sm font-semibold text-paper shadow-lg hover:bg-charcoal md:right-6 md:pr-4 ${onProductPage ? 'chat-launcher--above-bar' : ''}`}
       >
-        <span aria-hidden="true">💬</span> Hỏi trợ lý
+        <Image src={BRAND.icon.src} alt="" width={40} height={40} className="h-10 w-10 rounded-full bg-paper p-1" />
+        <span className="hidden md:inline">Hỏi trợ lý</span>
       </button>
     );
   }
@@ -102,12 +108,13 @@ export function ChatWidget() {
           close();
         }
       }}
-      className="fixed inset-0 z-40 flex flex-col bg-paper text-charcoal shadow-2xl md:inset-auto md:bottom-6 md:right-6 md:h-[min(640px,calc(100vh-3rem))] md:w-[380px] md:rounded-2xl md:border md:border-line"
+      className="fixed inset-x-0 top-0 z-[60] flex h-[100dvh] flex-col bg-paper pb-[env(safe-area-inset-bottom)] text-charcoal shadow-2xl md:inset-auto md:bottom-6 md:right-6 md:top-auto md:h-[min(640px,calc(100dvh-3rem))] md:pb-0 md:w-[380px] md:rounded-2xl md:border md:border-line"
     >
       <header className="flex items-center justify-between gap-3 border-b border-line px-4 py-3">
-        <div className="min-w-0">
+        <Image src={BRAND.icon.src} alt="" width={32} height={32} className="h-8 w-8 shrink-0" />
+        <div className="min-w-0 flex-1">
           <h2 id="chat-title" className="font-semibold">
-            Trợ lý tư vấn HWIN
+            Trợ lý tư vấn {BRAND_NAME}
           </h2>
           <p className="text-xs text-muted">Trả lời dựa trên thông tin đã duyệt, kèm nguồn</p>
         </div>
@@ -118,7 +125,7 @@ export function ChatWidget() {
 
       <div className="flex-1 space-y-3 overflow-y-auto px-4 py-4" aria-live="polite" aria-relevant="additions" aria-busy={pending}>
         <div className="rounded-xl bg-ivory px-3 py-2 text-sm">
-          <p>Xin chào! Bạn có thể hỏi về thành phần, cách dùng, cách bảo quản hoặc giá của sản phẩm Gia dụng và Food tại HWIN.</p>
+          <p>Xin chào! Bạn có thể hỏi về thành phần, cách dùng, cách bảo quản hoặc giá của sản phẩm Gia dụng & Đời sống và Food tại {BRAND_NAME}.</p>
           <p className="mt-1 text-xs text-muted">Vui lòng không gửi số điện thoại hay thông tin cá nhân trong khung chat. Cần tư vấn trực tiếp, hãy dùng form yêu cầu tư vấn.</p>
         </div>
 
@@ -175,7 +182,7 @@ export function ChatWidget() {
             Gửi
           </button>
         </div>
-        <p className="mt-2 text-xs text-muted">Trợ lý AI có thể sai. Giá cuối cùng theo trang HWIN.</p>
+        <p className="mt-2 text-xs text-muted">Câu trả lời tự động có thể chưa chính xác. Giá cuối cùng theo trang HWIN.</p>
       </form>
     </section>
   );

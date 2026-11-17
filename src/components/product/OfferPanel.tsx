@@ -42,7 +42,7 @@ export function OfferPanel({ productKey, externalProductUrl }: { productKey: str
   const view = offerView(state.status === 'loaded' ? state.offer : null, externalProductUrl);
 
   return (
-    <section aria-labelledby="offer-heading" className="rounded-2xl border border-line bg-paper p-5">
+    <section aria-labelledby="offer-heading" className="rounded-none border border-line bg-paper p-5">
       <h2 id="offer-heading" className="sr-only">
         Giá và tình trạng
       </h2>
@@ -53,7 +53,7 @@ export function OfferPanel({ productKey, externalProductUrl }: { productKey: str
           <div className="space-y-1">
             {view.isTestData && <p className="inline-block rounded bg-amber-200 px-2 py-0.5 text-xs font-semibold text-amber-950">Dữ liệu thử, không phải giá thật</p>}
             <p className="flex flex-wrap items-baseline gap-x-3">
-              <span className="text-2xl font-bold text-charcoal">{view.priceText}</span>
+              <span className="text-3xl font-normal tracking-tight text-charcoal">{view.priceText}</span>
               {view.regularPriceText && (
                 <span className="text-muted line-through">
                   <span className="sr-only">Giá gốc </span>
@@ -75,7 +75,7 @@ export function OfferPanel({ productKey, externalProductUrl }: { productKey: str
         onClick={() => track('purchase_click', { productKey })}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-4 flex w-full items-center justify-center rounded-full bg-copper-dark px-6 py-3 text-base font-semibold text-paper no-underline hover:bg-charcoal"
+        className="mt-4 flex w-full items-center justify-center rounded-none bg-copper-dark min-h-[54px] px-6 py-3 text-sm font-medium tracking-wide text-paper no-underline hover:bg-charcoal"
       >
         {BUY_CTA_LABEL}
         <span className="sr-only"> (mở trang HWIN trong thẻ mới)</span>

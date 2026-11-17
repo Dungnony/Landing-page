@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generatedAt": "2026-11-17T13:11:59.151Z",
     "generator": "scripts/hwin/collect.mjs",
     "status": "draft",
-    "pagesFetched": 13,
+    "pagesFetched": 16,
     "limits": {
       "maxPages": 20,
       "timeoutMs": 20000,
@@ -12,6 +12,63 @@
     }
   },
   "assets": [
+    {
+      "id": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm--img-1",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/XUNG-HAP-HWIN.jpg",
+      "role": "gallery",
+      "alt": "XỬNG HẤP HWIN",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"XỬNG HẤP HWIN\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1200,
+      "height": 1200,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+        "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm--img-2",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/Xung-hap-Ciwete-Royal-Knight-32cm-2.jpg",
+      "role": "gallery",
+      "alt": "Bộ chảo inox liền khối cao cấp Ciwete Royal Knight 32cm - Ảnh 2",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"Bộ chảo inox liền khối cao cấp Ciwete Royal Knight 32cm - Ảnh 2\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1200,
+      "height": 1382,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+        "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm--img-3",
+      "productId": "bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/Xung-hap-Ciwete-Royal-Knight-32cm.jpg",
+      "role": "gallery",
+      "alt": "Xung hap Ciwete Royal Knight 32cm",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"Xung hap Ciwete Royal Knight 32cm\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1200,
+      "height": 1382,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
+        "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
+        "section": "gallery"
+      }
+    },
     {
       "id": "chao-inox-ciwete-royal-knight-24cm--img-1",
       "productId": "chao-inox-ciwete-royal-knight-24cm",
@@ -28,6 +85,25 @@
       "source": {
         "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
         "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
+        "section": "gallery"
+      }
+    },
+    {
+      "id": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi--img-1",
+      "productId": "noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+      "url": "https://hwingroup.com/wp-content/uploads/2026/08/NOI-LUOC-GA.jpg",
+      "role": "gallery",
+      "alt": "NỒI LUỘC GÀ",
+      "caption": null,
+      "contentNote": "Theo thuộc tính alt: \"NỒI LUỘC GÀ\" (chưa xem trực tiếp nội dung ảnh)",
+      "width": 1200,
+      "height": 1200,
+      "dimensionSource": "html_attributes",
+      "usageStatus": "pending_review",
+      "contentVerified": false,
+      "source": {
+        "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
+        "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
         "section": "gallery"
       }
     },

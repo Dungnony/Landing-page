@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-16T13:33:06.135Z",
+    "generatedAt": "2026-11-17T13:11:59.151Z",
     "generator": "scripts/hwin/collect.mjs",
     "status": "draft",
-    "pagesFetched": 13,
+    "pagesFetched": 16,
     "limits": {
       "maxPages": 20,
       "timeoutMs": 20000,

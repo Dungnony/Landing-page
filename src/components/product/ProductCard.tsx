@@ -5,7 +5,7 @@ import type { ProductCardData } from '@/lib/storefront-types';
 /** Thẻ sản phẩm trong lưới danh mục. Không có giá (giá hiện hành chỉ ở trang chi tiết, lấy từ HWIN). */
 export function ProductCard({ product, preload = false }: { product: ProductCardData; preload?: boolean }) {
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-paper transition-shadow hover:shadow-md">
+    <article className="group flex h-full flex-col overflow-hidden rounded-none border border-line bg-paper transition-shadow hover:shadow-md">
       <Link href={`/san-pham/${product.slug}` as never} className="flex h-full flex-col no-underline">
         <div className="relative aspect-square bg-ivory">
           {product.primaryImage ? (
@@ -14,7 +14,7 @@ export function ProductCard({ product, preload = false }: { product: ProductCard
               alt={product.primaryImage.alt ?? product.name}
               fill
               sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-              className="object-contain p-3"
+              className="object-contain p-3 transition-transform duration-700 group-hover:scale-[1.04]"
               preload={preload}
             />
           ) : (
@@ -22,8 +22,8 @@ export function ProductCard({ product, preload = false }: { product: ProductCard
           )}
         </div>
         <div className="flex flex-1 flex-col gap-2 p-4">
-          {product.brand && <p className="text-xs font-semibold uppercase tracking-wider text-copper-dark">{product.brand}</p>}
-          <h3 className="text-base font-semibold leading-snug text-charcoal group-hover:text-copper-dark">{product.name}</h3>
+          {product.brand && <p className="text-[10px] uppercase tracking-[0.16em] text-muted">{product.brand}</p>}
+          <h3 className="text-base font-medium leading-snug text-charcoal group-hover:text-copper-dark">{product.name}</h3>
           {product.highlights.length > 0 && (
             <dl className="mt-auto space-y-1 text-sm text-muted">
               {product.highlights.map((h) => (

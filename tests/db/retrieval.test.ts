@@ -45,8 +45,11 @@ describe('tìm sản phẩm: không trả nhầm sản phẩm', () => {
     ['lợn đen', ['lon-den-khoi-mo-vua-dinh-vi']],
     ['lon den', ['lon-den-khoi-mo-vua-dinh-vi']],
     ['thịt heo khói', ['lon-den-khoi-mo-vua-dinh-vi']], // đồng nghĩa heo -> lợn
-    ['chảo inox', ['chao-inox-ciwete-royal-knight-24cm']],
+    // Danh mục Gia dụng có 2 sản phẩm là chảo inox (bộ 32cm, chảo 24cm); nồi luộc gà không phải chảo nên không được trả.
+    ['chảo inox', ['bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm', 'chao-inox-ciwete-royal-knight-24cm']],
     ['vua dinh vi', ['com-nuong-chay-canh-vi-phomai-vua-dinh-vi', 'com-vang-noi-oi-300gr-vua-dinh-vi', 'lon-den-khoi-mo-vua-dinh-vi']],
+    // "dùng" là từ hỏi, không được khớp "dung tích" trong tên nồi luộc gà (khi đó hai chảo chỉ còn khớp một phần).
+    ['chảo có dùng bếp từ không', ['bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm', 'chao-inox-ciwete-royal-knight-24cm']],
     ['iphone 15', []],
     ['có không', []], // chỉ toàn từ dừng
   ])('"%s"', async (query, expected) => {

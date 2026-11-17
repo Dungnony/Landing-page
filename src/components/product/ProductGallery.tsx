@@ -15,7 +15,7 @@ export function ProductGallery({ images, productName }: { images: ProductImage[]
   const count = images.length;
 
   if (count === 0) {
-    return <div className="flex aspect-square items-center justify-center rounded-2xl border border-line bg-paper text-muted">Chưa có ảnh được duyệt</div>;
+    return <div className="flex aspect-square items-center justify-center rounded-none border border-line bg-paper text-muted">Chưa có ảnh được duyệt</div>;
   }
 
   const go = (delta: number) => setIndex((i) => (i + delta + count) % count);
@@ -48,7 +48,7 @@ export function ProductGallery({ images, productName }: { images: ProductImage[]
           type="button"
           onClick={() => go(-1)}
           aria-label="Ảnh trước"
-          className={`absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-paper/90 text-charcoal shadow hover:bg-paper ${size === 'lg' ? 'h-12 w-12 text-2xl' : 'h-10 w-10 text-xl'}`}
+          className={`absolute left-2 top-1/2 -translate-y-1/2 rounded-none bg-paper/90 text-charcoal shadow hover:bg-paper ${size === 'lg' ? 'h-12 w-12 text-2xl' : 'h-10 w-10 text-xl'}`}
         >
           ‹
         </button>
@@ -56,7 +56,7 @@ export function ProductGallery({ images, productName }: { images: ProductImage[]
           type="button"
           onClick={() => go(1)}
           aria-label="Ảnh sau"
-          className={`absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-paper/90 text-charcoal shadow hover:bg-paper ${size === 'lg' ? 'h-12 w-12 text-2xl' : 'h-10 w-10 text-xl'}`}
+          className={`absolute right-2 top-1/2 -translate-y-1/2 rounded-none bg-paper/90 text-charcoal shadow hover:bg-paper ${size === 'lg' ? 'h-12 w-12 text-2xl' : 'h-10 w-10 text-xl'}`}
         >
           ›
         </button>
@@ -66,7 +66,7 @@ export function ProductGallery({ images, productName }: { images: ProductImage[]
   return (
     <div role="region" aria-roledescription="carousel" aria-label={`Ảnh sản phẩm ${productName}`} onKeyDown={onKeyDown}>
       <div
-        className="relative aspect-square touch-pan-y select-none overflow-hidden rounded-2xl border border-line bg-paper"
+        className="relative aspect-square touch-pan-y select-none overflow-hidden rounded-none border border-line bg-paper"
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
       >
@@ -84,7 +84,7 @@ export function ProductGallery({ images, productName }: { images: ProductImage[]
         </button>
         {controls('sm')}
         {count > 1 && (
-          <p className="absolute bottom-2 right-3 rounded-full bg-paper/90 px-2 text-xs text-muted" aria-live="polite">
+          <p className="absolute bottom-2 right-3 rounded-none bg-paper/90 px-2 text-xs text-muted" aria-live="polite">
             {index + 1}/{count}
           </p>
         )}
@@ -108,12 +108,12 @@ export function ProductGallery({ images, productName }: { images: ProductImage[]
         </ul>
       )}
 
-      <dialog ref={dialogRef} aria-label={`Ảnh lớn: ${productName}`} className="m-auto h-[90vh] w-[min(96vw,1100px)] max-w-none rounded-2xl bg-paper p-0">
+      <dialog ref={dialogRef} aria-label={`Ảnh lớn: ${productName}`} className="m-auto h-[90vh] w-[min(96vw,1100px)] max-w-none rounded-none bg-paper p-0">
         <div className="relative h-full w-full" onKeyDown={onKeyDown}>
           <Image src={current.url} alt={altOf(current, index)} fill sizes="96vw" className="object-contain p-6" />
           {controls('lg')}
           <form method="dialog">
-            <button type="submit" className="absolute right-3 top-3 rounded-full bg-charcoal px-4 py-2 text-sm font-medium text-paper" autoFocus>
+            <button type="submit" className="absolute right-3 top-3 rounded-none bg-charcoal px-4 py-2 text-sm font-medium text-paper" autoFocus>
               Đóng
             </button>
           </form>

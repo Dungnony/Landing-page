@@ -17,7 +17,7 @@ import { parseMemory, updateMemory } from './memory';
 import { MODEL_OUTPUT_FORMAT, parseModelOutput, type ModelOutput } from './output';
 import { publicProductNames, resolvePageContext } from './page-context';
 import { buildContextNote } from './prompt';
-import { buildSystemPrompt, PROMPT_VERSION } from './prompts/system';
+import { buildCorePrompt, buildSystemPrompt, PROMPT_VERSION } from './prompts/system';
 import { requireChatSession, type OwnedChatSession } from './sessions';
 import { beginChatTurn, claimChatTurn, completeChatTurn, failChatTurn, type TurnUsage } from './turns';
 
@@ -272,7 +272,7 @@ export async function sendChatMessage(request: ChatRequest, context: ChatCallCon
   const started = Date.now();
   const usageOf = (u?: Partial<ModelRun['usage']>): TurnUsage => ({
     model: env.openaiChatModel ?? null,
-    promptVersion: PROMPT_VERSION,
+    promptVersion: env.aiProvider === 'groq' ? buildCorePrompt().version : PROMPT_VERSION,
     inputTokens: u?.inputTokens ?? null,
     outputTokens: u?.outputTokens ?? null,
     latencyMs: Date.now() - started,
@@ -325,12 +325,14 @@ async function processTurn(
     allowedProductKeys: new Set([...(page.product ? [page.product.productKey] : []), ...memoryInView.recentProductKeys]),
   };
   const input: unknown[] = [
-    { role: 'developer', content: buildContextNote({ pageProduct: page.product, pageCategoryKey: page.categoryKey, memory: memoryInView, recentProducts: recent }) },
+    { role: 'developer', content: buildContextNote({ pageProduct: page.product, pageCategoryKey: page.categoryKey, memory: memoryInView, recentProducts: recent, message: userMessage }) },
     ...history.map((m) => ({ role: m.role, content: m.content })),
     { role: 'user', content: userMessage },
   ];
 
-  const prompt = buildSystemPrompt();
+  // Groq (gói miễn phí giới hạn ~8.000 token/phút): chỉ dùng phần chỉ dẫn cốt lõi, không kèm hội thoại mẫu.
+  // Phiên bản ghi kèm hậu tố "+core" để truy vết khi so sánh chất lượng.
+  const prompt = getEnv().aiProvider === 'groq' ? buildCorePrompt() : buildSystemPrompt();
   const run = await runModel({ instructions: prompt.text, input, facts, now });
   let grounded = groundOutput(run.output, run.facts, { isFollowUp: history.some((m) => m.role === 'assistant') });
 
