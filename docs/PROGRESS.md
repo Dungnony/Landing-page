@@ -530,6 +530,13 @@ Chi tiết: [DEPLOYMENT.md](DEPLOYMENT.md), [OPERATIONS.md](OPERATIONS.md), [SMO
 
 **Còn lại:** `APP_URL` trên Vercel (sitemap đang trống); dữ liệu mâu thuẫn và hotline cần HWIN xác nhận; chatbot gói miễn phí chậm (cần nâng gói).
 
+**Bổ sung 2026-11-18 (chiều):**
+- Kiến thức chatbot: thêm trang Về HWIN (`about`) và Liên hệ (`contact`) từ hwingroup.com; bộ lọc bỏ ô số liệu lệch nhãn, video, tin sự kiện, mục trùng và tách chữ dính. 59 → 74 mục. Không thu trang khuyến mãi (ưu đãi có hạn, bot không được tự nêu khuyến mãi).
+- Tìm kiếm: từ có số ("24cm", "32cm") chọn đúng sản phẩm giữa các kết quả.
+- Groq: bước định dạng chỉ gửi câu hỏi + bản nháp + mục NGUỒN/ĐỊNH DẠNG OUTPUT (không gửi lại kết quả công cụ).
+- Đo thật: một lượt vẫn 6.500–7.700 token; gói miễn phí 8.000 token/phút → hỏi liên tiếp trong 1 phút vẫn lỗi. Cần nâng hạn mức Groq (Dev Tier) hoặc dùng OpenAI.
+- Nhập dữ liệu lên Supabase tạo 15 bản nháp kiến thức + 7 bản nháp sản phẩm mang tên VIẾT HOA từ nguồn: chỉ xuất bản bản nháp kiến thức; KHÔNG xuất bản 7 bản nháp sản phẩm (xóa / lưu trữ trong /admin).
+
 ## Giai đoạn tiếp theo (đề xuất, chưa bắt đầu)
 
 - Kiểm tra giao diện với câu trả lời chat thật và trên thiết bị iOS/Android thật.

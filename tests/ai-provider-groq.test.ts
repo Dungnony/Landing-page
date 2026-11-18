@@ -160,3 +160,34 @@ describe('Groq: model riêng cho bước định dạng', () => {
     expect(calls.map((c) => c.model)).toEqual(['openai/gpt-oss-120b', 'openai/gpt-oss-20b']);
   });
 });
+
+describe('Groq: bước định dạng gửi gọn', () => {
+  it('chỉ câu hỏi + bản nháp, không gửi lại kết quả công cụ; chỉ dẫn chỉ gồm NGUỒN + ĐỊNH DẠNG OUTPUT', async () => {
+    const calls: Record<string, unknown>[] = [];
+    const fn = (async (_u: string | URL | Request, init?: RequestInit) => {
+      calls.push(JSON.parse(String(init?.body)));
+      return new Response(
+        JSON.stringify({ id: 'r', object: 'response', status: 'completed', model: 'm', output: [{ type: 'message', id: 'm1', role: 'assistant', status: 'completed', content: [{ type: 'output_text', text: 'Nháp. Nguồn: pf:1; Sản phẩm: a', annotations: [] }] }], usage: { input_tokens: 1, output_tokens: 1, total_tokens: 2 } }),
+        { status: 200, headers: { 'content-type': 'application/json' } },
+      );
+    }) as typeof fetch;
+    const input = [
+      { role: 'user', content: 'chảo có dùng bếp từ?' },
+      { type: 'function_call', call_id: 'c1', name: 'get_product_facts', arguments: '{}' },
+      { type: 'function_call_output', call_id: 'c1', output: 'KẾT_QUẢ_CÔNG_CỤ_DÀI' },
+    ];
+    await createOpenAIProvider({ apiKey: 'gsk_t', provider: 'groq', fetch: fn }).createTurn({
+      ...request(),
+      instructions: 'Bạn là trợ lý.\nKIẾN THỨC\n- ...\nNGUỒN\n- ghi evidenceId\nĐỊNH DẠNG OUTPUT (JSON theo schema)\n- kind ...\n\nHỘI THOẠI MẪU\nví dụ dài',
+      input,
+    });
+    const format = calls[1]!;
+    expect(JSON.stringify(format.input)).not.toContain('KẾT_QUẢ_CÔNG_CỤ_DÀI');
+    expect(JSON.stringify(format.input)).toContain('chảo có dùng bếp từ?');
+    expect(JSON.stringify(format.input)).toContain('Nguồn: pf:1');
+    expect(String(format.instructions)).toContain('NGUỒN');
+    expect(String(format.instructions)).toContain('ĐỊNH DẠNG OUTPUT');
+    expect(String(format.instructions)).not.toContain('KIẾN THỨC');
+    expect(String(format.instructions)).not.toContain('HỘI THOẠI MẪU');
+  });
+});

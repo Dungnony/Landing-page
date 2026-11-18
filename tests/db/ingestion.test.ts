@@ -41,7 +41,7 @@ describe('kế hoạch nhập từ dữ liệu thật', () => {
 
     // Mọi tri thức đều có phạm vi: một sản phẩm, hoặc một loại chính sách.
     for (const k of plan.knowledge) expect(Boolean(k.productKey) !== Boolean(k.policyKind)).toBe(true);
-    expect(new Set(plan.knowledge.filter((k) => k.policyKind).map((k) => k.policyKind))).toEqual(new Set(['support', 'shipping', 'payment', 'privacy', 'inspection']));
+    expect(new Set(plan.knowledge.filter((k) => k.policyKind).map((k) => k.policyKind))).toEqual(new Set(['support', 'shipping', 'payment', 'privacy', 'inspection', 'about', 'contact'])); // 2026-11-18: thêm trang Về HWIN, Liên hệ
     // Dữ liệu thật không bị gắn cờ nhầm (ví dụ "quen thuộc" không phải "quên hướng dẫn").
     expect([...plan.products, ...plan.knowledge].filter((r) => r.flags.length)).toEqual([]);
     // Khóa hợp lệ cho API (không có "--").
@@ -54,7 +54,7 @@ describe('xem trước và ghi', () => {
     const report = await runIngestion(loadRealBundle(), { apply: false });
     expect(report.mode).toBe('dry-run');
     expect(report.products.every((p) => p.action === 'created' && p.diff.length > 0)).toBe(true);
-    expect(report.knowledge).toHaveLength(59);
+    expect(report.knowledge).toHaveLength(74); // 59 + 15 mục từ trang Về HWIN và Liên hệ (2026-11-18)
     for (const table of ['sourceSnapshot', 'category', 'product', 'productRevision', 'knowledgeEntry', 'auditLog'] as const) {
       expect(await (t.prisma[table] as { count: () => Promise<number> }).count()).toBe(0);
     }
@@ -63,7 +63,7 @@ describe('xem trước và ghi', () => {
   it('ghi: mọi bản ghi là DRAFT do hệ thống tạo, có nguồn và trích dẫn; website công khai không thấy gì', async () => {
     const report = await runIngestion(loadRealBundle(), { apply: true });
     expect(report.summary['products.created']).toBe(8);
-    expect(await t.prisma.sourceSnapshot.count()).toBe(15); // 16 nguồn trừ robots.txt (2026-11-17: thêm danh mục Gia dụng & Đời sống và 2 sản phẩm của nó)
+    expect(await t.prisma.sourceSnapshot.count()).toBe(17); // 18 nguồn trừ robots.txt (2026-11-17: danh mục Gia dụng & Đời sống + 2 sản phẩm; 2026-11-18: trang Về HWIN, Liên hệ)
 
     const revisions = await t.prisma.productRevision.findMany();
     expect(revisions).toHaveLength(8);
@@ -73,13 +73,13 @@ describe('xem trước và ghi', () => {
     for (const a of attrs) expect(a).toMatchObject({ sourceUrl: expect.stringMatching(/^https:\/\//), sourceSnapshotId: expect.any(String) });
 
     const versions = await t.prisma.knowledgeVersion.findMany();
-    expect(versions).toHaveLength(59);
+    expect(versions).toHaveLength(74);
     expect(versions.every((v) => v.status === 'DRAFT' && v.sourceSnapshotId && v.sourceUrl.startsWith('https://'))).toBe(true);
 
     // Không có gì được xuất bản tự động.
     await t.as('owner', (db) => db.exec(`UPDATE app."Category" SET status = 'PUBLISHED', "publishedAt" = now()`));
     expect((await listProducts({ limit: 50 })).items).toEqual([]);
-    expect(await t.prisma.auditLog.count({ where: { actorType: 'SYSTEM' } })).toBe(8 + 59); // 8 sản phẩm + 59 mục tri thức
+    expect(await t.prisma.auditLog.count({ where: { actorType: 'SYSTEM' } })).toBe(8 + 74); // 8 sản phẩm + 74 mục tri thức
   });
 
   it('chạy lại với nguồn không đổi: không tạo phiên bản mới', async () => {

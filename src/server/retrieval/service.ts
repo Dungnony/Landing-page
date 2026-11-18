@@ -128,6 +128,20 @@ export function accentConsistent<T extends { name: string }>(query: string, item
   return consistent.length ? consistent : items;
 }
 
+/**
+ * Từ có chữ số trong câu hỏi ("24cm", "300gr", "32") không dùng để tìm sản phẩm, nhưng dùng để CHỌN giữa các kết quả:
+ * nếu có kết quả mà tên chứa đúng từ đó thì chỉ giữ các kết quả ấy ("chảo 24cm" -> chảo 24cm, không phải bộ 32cm).
+ */
+export function sizeConsistent<T extends { name: string }>(terms: string[], items: T[]): T[] {
+  const sizes = terms.filter((t) => /\d/.test(t));
+  if (!sizes.length || items.length < 2) return items;
+  const keep = items.filter((m) => {
+    const tokens = tokenSet(m.name);
+    return sizes.some((t) => tokens.has(t));
+  });
+  return keep.length ? keep : items;
+}
+
 export async function searchProducts(input: { query: string; categoryKey: string | null; limit: number | null }): Promise<ProductSearchResult> {
   const { terms } = analyzeQuery(input.query);
   const empty = (note: string): ProductSearchResult => ({ matches: [], note, correctedTerms: {} });
@@ -179,8 +193,8 @@ export async function searchProducts(input: { query: string; categoryKey: string
       },
     ];
   });
-  const exact = accentConsistent(input.query, scored.filter((m) => m.matchType === 'all_terms'), unique);
-  const chosen = (exact.length ? exact : accentConsistent(input.query, scored, unique)).sort((a, b) => b.matchedTerms.length - a.matchedTerms.length || a.name.length - b.name.length);
+  const exact = sizeConsistent(terms, accentConsistent(input.query, scored.filter((m) => m.matchType === 'all_terms'), unique));
+  const chosen = (exact.length ? exact : sizeConsistent(terms, accentConsistent(input.query, scored, unique))).sort((a, b) => b.matchedTerms.length - a.matchedTerms.length || a.name.length - b.name.length);
   const limit = Math.min(input.limit ?? RETRIEVAL_LIMITS.maxProducts, RETRIEVAL_LIMITS.maxProducts);
   return {
     matches: chosen.slice(0, limit),

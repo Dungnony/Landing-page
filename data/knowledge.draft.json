@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-17T13:11:59.151Z",
+    "generatedAt": "2026-11-18T04:20:57.016Z",
     "generator": "scripts/hwin/collect.mjs",
     "status": "draft",
-    "pagesFetched": 16,
+    "pagesFetched": 18,
     "limits": {
       "maxPages": 20,
       "timeoutMs": 20000,
@@ -1131,6 +1131,336 @@
         "blockRange": [
           49,
           55
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--1",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "HWIN GROUP",
+      "content": "Hiệu suất đỉnh cao – Đền đáp tiếp nối!\n3+ năm. Hình thành và phát triển\n150+ nhân sự. Đồng hành và phát triển\n34 tỉnh thành. Có đối tác của HWIN\n8.000+Khách hàng tin tưởng và lựa chọn",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > HWIN GROUP",
+        "blockRange": [
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--2",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Sứ mệnh",
+      "content": "Hwin mang trong mình sứ mệnh, tạo ra môi trường kinh doanh cộng sinh giá trị, giúp phụ nữ Việt phát triển giá trị cá nhân không giới hạn thông qua việc đồng hành, định hướng và đào tạo thực việc, vì 1 cuộc sống độc lập về tinh thần và thịnh vượng về tài chính.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Sứ mệnh",
+        "blockRange": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--3",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Tầm nhìn",
+      "content": "HWIN hướng tới trở thành tập đoàn kinh doanh đa ngành phát triển bền vững, không ngừng đổi mới và nâng cao chất lượng hoạt động trong lĩnh vực nhập khẩu và phân phối hàng tiêu dùng tại Việt Nam.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Tầm nhìn",
+        "blockRange": [
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--4",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Giá trị cốt lõi",
+      "content": "Hiệu suất đỉnh cao. Không ngừng nâng cao hiệu quả công việc, tối ưu nguồn lực và hướng đến những kết quả thiết thực, bền vững trong mọi hoạt động.\nĐổi mới. Chủ động sáng tạo, linh hoạt thích ứng với sự thay đổi của thị trường và không ngừng cải tiến để tạo ra những giá trị khác biệt.\nĐền đáp tiếp nối. Trân trọng sự đồng hành, ghi nhận những đóng góp và lan tỏa tinh thần sẻ chia, cùng nhau phát triển và tạo dựng những giá trị lâu dài.\nNhân bản. Lan tỏa tri thức, nhân rộng giá trị tốt đẹp và tạo cơ hội phát triển cho mỗi cá nhân, cộng đồng.\nNhân văn. Đề cao sự tử tế, tinh thần trách nhiệm và tính chính trực trong từng hành động, xây dựng niềm tin bền vững với khách hàng, đối tác và đội ngũ.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Giá trị cốt lõi",
+        "blockRange": [
+          10,
+          15
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--5",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Ban lãnh đạo doanh nghiệp",
+      "content": "Chủ tịch HWIN Group. Hương Chất\nChủ tịch HĐQT HWIN Group, Founder Hương Chất Group và thương hiệu thời trang Zenda – Top 3 thương hiệu Jeans Việt Nam với 40 cửa hàng toàn quốc. Hơn 20 năm kinh nghiệm kinh doanh online đa ngành; từng dẫn dắt doanh nghiệp chuyển đổi từ mô hình truyền thống sang online trong đại dịch, đưa doanh thu tăng gấp 60 lần.\nCo-founder HWIN Group. Thạc sĩ Phạm Thu Hiền\nPhạm Thu Hiền là Thạc sĩ Địa chất đá quý, có kinh nghiệm công tác tại Trung tâm Kiểm định và Công nghệ Địa chất giai đoạn 2010–2015. Chị là Founder Công ty TNHH Thương mại Xanh Phạm Thu Hiền, chuỗi trang sức phong thủy Hiền Tour và mở rộng sang lĩnh vực dược mỹ phẩm cao cấp. Năm 2023, chị xuất bản sách “Vận số đổi đời” và đồng sáng lập Tập đoàn Hwin, giữ vị trí Tổng Giám đốc.\nTổng Giám đốc HWIN Group. Phan Hằng\nMột chuyên gia hàng đầu trong lĩnh vực kinh doanh online đa ngành nghề và phát triển các doanh nghiệp startup với hơn 10 năm kinh nghiệm thực chiến.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Ban lãnh đạo doanh nghiệp",
+        "blockRange": [
+          16,
+          22
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--8",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Hợp tác với HWIN Group",
+      "content": "HWIN trân trọng mời Quý đối tác cùng đồng hành và hợp tác để mở rộng cơ hội kinh doanh, áp dụng mô hình kinh doanh TMĐT để đưa những sản phẩm chất lượng đến gần hơn với người tiêu dùng Việt Nam.\nHợp tác ngay",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Hợp tác với HWIN Group",
+        "blockRange": [
+          30,
+          32
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--9",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "HWIN GROUP",
+      "content": "Hiệu suất đỉnh cao – Đền đáp tiếp nối!\nHwin mang trong mình sứ mệnh, tạo ra môi trường kinh doanh cộng sinh giá trị, giúp phụ nữ Việt phát triển giá trị cá nhân không giới hạn thông qua việc đồng hành, định hướng và đào tạo thực việc, vì 1 cuộc sống độc lập về tinh thần và thịnh vượng về tài chính.\n3+",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > HWIN GROUP",
+        "blockRange": [
+          34,
+          37
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--14",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Hiêu suất đỉnh cao",
+      "content": "Không ngừng nâng cao hiệu quả công việc, tối ưu nguồn lực và hướng đến những kết quả thiết thực, bền vững trong mọi hoạt động.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Hiêu suất đỉnh cao",
+        "blockRange": [
+          50,
+          51
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--15",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Đổi mới",
+      "content": "Chủ động sáng tạo, linh hoạt thích ứng với sự thay đổi của thị trường và không ngừng cải tiến để tạo ra những giá trị khác biệt.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Đổi mới",
+        "blockRange": [
+          52,
+          53
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--16",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Đền đáp tiếp nối",
+      "content": "Trân trọng sự đồng hành, ghi nhận những đóng góp và lan tỏa tinh thần sẻ chia, cùng nhau phát triển và tạo dựng những giá trị lâu dài.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Đền đáp tiếp nối",
+        "blockRange": [
+          54,
+          55
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--17",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Nhân bản",
+      "content": "Lan tỏa tri thức, nhân rộng giá trị tốt đẹp và tạo cơ hội phát triển cho mỗi cá nhân, cộng đồng.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Nhân bản",
+        "blockRange": [
+          56,
+          57
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--18",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "Nhân văn",
+      "content": "Đề cao sự tử tế, tinh thần trách nhiệm và tính chính trực trong từng hành động, xây dựng niềm tin bền vững với khách hàng, đối tác và đội ngũ.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > Nhân văn",
+        "blockRange": [
+          58,
+          59
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--24",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "HƯƠNG CHẤT",
+      "content": "Chủ tịch HĐQT HWIN Group, Founder Hương Chất Group và thương hiệu thời trang Zenda – Top 3 thương hiệu Jeans Việt Nam với 40 cửa hàng toàn quốc.\nHơn 20 năm kinh nghiệm kinh doanh online đa ngành; từng dẫn dắt doanh nghiệp chuyển đổi từ mô hình truyền thống sang online trong đại dịch, đưa doanh thu tăng gấp 60 lần.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > HƯƠNG CHẤT",
+        "blockRange": [
+          72,
+          74
+        ]
+      }
+    },
+    {
+      "id": "policy-ve-hwin--25",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "about",
+      "title": "THẠC SĨ PHẠM THU HIỀN",
+      "content": "Phạm Thu Hiền là Thạc sĩ Địa chất đá quý, có kinh nghiệm công tác tại Trung tâm Kiểm định và Công nghệ Địa chất giai đoạn 2010–2015. Chị là Founder Công ty TNHH Thương mại Xanh Phạm Thu Hiền, chuỗi trang sức phong thủy Hiền Tour và mở rộng sang lĩnh vực dược mỹ phẩm cao cấp. Năm 2023, chị xuất bản sách “Vận số đổi đời” và đồng sáng lập Tập đoàn Hwin, giữ vị trí Tổng Giám đốc.",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:ve-hwin",
+        "url": "https://hwingroup.com/ve-hwin/",
+        "section": "main > THẠC SĨ PHẠM THU HIỀN",
+        "blockRange": [
+          76,
+          77
+        ]
+      }
+    },
+    {
+      "id": "policy-lien-he--1",
+      "type": "policy",
+      "productId": null,
+      "policyKind": "contact",
+      "title": "Liên hệ HWIN",
+      "content": "Mọi thắc mắc, góp ý hoặc nhu cầu hỗ trợ, vui lòng liên hệ qua các kênh chính thức dưới đây.\n📞\nHotline0968.689.785\n💬\nZaloChat với tư vấn viên\n✉️\nEmailCeoHwinGroup@gmail.com\n📍\nĐịa chỉSố 01 – 9th AVE và số 114 - MARKET STR - SUNRISE I - KĐT The Manor Central Park, P. Định Công, TP Hà Nội",
+      "status": "draft",
+      "review": {
+        "approvedBy": null,
+        "approvedAt": null
+      },
+      "source": {
+        "sourceId": "policy:lien-he",
+        "url": "https://hwingroup.com/lien-he/",
+        "section": "main > Liên hệ HWIN",
+        "blockRange": [
+          0,
+          9
         ]
       }
     },
