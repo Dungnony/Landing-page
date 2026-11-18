@@ -4,6 +4,7 @@ import { ProductAttributeSchema } from '@/lib/contracts';
 import { publicProductWhere } from '../catalog/service';
 import { getProductOffer } from '../commerce/offers';
 import { getDb } from '../db/client';
+import { normalizeSearchText } from '@/lib/search';
 import { analyzeQuery, matchedTerms, NON_PRODUCT_WORDS, tokenSet, withinOneEdit } from './text';
 import { cleanUntrustedText } from './untrusted';
 
@@ -101,6 +102,32 @@ export type ProductSearchResult = { matches: ProductMatch[]; note: string; corre
  * - Có sản phẩm khớp đủ mọi từ thì bỏ các kết quả khớp một phần, để không trả nhầm sản phẩm na ná.
  * - Khớp một phần phải chứa từ nhận diện đầu tiên (thường là danh từ chính: "muối", "bò", "chảo").
  */
+/** Các từ (chữ thường, giữ dấu) của một chuỗi. */
+const accentedWords = (text: string): string[] =>
+  text
+    .normalize('NFC')
+    .toLowerCase()
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean);
+const hasDiacritics = (word: string) => normalizeSearchText(word) !== word;
+
+/**
+ * Khách gõ CÓ dấu ("nồi") thì từ đó phải khớp đúng dấu trong tên sản phẩm ("nội" ở "Cơm vàng Nội ơi" không tính),
+ * nhưng chỉ lọc khi còn ít nhất một kết quả khớp đúng dấu. Gõ không dấu / viết tắt / sai chính tả: giữ nguyên.
+ */
+export function accentConsistent<T extends { name: string }>(query: string, items: T[], productTerms: string[]): T[] {
+  // Chỉ xét từ nhận diện sản phẩm ("nồi"), không xét từ hỏi ("dùng" so với "dung tích").
+  const typed = accentedWords(query).filter((w) => hasDiacritics(w) && productTerms.includes(normalizeSearchText(w)));
+  if (!typed.length || items.length < 2) return items;
+  const consistent = items.filter((m) => {
+    const nameWords = accentedWords(m.name);
+    const folded = new Set(nameWords.map(normalizeSearchText));
+    // Từ có dấu mà tên có cùng dạng bỏ dấu thì phải có đúng dạng có dấu.
+    return typed.every((w) => !folded.has(normalizeSearchText(w)) || nameWords.includes(w));
+  });
+  return consistent.length ? consistent : items;
+}
+
 export async function searchProducts(input: { query: string; categoryKey: string | null; limit: number | null }): Promise<ProductSearchResult> {
   const { terms } = analyzeQuery(input.query);
   const empty = (note: string): ProductSearchResult => ({ matches: [], note, correctedTerms: {} });
@@ -152,8 +179,8 @@ export async function searchProducts(input: { query: string; categoryKey: string
       },
     ];
   });
-  const exact = scored.filter((m) => m.matchType === 'all_terms');
-  const chosen = (exact.length ? exact : scored).sort((a, b) => b.matchedTerms.length - a.matchedTerms.length || a.name.length - b.name.length);
+  const exact = accentConsistent(input.query, scored.filter((m) => m.matchType === 'all_terms'), unique);
+  const chosen = (exact.length ? exact : accentConsistent(input.query, scored, unique)).sort((a, b) => b.matchedTerms.length - a.matchedTerms.length || a.name.length - b.name.length);
   const limit = Math.min(input.limit ?? RETRIEVAL_LIMITS.maxProducts, RETRIEVAL_LIMITS.maxProducts);
   return {
     matches: chosen.slice(0, limit),

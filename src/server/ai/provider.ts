@@ -180,7 +180,7 @@ function parseResponse(response: OpenAI.Responses.Response): Parsed {
 const addUsage = (a: ModelUsage | null, b: ModelUsage | null): ModelUsage | null =>
   a && b ? { inputTokens: a.inputTokens + b.inputTokens, outputTokens: a.outputTokens + b.outputTokens } : (a ?? b);
 
-export function createOpenAIProvider(options: { apiKey: string; provider?: AiProvider; fetch?: typeof fetch }): ChatModelProvider {
+export function createOpenAIProvider(options: { apiKey: string; provider?: AiProvider; fetch?: typeof fetch; formatModel?: string }): ChatModelProvider {
   const groq = options.provider === 'groq';
   // maxRetries: 0 -> không tự thử lại; orchestrator quyết định (có giới hạn).
   const client = new OpenAI({ apiKey: options.apiKey, maxRetries: 0, ...(groq ? { baseURL: GROQ_BASE_URL } : {}), ...(options.fetch ? { fetch: options.fetch } : {}) });
@@ -277,7 +277,8 @@ export function createOpenAIProvider(options: { apiKey: string; provider?: AiPro
       ];
       const formatted = await call(
         {
-          model: request.model,
+          // Bước định dạng đơn giản: có thể dùng model nhỏ hơn (GROQ_FORMAT_MODEL), hạn mức token/phút tính riêng từng model.
+          model: options.formatModel ?? request.model,
           instructions: request.instructions,
           input: formatInput as OpenAI.Responses.ResponseInput,
           max_output_tokens: request.maxOutputTokens,
@@ -299,7 +300,7 @@ export function getChatProvider(): ChatModelProvider {
   assertFeature('chat', env);
   if (providerOverride) return providerOverride;
   if (env.aiProvider === 'gemini') return createGeminiProvider({ apiKey: env.openaiApiKey! });
-  return createOpenAIProvider({ apiKey: env.openaiApiKey!, provider: env.aiProvider });
+  return createOpenAIProvider({ apiKey: env.openaiApiKey!, provider: env.aiProvider, ...(env.groqFormatModel ? { formatModel: env.groqFormatModel } : {}) });
 }
 
 /** Chỉ dùng trong kiểm thử. */

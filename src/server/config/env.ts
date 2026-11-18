@@ -64,6 +64,8 @@ export type Env = {
   /** Khóa và model của nhà cung cấp đang chọn: OPENAI_API_KEY / OPENAI_CHAT_MODEL hoặc GROQ_API_KEY / GROQ_CHAT_MODEL. */
   openaiApiKey: string | undefined;
   openaiChatModel: string | undefined;
+  /** Groq: model cho bước định dạng JSON (tùy chọn, ví dụ openai/gpt-oss-20b). Trống = dùng GROQ_CHAT_MODEL. */
+  groqFormatModel: string | undefined;
   /** undefined khi COMMERCE_MODE có giá trị không hợp lệ. */
   commerceMode: CommerceMode | undefined;
   woocommerceUrl: string | undefined;
@@ -156,6 +158,7 @@ export function getEnv(): Env {
     visitorTokenPepper: read('VISITOR_TOKEN_PEPPER'),
     aiProvider,
     openaiApiKey: aiProvider === 'groq' ? read('GROQ_API_KEY') : aiProvider === 'gemini' ? read('GEMINI_API_KEY') : read('OPENAI_API_KEY'),
+    groqFormatModel: aiProvider === 'groq' ? read('GROQ_FORMAT_MODEL') : undefined,
     openaiChatModel: aiProvider === 'groq' ? read('GROQ_CHAT_MODEL') : aiProvider === 'gemini' ? read('GEMINI_CHAT_MODEL') : read('OPENAI_CHAT_MODEL'),
     commerceMode,
     woocommerceUrl: read('WOOCOMMERCE_URL'),

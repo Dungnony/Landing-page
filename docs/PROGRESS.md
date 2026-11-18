@@ -518,6 +518,18 @@ Chi tiết: [DEPLOYMENT.md](DEPLOYMENT.md), [OPERATIONS.md](OPERATIONS.md), [SMO
 
 **Chưa làm được:** chưa deploy; chưa chạy bộ eval live 110 ca (vượt hạn mức miễn phí).
 
+## Giai đoạn 15: Đưa demo lên mạng và sửa sau triển khai (2026-11-18)
+
+**Triển khai (đã làm thật):** Supabase `hwin-demo` (Singapore): 8 migration, `hwin_app` đăng nhập qua pooler transaction, nạp 8 sản phẩm / 59 mục kiến thức, admin đầu tiên. Vercel `hwin-showcase-vn` (https://hwin-showcase-vn.vercel.app), `AI_PROVIDER=groq`. Nội dung xuất bản cho demo theo quyết định của admin: 6 cờ chặn đóng với ghi chú "CHƯA kiểm tra chi tiết". `npm run release:smoke` production: 12/12 đạt.
+
+**Sửa sau triển khai:**
+- Tìm kiếm phân biệt dấu khi khách gõ có dấu ("nồi" ≠ "Nội"), chỉ xét từ nhận diện sản phẩm; test trong `tests/db/retrieval.test.ts`.
+- Nút gọi nổi trên desktop thu gọn thành nút tròn (không đè thẻ sản phẩm).
+- Script chuẩn hóa chữ hoa/thường tên sản phẩm qua quy trình phiên bản → duyệt → xuất bản (chỉ đổi hoa/thường, dừng nếu chữ khác); đã chạy thử trên DB preview.
+- `GROQ_FORMAT_MODEL` (tùy chọn): thử với 20b cho kết quả kém hơn, không bật.
+
+**Còn lại:** `APP_URL` trên Vercel (sitemap đang trống); dữ liệu mâu thuẫn và hotline cần HWIN xác nhận; chatbot gói miễn phí chậm (cần nâng gói).
+
 ## Giai đoạn tiếp theo (đề xuất, chưa bắt đầu)
 
 - Kiểm tra giao diện với câu trả lời chat thật và trên thiết bị iOS/Android thật.

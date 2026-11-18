@@ -97,6 +97,7 @@ Hạn mức cố định: 30 tin nhắn/phiên/giờ, 60 tin nhắn/IP/giờ, 20
 - Hai bước trong một lượt gọi provider: (1) tra cứu có công cụ, chỉ dẫn bỏ mục "ĐỊNH DẠNG OUTPUT" (gpt-oss thấy yêu cầu JSON sẽ "gọi công cụ json" → HTTP 400) và trả lời nháp bằng văn bản; (2) định dạng KHÔNG có công cụ, `json_schema` strict. Output vẫn qua `ModelOutputSchema` + grounding.
 - Tham số công cụ có thể null không bắt buộc khi gửi (Groq kiểm `required` và trả 400); thiếu thì provider điền `null`. Server vẫn kiểm Zod.
 - **Ngoại lệ có chủ đích với quy tắc "không tự retry":** chỉ Groq; HTTP 429 → chờ đúng thời gian Groq báo (≤ 25 giây) rồi gọi lại một lần; HTTP 400 "Failed to parse tool call arguments" → gọi lại một lần. Vẫn trong thời hạn lượt chat. OpenAI không thử lại. Lý do: một lượt đủ (tìm → bằng chứng → định dạng) cần ~9–11 nghìn token, vượt 8.000 token/phút của gói miễn phí.
+- `GROQ_FORMAT_MODEL` (tùy chọn, mặc định tắt): model cho bước định dạng. Thử 2026-11-18 với `openai/gpt-oss-20b`: câu trả lời kém hơn (bỏ mất thông tin bảo quản có nguồn) nên KHÔNG khuyến nghị bật.
 - Đo thật (2026-11-17, gpt-oss-120b, một người dùng, mỗi câu cách ~1 phút): 13–22 giây/lượt, 5,5–11 nghìn token/lượt. Nhiều người hỏi cùng lúc sẽ gặp 429 / lỗi "tạm thời không phản hồi". Demo đông người hoặc chạy thật: nâng gói Groq (Dev Tier) hoặc dùng OpenAI.
 
 Không tự chuyển nhà cung cấp khi lỗi. Đổi nhà cung cấp/model = đổi biến môi trường; rollback bằng cách đặt lại giá trị cũ.
