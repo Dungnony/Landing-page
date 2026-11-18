@@ -1390,3 +1390,10 @@
   line-height: 1.3;
   padding: 22px 4px 4px;
 }
+
+/* Chừa chỗ cho thanh liên hệ nổi bên trái (máy tính): nút "←" không bị che. */
+@media (min-width: 768px) {
+  .rw__controls {
+    padding-left: 96px;
+  }
+}
