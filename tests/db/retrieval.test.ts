@@ -50,6 +50,10 @@ describe('tìm sản phẩm: không trả nhầm sản phẩm', () => {
     ['vua dinh vi', ['com-nuong-chay-canh-vi-phomai-vua-dinh-vi', 'com-vang-noi-oi-300gr-vua-dinh-vi', 'lon-den-khoi-mo-vua-dinh-vi']],
     // "dùng" là từ hỏi, không được khớp "dung tích" trong tên nồi luộc gà (khi đó hai chảo chỉ còn khớp một phần).
     ['chảo có dùng bếp từ không', ['bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm', 'chao-inox-ciwete-royal-knight-24cm']],
+    // Gõ có dấu: "nồi" không khớp "Nội" (Cơm vàng Nội ơi). Gõ không dấu thì chưa phân biệt được, giữ cả hai.
+    ['nồi có dùng bếp từ không', ['noi-luoc-ga-ciwete-28cm-inox-lien-khoi']],
+    ['noi co dung bep tu khong', ['com-vang-noi-oi-300gr-vua-dinh-vi', 'noi-luoc-ga-ciwete-28cm-inox-lien-khoi']],
+    ['cơm vàng nội ơi', ['com-vang-noi-oi-300gr-vua-dinh-vi']],
     ['iphone 15', []],
     ['có không', []], // chỉ toàn từ dừng
   ])('"%s"', async (query, expected) => {

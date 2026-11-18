@@ -145,3 +145,18 @@ describe('Groq: tham số có thể null', () => {
     expect(fillNullableArgs({ callId: 'c', name: 'search_knowledge', arguments: 'không phải json' }, tools).arguments).toBe('không phải json');
   });
 });
+
+describe('Groq: model riêng cho bước định dạng', () => {
+  it('bước tra cứu dùng model chính, bước định dạng dùng formatModel', async () => {
+    const calls: { model: string }[] = [];
+    const fn = (async (_u: string | URL | Request, init?: RequestInit) => {
+      calls.push(JSON.parse(String(init?.body)));
+      return new Response(
+        JSON.stringify({ id: 'r', object: 'response', status: 'completed', model: 'm', output: [{ type: 'message', id: 'm1', role: 'assistant', status: 'completed', content: [{ type: 'output_text', text: '{"kind":"answer"}', annotations: [] }] }], usage: { input_tokens: 1, output_tokens: 1, total_tokens: 2 } }),
+        { status: 200, headers: { 'content-type': 'application/json' } },
+      );
+    }) as typeof fetch;
+    await createOpenAIProvider({ apiKey: 'gsk_t', provider: 'groq', fetch: fn, formatModel: 'openai/gpt-oss-20b' }).createTurn({ ...request(), model: 'openai/gpt-oss-120b' });
+    expect(calls.map((c) => c.model)).toEqual(['openai/gpt-oss-120b', 'openai/gpt-oss-20b']);
+  });
+});
