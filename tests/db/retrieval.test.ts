@@ -54,6 +54,9 @@ describe('tìm sản phẩm: không trả nhầm sản phẩm', () => {
     ['nồi có dùng bếp từ không', ['noi-luoc-ga-ciwete-28cm-inox-lien-khoi']],
     ['noi co dung bep tu khong', ['com-vang-noi-oi-300gr-vua-dinh-vi', 'noi-luoc-ga-ciwete-28cm-inox-lien-khoi']],
     ['cơm vàng nội ơi', ['com-vang-noi-oi-300gr-vua-dinh-vi']],
+    // Từ có số chọn giữa các kết quả: "24cm" -> chảo 24cm (không phải bộ chảo 32cm).
+    ['chảo 24cm có dùng bếp từ không', ['chao-inox-ciwete-royal-knight-24cm']],
+    ['chao 32cm', ['bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm']],
     ['iphone 15', []],
     ['có không', []], // chỉ toàn từ dừng
   ])('"%s"', async (query, expected) => {
@@ -160,7 +163,7 @@ describe('tìm tri thức', () => {
     expect(shipping.sections.every((s) => s.scope.type === 'policy' && s.scope.policyKind === 'shipping')).toBe(true);
     const unknown = await getPolicy({ kind: 'warranty' });
     expect(unknown).toMatchObject({ found: false, sections: [] });
-    expect(unknown.availableKinds).toEqual(['inspection', 'payment', 'privacy', 'shipping', 'support']);
+    expect(unknown.availableKinds).toEqual(['about', 'contact', 'inspection', 'payment', 'privacy', 'shipping', 'support']);
   });
 });
 

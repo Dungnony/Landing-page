@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-11-17T13:11:59.151Z",
+    "generatedAt": "2026-11-18T04:20:57.016Z",
     "generator": "scripts/hwin/collect.mjs",
     "status": "draft",
-    "pagesFetched": 16,
+    "pagesFetched": 18,
     "limits": {
       "maxPages": 20,
       "timeoutMs": 20000,
@@ -186,7 +186,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:32.426Z",
+          "observedAt": "2026-11-18T04:20:30.189Z",
           "source": {
             "sourceId": "product:bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm",
             "url": "https://hwingroup.com/san-pham/bo-chao-inox-lien-khoi-cao-cap-ciwete-royal-knight-32cm/",
@@ -208,7 +208,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:21.999Z",
+          "observedAt": "2026-11-18T04:20:26.705Z",
           "source": {
             "sourceId": "category:gia-dung-doi-song",
             "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
@@ -1123,7 +1123,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:36.504Z",
+          "observedAt": "2026-11-18T04:20:32.091Z",
           "source": {
             "sourceId": "product:chao-inox-ciwete-royal-knight-24cm",
             "url": "https://hwingroup.com/san-pham/chao-inox-ciwete-royal-knight-24cm/",
@@ -1145,7 +1145,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:21.999Z",
+          "observedAt": "2026-11-18T04:20:26.705Z",
           "source": {
             "sourceId": "category:gia-dung-doi-song",
             "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
@@ -1972,7 +1972,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:38.421Z",
+          "observedAt": "2026-11-18T04:20:34.488Z",
           "source": {
             "sourceId": "product:noi-luoc-ga-ciwete-28cm-inox-lien-khoi",
             "url": "https://hwingroup.com/san-pham/noi-luoc-ga-ciwete-28cm-inox-lien-khoi/",
@@ -1994,7 +1994,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:21.999Z",
+          "observedAt": "2026-11-18T04:20:26.705Z",
           "source": {
             "sourceId": "category:gia-dung-doi-song",
             "url": "https://hwingroup.com/danh-muc-san-pham/gia-dung-doi-song/",
@@ -2165,7 +2165,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:40.101Z",
+          "observedAt": "2026-11-18T04:20:36.742Z",
           "source": {
             "sourceId": "product:bo-xuyen-tieu",
             "url": "https://hwingroup.com/san-pham/bo-xuyen-tieu/",
@@ -2187,7 +2187,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:23.770Z",
+          "observedAt": "2026-11-18T04:20:28.457Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -2651,7 +2651,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:41.854Z",
+          "observedAt": "2026-11-18T04:20:38.954Z",
           "source": {
             "sourceId": "product:com-nuong-chay-canh-vi-phomai-vua-dinh-vi",
             "url": "https://hwingroup.com/san-pham/com-nuong-chay-canh-vi-phomai-vua-dinh-vi/",
@@ -2673,7 +2673,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:23.770Z",
+          "observedAt": "2026-11-18T04:20:28.457Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -3242,7 +3242,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:43.795Z",
+          "observedAt": "2026-11-18T04:20:40.686Z",
           "source": {
             "sourceId": "product:com-vang-noi-oi-300gr-vua-dinh-vi",
             "url": "https://hwingroup.com/san-pham/com-vang-noi-oi-300gr-vua-dinh-vi/",
@@ -3264,7 +3264,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:23.770Z",
+          "observedAt": "2026-11-18T04:20:28.457Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -3697,7 +3697,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:46.222Z",
+          "observedAt": "2026-11-18T04:20:42.405Z",
           "source": {
             "sourceId": "product:lon-den-khoi-mo-vua-dinh-vi",
             "url": "https://hwingroup.com/san-pham/lon-den-khoi-mo-vua-dinh-vi/",
@@ -3719,7 +3719,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:23.770Z",
+          "observedAt": "2026-11-18T04:20:28.457Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",
@@ -4108,7 +4108,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:48.149Z",
+          "observedAt": "2026-11-18T04:20:44.182Z",
           "source": {
             "sourceId": "product:muoi-xuyen-tieu",
             "url": "https://hwingroup.com/san-pham/muoi-xuyen-tieu/",
@@ -4130,7 +4130,7 @@
             "packaging": null,
             "confirmed": false
           },
-          "observedAt": "2026-11-17T13:11:23.770Z",
+          "observedAt": "2026-11-18T04:20:28.457Z",
           "source": {
             "sourceId": "category:food",
             "url": "https://hwingroup.com/danh-muc-san-pham/food/",

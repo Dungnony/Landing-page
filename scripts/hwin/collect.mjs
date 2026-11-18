@@ -36,6 +36,8 @@ const CONFIG = {
     { url: 'https://hwingroup.com/chinh-sach-giao-hang/', kind: 'shipping' },
     { url: 'https://hwingroup.com/chinh-sach-thanh-toan/', kind: 'payment' },
     { url: 'https://hwingroup.com/chinh-sach-bao-mat-thong-tin/', kind: 'privacy' },
+    { url: 'https://hwingroup.com/ve-hwin/', kind: 'about' },
+    { url: 'https://hwingroup.com/lien-he/', kind: 'contact' },
   ],
 };
 
@@ -542,8 +544,26 @@ async function main() {
       else { if (!cur) { cur = { title: parsed.title ?? t.kind, lines: [], from: n, to: n }; sections.push(cur); } cur.lines.push(b.type === 'li' ? `- ${b.text}` : b.text); cur.to = n; }
     });
     let n = 0;
+    const seen = new Set();
     for (const s of sections.filter((x) => x.lines.length)) {
       n++;
+      // Trang "Về HWIN": bố cục tách số liệu khỏi nhãn (ví dụ mục "NĂM" chứa "150+" của nhân sự), có video, tin sự kiện
+      // và khối lặp lại. Chỉ giữ mục có nội dung đọc được; bỏ số liệu lệch nhãn, video, tin tức và bản trùng.
+      if (t.kind === 'about') {
+        // Tách chữ bị dính do bố cục ("đỉnh caoKhông", "HWIN GroupHương Chất") thành câu riêng.
+        s.lines = s.lines.map((l) => l.replace(/(\p{Ll})(\p{Lu})/gu, '$1. $2'));
+        const title = normalize(s.title);
+        const text = s.lines.join(' ');
+        // Ô số liệu riêng lẻ ("NĂM" | "150+"...) bị lệch nhãn với số: bỏ (khối tổng ở đầu trang giữ đúng thứ tự).
+        const statLabel = /^(nam|nhan su|tinh thanh|khach hang)$/.test(title);
+        const junk = /video|ky niem|hoi thao/.test(title) || text.replace(/[^\p{L}]/gu, '').length < 20;
+        const key = `${title}|${normalize(text).slice(0, 80)}`;
+        if (statLabel || junk || seen.has(key)) {
+          console.log(`Về HWIN: bỏ mục "${s.title}" (ô số liệu lệch nhãn / video / tin sự kiện / trùng)`);
+          continue;
+        }
+        seen.add(key);
+      }
       const isFaq = /cau hoi|hoi dap|faq/.test(normalize(s.title));
       if (isFaq) {
         // Ghép cặp câu hỏi (dòng kết thúc bằng "?") với các dòng trả lời ngay sau

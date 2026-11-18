@@ -50,7 +50,7 @@ export const TOOL_INPUT_SCHEMAS = {
     kind: z
       .string()
       .regex(/^[a-z][a-z0-9-]{0,40}$/)
-      .describe('Loại chính sách, ví dụ shipping, payment, privacy, support, inspection.'),
+      .describe('Loại chính sách, ví dụ shipping, payment, privacy, support, inspection, about (giới thiệu HWIN), contact (liên hệ).'),
   }),
 } as const;
 
@@ -66,7 +66,7 @@ const DESCRIPTIONS: Record<ToolName, string> = {
     'Giá và tình trạng tồn kho HIỆN HÀNH của một sản phẩm. Có giá không có nghĩa là còn hàng. Không có giá hiện hành thì dẫn khách sang trang HWIN.',
   search_knowledge:
     'Tìm cách dùng, bảo quản, hạn sử dụng, cảnh báo, FAQ trong phạm vi một sản phẩm (productKey) hoặc chính sách chung (productKey = null).',
-  get_policy: 'Đọc toàn bộ một loại chính sách chung đang áp dụng (giao hàng, thanh toán, bảo mật, hỗ trợ, kiểm tra hàng).',
+  get_policy: 'Đọc toàn bộ một loại chính sách / thông tin chung đang áp dụng (giao hàng, thanh toán, bảo mật, hỗ trợ, kiểm tra hàng, giới thiệu HWIN, liên hệ).',
 };
 
 type Handler<N extends ToolName> = (args: z.output<(typeof TOOL_INPUT_SCHEMAS)[N]>) => Promise<unknown>;

@@ -60,7 +60,7 @@ export const GROQ_BASE_URL = 'https://api.groq.com/openai/v1';
 
 /** Chỉ dẫn cho bước tra cứu của Groq: trả lời nháp bằng văn bản; bước sau mới định dạng JSON. */
 export const GROQ_DRAFT_NOTE =
-  '\n\nQUY TRÌNH: 1) search_products chỉ để tìm productKey, KHÔNG phải bằng chứng. 2) Trước khi nêu bất kỳ thông tin sản phẩm nào, PHẢI gọi get_product_facts (đặc điểm, thành phần, cách dùng, bảo quản...), get_current_offer (giá, tồn kho) hoặc search_knowledge / get_policy để lấy bằng chứng có evidenceId. 3) Khi đã có bằng chứng, viết câu trả lời cho khách bằng văn bản tiếng Việt bình thường (không JSON, không gọi công cụ nào ngoài danh sách) và ghi rõ evidenceId đã dùng.';
+  '\n\nQUY TRÌNH: 1) search_products chỉ để tìm productKey, KHÔNG phải bằng chứng. 2) Trước khi nêu bất kỳ thông tin sản phẩm nào, PHẢI gọi get_product_facts (đặc điểm, thành phần, cách dùng, bảo quản...), get_current_offer (giá, tồn kho) hoặc search_knowledge / get_policy để lấy bằng chứng có evidenceId. 3) Khi đã có bằng chứng, viết câu trả lời cho khách bằng văn bản tiếng Việt bình thường (không JSON, không gọi công cụ nào ngoài danh sách). Cuối câu trả lời ghi một dòng "Nguồn: <các evidenceId đã dùng>; Sản phẩm: <các productKey đã nhắc>" để bước sau định dạng; thiếu bằng chứng thì nói rõ là chưa có thông tin.';
 
 /**
  * Bước tra cứu của Groq: bỏ mục "ĐỊNH DẠNG OUTPUT (JSON theo schema)" (và phần hội thoại mẫu nếu có) khỏi chỉ dẫn,
@@ -69,6 +69,28 @@ export const GROQ_DRAFT_NOTE =
 export function draftInstructions(instructions: string): string {
   const cut = instructions.indexOf('\nĐỊNH DẠNG OUTPUT');
   return (cut >= 0 ? instructions.slice(0, cut) : instructions) + GROQ_DRAFT_NOTE;
+}
+
+/**
+ * Chỉ dẫn GỌN cho bước định dạng (Groq): chỉ các mục NGUỒN + ĐỊNH DẠNG OUTPUT của chỉ dẫn gốc, không kèm hội thoại mẫu.
+ * Cùng với input gọn (câu hỏi + bản nháp), bước này tốn khoảng vài trăm token thay vì gửi lại toàn bộ lịch sử và kết quả
+ * công cụ, để một lượt chat nằm trong hạn mức token/phút của gói miễn phí.
+ */
+export function formatInstructions(instructions: string): string {
+  const from = instructions.indexOf('\nNGUỒN');
+  const examples = instructions.indexOf('\nHỘI THOẠI MẪU');
+  const rules = from >= 0 ? instructions.slice(from, examples > from ? examples : undefined) : instructions;
+  return `Bạn định dạng câu trả lời nháp của trợ lý tư vấn HWIN thành JSON đúng schema. Giữ nguyên ý và giọng "mình – bạn"; không thêm thông tin; chỉ dùng evidenceId và productKey có trong bản nháp.
+${rules}`;
+}
+
+/** Tin nhắn cuối của khách trong input (bỏ các ghi chú hệ thống). */
+export function lastCustomerMessage(input: unknown[]): string {
+  for (let i = input.length - 1; i >= 0; i--) {
+    const m = input[i] as { role?: string; content?: unknown };
+    if (m.role === 'user' && typeof m.content === 'string' && !m.content.startsWith('[Hệ thống]')) return m.content;
+  }
+  return '';
 }
 
 /** Chỉ dẫn cho bước định dạng của Groq (không có công cụ, structured output strict). */
@@ -270,16 +292,19 @@ export function createOpenAIProvider(options: { apiKey: string; provider?: AiPro
         }
         if (draft.refusal || draft.incompleteReason || !draft.outputText) return draft;
       }
-      const formatInput = [
-        ...(request.input as unknown[]),
-        ...(draft ? [{ role: 'assistant', content: draft.outputText }] : []),
-        { role: 'user', content: `[Hệ thống] ${GROQ_FORMAT_NOTE}` },
-      ];
+      // Có bản nháp: chỉ gửi câu hỏi + bản nháp (gọn). Không có bản nháp (lượt sửa / hết vòng công cụ): gửi đủ input.
+      const formatInput = draft
+        ? [
+            { role: 'user', content: lastCustomerMessage(request.input) },
+            { role: 'assistant', content: draft.outputText },
+            { role: 'user', content: `[Hệ thống] ${GROQ_FORMAT_NOTE}` },
+          ]
+        : [...(request.input as unknown[]), { role: 'user', content: `[Hệ thống] ${GROQ_FORMAT_NOTE}` }];
       const formatted = await call(
         {
           // Bước định dạng đơn giản: có thể dùng model nhỏ hơn (GROQ_FORMAT_MODEL), hạn mức token/phút tính riêng từng model.
           model: options.formatModel ?? request.model,
-          instructions: request.instructions,
+          instructions: draft ? formatInstructions(request.instructions) : request.instructions,
           input: formatInput as OpenAI.Responses.ResponseInput,
           max_output_tokens: request.maxOutputTokens,
           reasoning: { effort: 'low' },
