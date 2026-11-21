@@ -36,6 +36,12 @@ export default function LeadPage() {
     const r = await action.run(() => adminFetch(`/api/admin/leads/${leadId}`, { method: 'PATCH', body }));
     if (r?.ok) reload();
   };
+  const anonymize = async () => {
+    if (!window.confirm('Ẩn danh hóa tên, số điện thoại, email, nội dung và toàn bộ ghi chú của yêu cầu này? Thao tác không khôi phục được.')) return;
+    const r = await action.run(() => adminFetch(`/api/admin/leads/${leadId}/anonymize`, { method: 'POST', body: {} }));
+    if (r?.ok) reload();
+  };
+  const isAnonymized = data.fullName === '[đã ẩn danh]';
   const addNote = async () => {
     const r = await noteAction.run(() => adminFetch(`/api/admin/leads/${leadId}/notes`, { method: 'POST', body: { body: note } }));
     if (r?.ok) {
@@ -66,9 +72,13 @@ export default function LeadPage() {
             <dl className="grid gap-2 text-sm sm:grid-cols-[9rem_1fr]">
               <dt className="text-muted">Số điện thoại</dt>
               <dd>
-                <a href={`tel:${data.phone}`} className="font-semibold text-copper-dark">
-                  {data.phone}
-                </a>
+                {isAnonymized ? (
+                  <span className="text-muted">[đã ẩn danh]</span>
+                ) : (
+                  <a href={`tel:${data.phone}`} className="font-semibold text-copper-dark">
+                    {data.phone}
+                  </a>
+                )}
               </dd>
               <dt className="text-muted">Email</dt>
               <dd className="break-words">{data.email ?? '—'}</dd>
@@ -180,6 +190,14 @@ export default function LeadPage() {
                 <Button pending={action.pending} onClick={() => void act({ action: 'reopen' })}>
                   Mở lại
                 </Button>
+              )}
+              {can('lead.anonymize') && !isAnonymized && (
+                <div className="border-t border-line pt-3">
+                  <Button variant="danger" pending={action.pending} onClick={() => void anonymize()}>
+                    Ẩn danh hóa dữ liệu khách
+                  </Button>
+                  <p className="mt-1 text-xs text-muted">Xóa vĩnh viễn tên, SĐT, email, nội dung và ghi chú khi khách yêu cầu (giữ trạng thái và nhật ký).</p>
+                </div>
               )}
               <ErrorNotice error={action.error} />
             </div>

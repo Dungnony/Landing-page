@@ -176,7 +176,23 @@ export const CONVERSATION_EXAMPLES: ConversationExample[] = [
   },
 ];
 
-/** Hiển thị ví dụ thành văn bản ngắn để đưa vào chỉ dẫn hệ thống. */
+function compactArgs(args: Record<string, unknown>): Record<string, unknown> {
+  return Object.fromEntries(Object.entries(args).filter(([, v]) => v !== null && v !== undefined));
+}
+
+function compactOutput(output: ModelOutput): Record<string, unknown> {
+  const out: Record<string, unknown> = { kind: output.kind, answer: output.answer };
+  if (output.focusProductKey) out.focusProductKey = output.focusProductKey;
+  if (output.mentionedProductKeys.length) out.mentionedProductKeys = output.mentionedProductKeys;
+  if (output.citedEvidenceIds.length) out.citedEvidenceIds = output.citedEvidenceIds;
+  if (output.productCardKeys.length) out.productCardKeys = output.productCardKeys;
+  if (output.offerProductKeys.length) out.offerProductKeys = output.offerProductKeys;
+  if (output.suggestedActions.length) out.suggestedActions = output.suggestedActions;
+  if (output.memory.needs.length || output.memory.preferences.length || output.memory.budget) out.memory = output.memory;
+  return out;
+}
+
+/** Hiển thị ví dụ thành văn bản gọn để tiết kiệm token trong chỉ dẫn hệ thống (trường trống mặc định []/null). */
 export function renderExamples(examples: ConversationExample[] = CONVERSATION_EXAMPLES): string {
   return examples
     .map((example, n) => {
@@ -184,11 +200,11 @@ export function renderExamples(examples: ConversationExample[] = CONVERSATION_EX
         [
           ...(turn.context ? [`Ngữ cảnh: ${turn.context}`] : []),
           `Khách: "${turn.customer}"`,
-          ...turn.tools.flatMap((t) => [`Gọi ${t.name} ${JSON.stringify(t.args)}`, `→ ${t.result}`]),
-          `Output: ${JSON.stringify(turn.output)}`,
+          ...turn.tools.flatMap((t) => [`Gọi ${t.name}${JSON.stringify(compactArgs(t.args))} → ${t.result}`]),
+          `Out: ${JSON.stringify(compactOutput(turn.output))}`,
         ].join('\n'),
       );
-      return `### Ví dụ ${n + 1}: ${example.title}\n${turns.join('\n')}`;
+      return `V${n + 1} (${example.title}):\n${turns.join('\n')}`;
     })
     .join('\n\n');
 }

@@ -110,6 +110,7 @@ Mỗi lượt chat lưu `ChatTurn.promptVersion`, và log `chat.turn` ghi `promp
 
 | Phiên bản | Ngày | Thay đổi |
 |---|---|---|
+| `hwin-chat-2.1.2` | 2026-11-21 | Nén cách hiển thị 8 hội thoại mẫu trong `renderExamples()` (bỏ các trường rỗng `[]`/`null` lặp lại ở từng ví dụ) để giảm token đầu vào mỗi vòng gọi model; giữ nguyên nội dung quy tắc và 8 tình huống mẫu. |
 | (ngữ cảnh, không đổi prompt) | 2026-11-17 | Server giải nghĩa "món này / cái này / sản phẩm này / nó" khi khách ở trang chi tiết: thêm dòng `REFERENCE` = PAGE_PRODUCT vào ngữ cảnh (`src/server/chat/prompt.ts`). Lý do: thử live, cả Gemini flash-lite và Groq gpt-oss-120b đều trả lời theo CURRENT_PRODUCT của lượt trước. Test `tests/chat-reference.test.ts`. |
 | `hwin-chat-2.1.1` | 2026-11-17 | Thương hiệu trở lại "HWIN": tên lấy từ cấu hình cố định `BRAND` trong `src/lib/site.ts` (bỏ biến `NEXT_PUBLIC_BRAND_NAME`). Chỉ đổi tên tự xưng; công cụ, grounding, quy tắc giữ nguyên. |
 | `hwin-chat-2.1.0` | 2026-11-17 | Tên thương hiệu trong lời trợ lý lấy từ `NEXT_PUBLIC_BRAND_NAME` (`src/lib/site.ts`, mặc định "Bếp Nhà"); câu trả lời dự phòng và mô tả `get_current_offer` không còn nhắc "trang HWIN" mà nói "trang mua hàng". Đổi tên thương hiệu thì nội dung prompt đổi theo nhưng phiên bản giữ nguyên: ghi tên đang dùng cùng phiên bản khi so sánh kết quả eval. |

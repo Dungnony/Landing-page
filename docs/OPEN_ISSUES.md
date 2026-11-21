@@ -10,10 +10,8 @@ Chi tiết về dữ liệu sản phẩm nằm trong [DATA_ISSUES.md](DATA_ISSUE
 | 3 | Các mâu thuẫn 🔴 trong DATA_ISSUES (chảo 24/20 cm, giá ứng với quy cách nào, thành phần/dị ứng, bảo hành). | Chưa được publish các sản phẩm liên quan. | HWIN xác nhận |
 | 4 | Chưa xác định ai là admin (người duyệt và xuất bản), ai là editor, ai là support. Vai trò và ma trận quyền đã có (DATABASE.md mục 6). | Chặn luồng duyệt draft → published. | Người dùng |
 | 5 | Chưa có cấu hình: Supabase project (`DATABASE_URL` với role `hwin_app`, `DIRECT_URL` với role `postgres`, URL và khóa publishable), `VISITOR_TOKEN_PEPPER`, `OPENAI_API_KEY`, `OPENAI_CHAT_MODEL`, Vercel project. Các bước: DATABASE.md mục 7. | Các tính năng tương ứng trả 503. Điền vào `.env.local`, không dán vào chat. | Người dùng |
-| 7 | Nơi nhận yêu cầu tư vấn: hiện chỉ lưu database, chưa gửi email hay thông báo cho nhân viên. | Lead có thể không ai xem cho tới khi có trang quản trị. | Người dùng |
 | 8 | Quyền sử dụng lại ảnh và nội dung mô tả của HWIN trên website mới. | Chặn publish ảnh và mô tả. | Người dùng / HWIN |
 | 9 | Không tìm thấy trang "Chính sách đổi trả và bảo hành" (được nhắc trong chính sách kiểm tra hàng hóa). | Chatbot không trả lời được về thời hạn đổi trả hay bảo hành. | HWIN |
-| 10 | Thư mục dự án chưa là git repo. Cần quyết định có commit `data/snapshots/` (~2 MB HTML gốc) hay không. `.gitignore` đã có. | Chưa có lịch sử thay đổi. | Người dùng |
 | 11 | Dự án nằm trong thư mục OneDrive: `node_modules` và `.next` (hàng chục nghìn file) sẽ bị đồng bộ, có thể làm chậm máy hoặc gây lỗi khóa file khi build. | Nên chuyển dự án ra ngoài OneDrive hoặc loại hai thư mục này khỏi đồng bộ. | Người dùng |
 
 ## Kỹ thuật, xử lý ở giai đoạn sau
@@ -80,6 +78,8 @@ Chi tiết về dữ liệu sản phẩm nằm trong [DATA_ISSUES.md](DATA_ISSUE
 
 | # | Vấn đề | Kết quả |
 |---|--------|---------|
+| 7 | Yêu cầu tư vấn chỉ lưu database, không báo nhân viên. | 2026-11-21: báo qua Telegram (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`); mặc định chỉ gửi link trang quản trị, không gửi tên/SĐT (`src/server/leads/notify.ts`). |
+| 10 | Thư mục dự án chưa là git repo. | Đã có git; `data/snapshots/` và `bao-cao/` đã commit. |
 | 1 | `docs/API_CONTRACT.md` chưa tồn tại. | Đã viết ở giai đoạn 2. |
 | 25 | Chưa có route và giao diện soạn nháp, quản lý nhân viên. | Đã làm ở giai đoạn 9 (trang quản trị). |
 | 14 | Đã có hạn mức cho leads, phiên chat và tin nhắn chat (phiên, IP, token/ngày). Chưa có trần chi phí toàn hệ thống (mọi phiên cộng lại) theo ngày. | Giai đoạn 11: `CHAT_GLOBAL_DAILY_TOKENS`. |
