@@ -148,6 +148,9 @@ export function getEnv(): Env {
   const rawProvider = read('AI_PROVIDER') ?? 'openai';
   const aiProvider = (AI_PROVIDERS as readonly string[]).includes(rawProvider) ? (rawProvider as AiProvider) : undefined;
   if (!aiProvider) invalid.push('AI_PROVIDER');
+  if (aiProvider === 'groq' && read('CHAT_TIMEOUT_MS') === undefined) {
+    chatLimits.timeoutMs = 50_000;
+  }
   return {
     appEnv,
     appUrl: read('APP_URL'),
@@ -158,7 +161,7 @@ export function getEnv(): Env {
     visitorTokenPepper: read('VISITOR_TOKEN_PEPPER'),
     aiProvider,
     openaiApiKey: aiProvider === 'groq' ? read('GROQ_API_KEY') : aiProvider === 'gemini' ? read('GEMINI_API_KEY') : read('OPENAI_API_KEY'),
-    groqFormatModel: aiProvider === 'groq' ? read('GROQ_FORMAT_MODEL') : undefined,
+    groqFormatModel: aiProvider === 'groq' ? (read('GROQ_FORMAT_MODEL') ?? 'openai/gpt-oss-20b') : undefined,
     openaiChatModel: aiProvider === 'groq' ? read('GROQ_CHAT_MODEL') : aiProvider === 'gemini' ? read('GEMINI_CHAT_MODEL') : read('OPENAI_CHAT_MODEL'),
     commerceMode,
     woocommerceUrl: read('WOOCOMMERCE_URL'),
