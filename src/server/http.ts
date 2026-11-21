@@ -38,8 +38,8 @@ export function isDatabaseUnavailable(error: unknown): boolean {
   while (current && typeof current === 'object' && !seen.has(current)) {
     seen.add(current);
     const e = current as { code?: unknown; message?: unknown; cause?: unknown };
-    if (typeof e.code === 'string' && ['ECONNREFUSED', 'ETIMEDOUT', 'ENOTFOUND', 'ECONNRESET', 'EAI_AGAIN', 'P1001', 'P1002', 'P1008', 'P1017', 'P2024', '57P01', '57P03', '53300'].includes(e.code)) return true;
-    if (typeof e.message === 'string' && /ECONNREFUSED|ETIMEDOUT|ENOTFOUND|ECONNRESET|Connection terminated|timeout exceeded when trying to connect|Can't reach database server|too many clients/i.test(e.message)) return true;
+    if (typeof e.code === 'string' && ['ECONNREFUSED', 'ETIMEDOUT', 'ENOTFOUND', 'ECONNRESET', 'EAI_AGAIN', 'EHOSTUNREACH', 'ENETUNREACH', 'P1001', 'P1002', 'P1008', 'P1017', 'P2024', '57P01', '57P03', '53300'].includes(e.code)) return true;
+    if (typeof e.message === 'string' && /ECONNREFUSED|ETIMEDOUT|ENOTFOUND|ECONNRESET|EHOSTUNREACH|ENETUNREACH|Connection terminated|timeout exceeded when trying to connect|Can't reach database server|too many clients/i.test(e.message)) return true;
     current = e.cause;
   }
   return false;
