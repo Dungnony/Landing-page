@@ -24,7 +24,11 @@ export const POST = apiRoute(async (request) => {
   assertSameOriginJson(request);
   const body = parseInput(LeadRequestSchema, await readJson(request));
   assertFeature('leads');
-  const lead = await createLead(body, { subjectHash: requestSubject(request), visitorToken: readChatToken(request) });
-  scheduleNotify({ leadId: lead.leadId, source: body.source, productKey: body.productKey ?? null, fullName: body.fullName, phone: body.phone });
+  const lead = await createLead(body, {
+    subjectHash: requestSubject(request),
+    visitorToken: readChatToken(request),
+    onCreated: (created) =>
+      scheduleNotify({ leadId: created.leadId, source: body.source, productKey: body.productKey ?? null, fullName: body.fullName, phone: body.phone }),
+  });
   return ok(LeadResponseSchema, lead, { status: 201 });
 });

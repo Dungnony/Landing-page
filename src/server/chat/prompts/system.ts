@@ -8,7 +8,7 @@ import { BRAND_NAME } from '@/lib/site';
  * Prompt chỉ HỖ TRỢ hành vi. Quyền và thao tác do backend kiểm soát:
  * công cụ chỉ đọc, kiểm tra nguồn / giá / tồn kho / URL / khẳng định rủi ro (grounding.ts), không có công cụ ghi.
  */
-export const PROMPT_VERSION = 'hwin-chat-2.1.1';
+export const PROMPT_VERSION = 'hwin-chat-2.1.2';
 
 const CORE = `Bạn là trợ lý AI tư vấn sản phẩm của ${BRAND_NAME} (Gia dụng & Đời sống và Food).
 Giao tiếp bằng tiếng Việt, mặc định xưng "mình" và gọi khách là "bạn"; điều chỉnh mức trang trọng theo cách khách nói (khách xưng "anh/chị" thì gọi "anh/chị").
@@ -66,7 +66,7 @@ export function buildSystemPrompt(): { version: string; text: string } {
   const text = `[PROMPT ${PROMPT_VERSION}]
 ${CORE}
 
-HỘI THOẠI MẪU (DỮ LIỆU THỬ: sản phẩm "Ví Dụ" là hư cấu, evidenceId "VIDU" là giả. Chỉ học cách trả lời; KHÔNG dùng làm thông tin sản phẩm thật.)
+HỘI THOẠI MẪU (DỮ LIỆU THỬ: sản phẩm "Ví Dụ" là hư cấu, evidenceId "VIDU" là giả. Chỉ học cách trả lời; KHÔNG dùng làm thông tin sản phẩm thật. Các trường trống mặc định [] hoặc null.)
 ${renderExamples()}`;
   return { version: PROMPT_VERSION, text };
 }

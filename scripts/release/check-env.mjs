@@ -81,11 +81,13 @@ else if (mode === 'woocommerce') {
   if (!has('WOOCOMMERCE_CONSUMER_KEY') || !has('WOOCOMMERCE_CONSUMER_SECRET')) errors.push('Thiếu khóa WooCommerce (quyền Read)');
 } else if (mode === 'disabled') warnings.push('COMMERCE_MODE=disabled: trang hiện "Xem giá và mua tại HWIN" thay cho giá (fallback hợp lệ)');
 else errors.push('COMMERCE_MODE phải là disabled hoặc woocommerce');
-const aiProvider = process.env.AI_PROVIDER || 'openai';
+const aiProvider = env.AI_PROVIDER || 'openai';
 const PREFIX = { openai: 'OPENAI', groq: 'GROQ', gemini: 'GEMINI' };
 if (!PREFIX[aiProvider]) errors.push('AI_PROVIDER phải là openai, groq hoặc gemini');
 else if (!has(`${PREFIX[aiProvider]}_API_KEY`) || !has(`${PREFIX[aiProvider]}_CHAT_MODEL`))
   warnings.push(`Thiếu khóa/model cho AI_PROVIDER=${aiProvider}: chat báo "chưa khả dụng" (fallback hợp lệ)`);
+if (has('TELEGRAM_BOT_TOKEN') !== has('TELEGRAM_CHAT_ID'))
+  warnings.push('Cần đặt cả TELEGRAM_BOT_TOKEN và TELEGRAM_CHAT_ID để bật thông báo yêu cầu tư vấn qua Telegram');
 if (!has('CHAT_GLOBAL_DAILY_TOKENS')) warnings.push('CHAT_GLOBAL_DAILY_TOKENS chưa đặt: dùng mặc định 2.000.000 token/ngày; nên đặt theo ngân sách');
 if (target === 'production' && !has('LEAD_RETENTION_DAYS')) warnings.push('LEAD_RETENTION_DAYS chưa đặt: yêu cầu tư vấn đã đóng không tự ẩn danh hóa');
 

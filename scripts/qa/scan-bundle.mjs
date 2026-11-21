@@ -17,7 +17,7 @@ for (const file of ['.env.local', '.env']) {
 }
 
 const PATTERNS = [
-  ['tên biến secret phía server', /\b(OPENAI_API_KEY|GROQ_API_KEY|GEMINI_API_KEY|DATABASE_URL|DIRECT_URL|VISITOR_TOKEN_PEPPER|WOOCOMMERCE_CONSUMER_(KEY|SECRET)|SUPABASE_SERVICE_ROLE|ADMIN_LOCAL_PREVIEW)\b/],
+  ['tên biến secret phía server', /\b(OPENAI_API_KEY|GROQ_API_KEY|GEMINI_API_KEY|TELEGRAM_BOT_TOKEN|DATABASE_URL|DIRECT_URL|VISITOR_TOKEN_PEPPER|CRON_SECRET|WOOCOMMERCE_CONSUMER_(KEY|SECRET)|SUPABASE_SERVICE_ROLE|ADMIN_LOCAL_PREVIEW)\b/],
   ['khóa OpenAI', /\bsk-(proj-)?[A-Za-z0-9_-]{20,}/],
   ['khóa Google / Gemini', /AIza[0-9A-Za-z_-]{30,}|AQ\.[A-Za-z0-9_-]{30,}/],
   ['khóa Groq', /\bgsk_[A-Za-z0-9]{20,}/],
@@ -28,7 +28,7 @@ const PATTERNS = [
   ['số điện thoại Việt Nam', /(?<![\d.])(?:\+84|0)(?:3|5|7|8|9)\d{8}(?!\d)/],
 ];
 // Giá trị secret thật đang có trong môi trường (nếu có): không được xuất hiện nguyên văn.
-const secretValues = ['OPENAI_API_KEY', 'GROQ_API_KEY', 'GEMINI_API_KEY', 'VISITOR_TOKEN_PEPPER', 'WOOCOMMERCE_CONSUMER_SECRET', 'WOOCOMMERCE_CONSUMER_KEY', 'DATABASE_URL', 'DIRECT_URL']
+const secretValues = ['OPENAI_API_KEY', 'GROQ_API_KEY', 'GEMINI_API_KEY', 'TELEGRAM_BOT_TOKEN', 'VISITOR_TOKEN_PEPPER', 'CRON_SECRET', 'WOOCOMMERCE_CONSUMER_SECRET', 'WOOCOMMERCE_CONSUMER_KEY', 'DATABASE_URL', 'DIRECT_URL']
   .map((k) => [k, process.env[k]])
   .filter(([, v]) => v && v.length >= 12);
 
