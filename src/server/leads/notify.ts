@@ -16,7 +16,7 @@ export type LeadNotice = {
   phone: string;
 };
 
-export const NOTIFY_TIMEOUT_MS = 5000;
+export const NOTIFY_TIMEOUT_MS = 3500;
 
 function escapeHtml(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

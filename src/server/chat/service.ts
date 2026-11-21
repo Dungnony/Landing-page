@@ -64,6 +64,10 @@ const kindOfEvidence = (id: string, policy: boolean): EvidenceRef['kind'] =>
 /** Thu bằng chứng và productKey từ kết quả công cụ (đã được kiểm tra bởi registry). */
 function collectFacts(result: ToolResult, facts: TurnFacts): void {
   if (!result.ok) return;
+  const topName =
+    result.tool === 'get_product_facts' && typeof (result.data as { name?: unknown })?.name === 'string'
+      ? ((result.data as { name: string }).name.trim() || null)
+      : null;
   const visit = (node: unknown): void => {
     if (Array.isArray(node)) return node.forEach(visit);
     if (typeof node !== 'object' || node === null) return;
@@ -71,10 +75,12 @@ function collectFacts(result: ToolResult, facts: TurnFacts): void {
     if (typeof o.productKey === 'string') facts.allowedProductKeys.add(o.productKey);
     if (typeof o.evidenceId === 'string') {
       const scope = o.scope as { type?: string } | undefined;
+      const rawLabel = typeof o.label === 'string' ? o.label : typeof o.name === 'string' ? o.name : String(o.field ?? '');
+      const label = topName && rawLabel && !rawLabel.includes(topName) ? `${topName} · ${rawLabel}` : rawLabel;
       facts.evidence.set(o.evidenceId, {
         evidenceId: o.evidenceId,
         sourceId: typeof o.sourceId === 'string' ? o.sourceId : o.evidenceId.startsWith('pr:') ? `product:${String(o.productKey)}` : null,
-        label: typeof o.label === 'string' ? o.label : typeof o.name === 'string' ? o.name : String(o.field ?? ''),
+        label,
         sourceUrl: typeof o.sourceUrl === 'string' ? o.sourceUrl : null,
         productKey: typeof o.productKey === 'string' ? o.productKey : null,
         kind: kindOfEvidence(o.evidenceId, scope?.type === 'policy'),
@@ -199,9 +205,23 @@ function buildSources(ids: string[], facts: TurnFacts) {
   });
 }
 
-async function buildCards(grounded: Grounded, offers: Map<string, ProductOffer>) {
-  const productCards = (await Promise.all(grounded.productCardKeys.map((k) => getProductSummary(k)))).filter((c) => c !== null);
-  const offerCards = grounded.offerProductKeys.flatMap((k) => (offers.get(k) ? [offers.get(k)!] : []));
+async function buildCards(grounded: Grounded, facts: TurnFacts) {
+  const cardKeys = [...grounded.productCardKeys];
+  if (cardKeys.length === 0 && grounded.kind === 'answer') {
+    const citedProductKeys = grounded.citedEvidenceIds
+      .map((id) => facts.evidence.get(id)?.productKey ?? null)
+      .filter((k): k is string => !!k && facts.allowedProductKeys.has(k));
+    const candidates = [
+      ...(grounded.focusProductKey ? [grounded.focusProductKey] : []),
+      ...grounded.mentionedProductKeys,
+      ...citedProductKeys,
+    ];
+    for (const k of candidates) {
+      if (!cardKeys.includes(k) && cardKeys.length < 2) cardKeys.push(k);
+    }
+  }
+  const productCards = (await Promise.all(cardKeys.map((k) => getProductSummary(k)))).filter((c) => c !== null);
+  const offerCards = grounded.offerProductKeys.flatMap((k) => (facts.offers.get(k) ? [facts.offers.get(k)!] : []));
   return { productCards, offerCards };
 }
 
@@ -342,7 +362,7 @@ async function processTurn(
     grounded = { ...grounded, kind: 'insufficient_data', answer: FALLBACK_ANSWERS.revoked, citedEvidenceIds: [], offerProductKeys: [], corrections: [...grounded.corrections, 'revoked_during_turn'], suggestedActions: [{ type: 'open_lead_form', productKey: null }] };
   }
 
-  const { productCards, offerCards } = await buildCards(grounded, run.facts.offers);
+  const { productCards, offerCards } = await buildCards(grounded, run.facts);
   const sources = buildSources(grounded.citedEvidenceIds, run.facts);
   const messageId = randomUUID();
   const response: ChatResponse = ChatResponseSchema.parse({

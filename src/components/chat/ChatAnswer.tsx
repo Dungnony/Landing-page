@@ -29,13 +29,33 @@ export function ChatAnswer({
       {response.productCards.length > 0 && (
         <ul className="space-y-2" aria-label="Sản phẩm liên quan">
           {response.productCards.map((p) => (
-            <li key={p.productKey}>
-              <Link href={productHref(p.productKey) as never} onClick={onNavigate} className="flex items-center gap-3 rounded-xl border border-line bg-paper p-2 no-underline hover:border-copper">
+            <li key={p.productKey} className="rounded-xl border border-line bg-paper p-2.5">
+              <div className="flex items-center gap-3">
                 <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-lg bg-ivory">
                   {p.primaryImage && <Image src={p.primaryImage.url} alt="" fill sizes="48px" className="object-contain p-1" />}
                 </span>
-                <span className="min-w-0 text-sm font-medium text-charcoal">{p.name}</span>
-              </Link>
+                <div className="min-w-0 flex-1">
+                  <Link href={productHref(p.productKey) as never} onClick={onNavigate} className="block text-sm font-medium text-charcoal no-underline hover:text-copper-dark">
+                    {p.name}
+                  </Link>
+                  <div className="mt-1 flex flex-wrap items-center gap-3 text-xs">
+                    <Link href={productHref(p.productKey) as never} onClick={onNavigate} className="font-medium text-copper-dark underline">
+                      Xem chi tiết
+                    </Link>
+                    {p.externalProductUrl && (
+                      <a
+                        href={p.externalProductUrl}
+                        onClick={() => track('purchase_click', { productKey: p.productKey })}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-copper-dark underline"
+                      >
+                        {BUY_CTA_LABEL} ↗
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </div>
             </li>
           ))}
         </ul>

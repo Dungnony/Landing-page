@@ -17,6 +17,19 @@ type Message = UserMessage | AssistantMessage;
 
 const api = createChatApi();
 
+const QUICK_QUESTIONS = [
+  'Chảo nào dùng được bếp từ?',
+  'Cơm cháy có những vị gì?',
+  'Chính sách giao hàng & kiểm hàng?',
+  'Cách đặt mua sản phẩm?',
+] as const;
+
+const PENDING_STEPS = [
+  'Đang tra cứu thông tin sản phẩm…',
+  'Đang đối chiếu nguồn đã duyệt…',
+  'Đang hoàn thiện câu trả lời…',
+] as const;
+
 /**
  * Khung chat. Gửi đúng 1 tin nhắn mỗi lượt (không gửi đồng thời), kèm trang đang xem tại thời điểm gửi.
  * Không gửi system prompt hay lịch sử: lịch sử chính thức do server giữ.
@@ -28,6 +41,7 @@ export function ChatWidget() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState('');
   const [pending, setPending] = useState(false);
+  const [pendingStep, setPendingStep] = useState(0);
   const launcherRef = useRef<HTMLButtonElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
@@ -41,6 +55,22 @@ export function ChatWidget() {
   useEffect(() => {
     endRef.current?.scrollIntoView({ block: 'end' });
   }, [messages, pending]);
+
+  useEffect(() => {
+    if (!pending) return;
+    const timer = window.setInterval(() => {
+      setPendingStep((s) => (s + 1 < PENDING_STEPS.length ? s + 1 : s));
+    }, 4000);
+    return () => window.clearInterval(timer);
+  }, [pending]);
+
+  const sendQuickQuestion = (question: string) => {
+    if (pending) return;
+    const id = crypto.randomUUID();
+    setPendingStep(0);
+    setMessages((list) => [...list, { id, role: 'user', text: question, status: 'sending', failure: null }]);
+    void deliver(id, question);
+  };
 
   const deliver = async (id: string, text: string) => {
     if (pending) return;
@@ -61,6 +91,7 @@ export function ChatWidget() {
     const text = input.trim();
     if (!text || pending) return;
     const id = crypto.randomUUID();
+    setPendingStep(0);
     setMessages((list) => [...list, { id, role: 'user', text, status: 'sending', failure: null }]);
     setInput('');
     void deliver(id, text);
@@ -129,6 +160,24 @@ export function ChatWidget() {
           <p className="mt-1 text-xs text-muted">Vui lòng không gửi số điện thoại hay thông tin cá nhân trong khung chat. Cần tư vấn trực tiếp, hãy dùng form yêu cầu tư vấn.</p>
         </div>
 
+        {messages.length === 0 && !pending && (
+          <div className="space-y-1.5" aria-label="Gợi ý câu hỏi nhanh">
+            <p className="text-xs font-medium text-muted">Gợi ý câu hỏi nhanh:</p>
+            <div className="flex flex-wrap gap-1.5">
+              {QUICK_QUESTIONS.map((q) => (
+                <button
+                  key={q}
+                  type="button"
+                  onClick={() => sendQuickQuestion(q)}
+                  className="rounded-full border border-line bg-paper px-3 py-1.5 text-left text-xs font-medium text-charcoal hover:border-copper hover:bg-copper-soft"
+                >
+                  {q}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
         {messages.map((m) =>
           m.role === 'user' ? (
             <div key={m.id} className="flex flex-col items-end">
@@ -156,7 +205,7 @@ export function ChatWidget() {
 
         {pending && (
           <p className="text-sm text-muted" role="status">
-            <span className="motion-safe:animate-pulse">Trợ lý đang trả lời…</span>
+            <span className="motion-safe:animate-pulse">{PENDING_STEPS[pendingStep]}</span>
           </p>
         )}
         <div ref={endRef} />
@@ -176,7 +225,7 @@ export function ChatWidget() {
             rows={2}
             maxLength={CHAT_MESSAGE_MAX_LENGTH}
             placeholder="Nhập câu hỏi…"
-            className="min-h-11 flex-1 resize-none rounded-xl border border-line bg-ivory px-3 py-2 text-base"
+            className="min-h-11 flex-1 resize-none rounded-xl border border-line bg-ivory px-3 py-2 text-base focus:border-copper-dark focus:outline-none"
           />
           <button type="submit" disabled={pending || !input.trim()} className="rounded-full bg-copper-dark px-4 py-2.5 font-semibold text-paper disabled:opacity-50">
             Gửi

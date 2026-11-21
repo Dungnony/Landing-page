@@ -364,7 +364,6 @@ export function Runway({ data }: { data: RunwayData }) {
 
           <aside
             className="rw__panel"
-            data-chat-avoid
             aria-label={`Thông tin sản phẩm và gian ${active.categoryName}`}
             onPointerEnter={(e) => {
               if (e.pointerType === 'mouse') panelHover.current = true;
@@ -458,7 +457,7 @@ export function Runway({ data }: { data: RunwayData }) {
                 )}
               </div>
 
-              <div className="rw__bundle">
+              <div className="rw__bundle" data-chat-avoid>
                 <Link href={href(active)} className="rw__cta">
                   <span>Xem chi tiết sản phẩm</span>
                   <ArrowRight w={22} h={12} />
