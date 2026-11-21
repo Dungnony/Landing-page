@@ -93,6 +93,20 @@ export function lastCustomerMessage(input: unknown[]): string {
   return '';
 }
 
+/** Trích danh sách mã evidenceId và productKey từ kết quả công cụ trong lượt để bước định dạng không bị sót nguồn. */
+function summarizeToolRefs(input: unknown[]): string {
+  const eids = new Set<string>();
+  const pkeys = new Set<string>();
+  for (const item of input) {
+    const out = (item as { type?: string; output?: unknown })?.type === 'function_call_output' ? String((item as { output?: unknown }).output ?? '') : '';
+    if (!out) continue;
+    for (const m of out.matchAll(/"evidenceId"\s*:\s*"([^"]+)"/g)) if (m[1]) eids.add(m[1]);
+    for (const m of out.matchAll(/"productKey"\s*:\s*"([^"]+)"/g)) if (m[1]) pkeys.add(m[1]);
+  }
+  if (!eids.size && !pkeys.size) return '';
+  return ` Mã hợp lệ từ công cụ đã gọi: evidenceId=[${[...eids].slice(0, 12).join(', ')}]; productKey=[${[...pkeys].slice(0, 8).join(', ')}].`;
+}
+
 /** Chỉ dẫn cho bước định dạng của Groq (không có công cụ, structured output strict). */
 export const GROQ_FORMAT_NOTE =
   'Chuyển câu trả lời nháp ngay phía trên thành JSON đúng schema. Giữ nguyên ý; chỉ dùng thông tin, productKey và evidenceId có trong kết quả công cụ ở trên; không thêm thông tin mới.';
@@ -292,14 +306,15 @@ export function createOpenAIProvider(options: { apiKey: string; provider?: AiPro
         }
         if (draft.refusal || draft.incompleteReason || !draft.outputText) return draft;
       }
-      // Có bản nháp: chỉ gửi câu hỏi + bản nháp (gọn). Không có bản nháp (lượt sửa / hết vòng công cụ): gửi đủ input.
+      // Có bản nháp: chỉ gửi câu hỏi + bản nháp (gọn) kèm danh sách mã bằng chứng đã tra. Không có bản nháp: gửi đủ input.
+      const refsHint = summarizeToolRefs(request.input);
       const formatInput = draft
         ? [
             { role: 'user', content: lastCustomerMessage(request.input) },
             { role: 'assistant', content: draft.outputText },
-            { role: 'user', content: `[Hệ thống] ${GROQ_FORMAT_NOTE}` },
+            { role: 'user', content: `[Hệ thống] ${GROQ_FORMAT_NOTE}${refsHint}` },
           ]
-        : [...(request.input as unknown[]), { role: 'user', content: `[Hệ thống] ${GROQ_FORMAT_NOTE}` }];
+        : [...(request.input as unknown[]), { role: 'user', content: `[Hệ thống] ${GROQ_FORMAT_NOTE}${refsHint}` }];
       const formatted = await call(
         {
           // Bước định dạng đơn giản: có thể dùng model nhỏ hơn (GROQ_FORMAT_MODEL), hạn mức token/phút tính riêng từng model.

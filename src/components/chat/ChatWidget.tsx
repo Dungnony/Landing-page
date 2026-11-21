@@ -18,7 +18,7 @@ type Message = UserMessage | AssistantMessage;
 const api = createChatApi();
 
 const QUICK_QUESTIONS = [
-  'Chảo nào dùng được bếp từ?',
+  'Chảo inox 24cm có dùng được bếp từ không?',
   'Cơm cháy có những vị gì?',
   'Chính sách giao hàng & kiểm hàng?',
   'Cách đặt mua sản phẩm?',
